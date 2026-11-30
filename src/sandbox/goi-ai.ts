@@ -18,6 +18,7 @@ import { seedIdea } from '../parascience/pataphysics.ts';
 import { ensureField } from '../parascience/fields.ts';
 import { isOperating } from './era.ts';
 import { adjustVeil } from './veil.ts';
+import { bumpMetric } from './metrics.ts';
 import { requestDispatch, spawnSquad, UNIT_BLUEPRINT } from './dispatch.ts';
 
 export function initDiplomacy(world: World, content: ContentRegistry): void {
@@ -60,9 +61,8 @@ const RITUAL_METRIC: Record<string, string> = {
   'sarkic-cults': 'sarkicAscension',
 };
 
-function bump(world: World, metric: string, amount: number): void {
-  const m = world.res('metrics');
-  m[metric] = Math.round(((m[metric] ?? 0) + amount) * 100) / 100;
+function bump(ctx: Ctx, metric: string, amount: number): void {
+  bumpMetric(ctx.world, ctx.content, metric, amount);
 }
 
 function pickRaidTarget(ctx: Ctx, g: GoIDef, rng: Rng): string | null {
@@ -101,9 +101,9 @@ export function runOperation(ctx: Ctx, g: GoIDef, op: OpKind, rng: Rng): void {
     case 'recruit': state.strength = Math.min(100, s + 1); break;
     case 'leak': adjustVeil(w, -0.3 * Math.max(0.3, s / 30)); w.res('veil').leaks++; seedIdea(w, `leak:${g.id}`, 1); break;
     case 'coverup': adjustVeil(w, 0.4 * Math.max(0.3, s / 50)); break;
-    case 'research': bump(w, RESEARCH_METRIC[g.id] ?? `research:${g.id}`, 1); break;
+    case 'research': bump(ctx, RESEARCH_METRIC[g.id] ?? `research:${g.id}`, 1); break;
     case 'ritual': {
-      bump(w, RITUAL_METRIC[g.id] ?? `ritual:${g.id}`, g.id === 'church-second-hytoth' ? 0.5 : 0.5);
+      bump(ctx, RITUAL_METRIC[g.id] ?? `ritual:${g.id}`, 0.5);
       if (g.hq && w.hasRes('fields')) {
         const f = ensureField(w, g.hq);
         f.akiva = Math.min(5, f.akiva + 0.01);

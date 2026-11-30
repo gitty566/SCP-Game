@@ -1,0 +1,15 @@
+[
+  { "a": "hume", "b": "antimemetic", "result": "hiemal", "chance": 0.6, "note": "The bender's edits cannot find the antimeme, and the antimeme cannot hide from a field that keeps rewriting it. Each holds the other still." },
+  { "a": "hume", "b": "hume", "result": "cascade-breach", "chance": 0.7, "note": "Competing ontokinetic fields shear the containment chamber apart." },
+  { "a": "replication", "b": "consumptive", "result": "thaumiel", "chance": 0.7, "note": "The consumptive anomaly feeds on the replicator indefinitely. A self-limiting Thaumiel pairing." },
+  { "a": "replication", "b": "predatory", "result": "hiemal", "chance": 0.5, "note": "The predator hunts the replicator exactly as fast as it grows." },
+  { "a": "memetic", "b": "antimemetic", "result": "neutralized", "chance": 0.5, "note": "The meme spreads into a vacuum that erases it. Both effects cancel." },
+  { "a": "theological", "b": "thaumic", "result": "amplified", "chance": 0.6, "note": "Akiva and EVE resonate. Both anomalies grow stronger." },
+  { "a": "temporal", "b": "narrative", "result": "cascade-breach", "chance": 0.6, "note": "The loop and the plot fight over what happens next. The cell does not survive the argument." },
+  { "a": "spatial", "b": "biological", "result": "cascade-breach", "chance": 0.5, "note": "The contagion finds a door." },
+  { "a": "temporal", "b": "biological", "result": "thaumiel", "chance": 0.5, "note": "Looping time keeps the contagion forever at its first hour." },
+  { "a": "narrative", "b": "antimemetic", "result": "hiemal", "chance": 0.5, "note": "A story about something that cannot be remembered never quite starts." },
+  { "a": "predatory", "b": "predatory", "result": "amplified", "chance": 0.6, "note": "They teach each other." },
+  { "a": "thaumic", "b": "memetic", "result": "inert", "chance": 0.7, "note": "No measurable interaction." },
+  { "a": "*", "b": "*", "result": "inert", "chance": 0.6, "note": "No significant interaction observed." }
+]

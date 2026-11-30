@@ -107,3 +107,13 @@ export function sandboxKernel(seed = 'sandbox', era = 'V', mods: ContentPack[] =
   installSandbox(k);
   return k;
 }
+
+import { initWorld, installRegistry } from '../src/registry/index.ts';
+
+export function fullKernel(seed = 'full', era = 'V', mods: ContentPack[] = [], extra: Partial<import('../src/sandbox/index.ts').WorldOptions> = {}): Kernel {
+  const world = new World(seed);
+  const k = new Kernel(world, createRegistry(mods));
+  initWorld(world, k.content, { era, ...extra });
+  installRegistry(k);
+  return k;
+}

@@ -24,6 +24,7 @@ export function adjustVeil(world: World, delta: number, region?: string): number
   v.global = clamp(v.global + delta);
   if (region) v.regional[region] = clamp((v.regional[region] ?? v.global) + delta * 3);
   if (world.hasRes('metrics')) world.res('metrics').veil = v.global;
+  if (v.global <= 0 && world.hasRes('flags')) world.res('flags').veilBroken = true;
   return v.global;
 }
 

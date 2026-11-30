@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "isorropia-rule.schema.json", "title": "IsorropiaRule",
+  "description": "Project Isorropia cross-testing outcome for a pair of parascience vectors ('*' matches any).",
+  "type": "object", "additionalProperties": false, "required": ["a", "b", "result", "chance", "note"],
+  "properties": {
+    "a": { "type": "string" }, "b": { "type": "string" },
+    "result": { "enum": ["hiemal", "thaumiel", "inert", "amplified", "cascade-breach", "neutralized"] },
+    "chance": { "type": "number", "minimum": 0, "maximum": 1 }, "note": { "type": "string" }
+  }
+}

@@ -257,7 +257,9 @@ export interface CouncilSeat {
   loyalty: number;
   leverage: number;
   violations: number;
+  evidence: number;
   dossier: string;
+  vacatedBy?: EntityId;
 }
 export interface CouncilState {
   seats: CouncilSeat[];
@@ -290,6 +292,12 @@ export interface RegistryState {
   procedural: SCPDef[];
   discovered: string[];
   tests: { a: string; b: string; result: string; tick: number }[];
+  /** SCP id → entity id for spawned actor/item anomalies (prevents duplicate spawns). */
+  entities: Record<string, EntityId>;
+  /** Runtime secondary-class overrides from Isorropia cross-testing. */
+  overrides: Record<string, string>;
+  /** Player-constructed Sites (Overwatch). */
+  sites: import('../content/types.ts').LocationDef[];
 }
 export interface DispatchOrder { id: number; unit: string; district: string; reason: string; signature: string; at: number; target?: EntityId; resolved: boolean }
 export interface DispatchState { nextId: number; orders: DispatchOrder[] }

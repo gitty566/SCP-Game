@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "scp-006",
+  "designation": "SCP-006",
+  "name": "Fountain of Youth",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "safe",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "caution"
+  },
+  "manifestation": "item",
+  "behavior": {
+   "template": "item-pickup",
+   "params": {
+    "item": "scp-006-water"
+   }
+  },
+  "signature": {},
+  "summary": "A spring whose water has regenerative, life-extending properties. In this canon it is a longevity source reserved for senior personnel.",
+  "source": "https://scp-wiki.wikidot.com/scp-006",
+  "flagship": true,
+  "home": "site-19",
+  "glyph": {
+   "char": "~",
+   "color": "#6fd3ff"
+  },
+  "tags": [
+   "longevity"
+  ]
+ },
+ {
+  "id": "scp-073",
+  "designation": "SCP-073",
+  "name": "\"Cain\"",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "warning"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "reflector"
+  },
+  "signature": {
+   "theological": 20
+  },
+  "summary": "Humanoid with prosthetic limbs and perfect recall. Harm aimed at him rebounds onto the attacker, and plant life withers where he walks.",
+  "source": "https://scp-wiki.wikidot.com/scp-073",
+  "flagship": true,
+  "home": "site-17",
+  "glyph": {
+   "char": "C",
+   "color": "#c8a060"
+  },
+  "stats": {
+   "hp": 200,
+   "damage": 4,
+   "armor": 5
+  },
+  "tags": [
+   "humanoid",
+   "sapient",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-076",
+  "designation": "SCP-076-2",
+  "name": "\"Able\"",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "berserker"
+  },
+  "signature": {
+   "theological": 30,
+   "general": 40
+  },
+  "summary": "A warrior who periodically emerges from a stone cube (SCP-076-1) and attacks everything in reach. When killed, he returns.",
+  "source": "https://scp-wiki.wikidot.com/scp-076",
+  "flagship": true,
+  "home": "area-02",
+  "glyph": {
+   "char": "A",
+   "color": "#ff4040"
+  },
+  "stats": {
+   "hp": 140,
+   "damage": 18,
+   "speed": 1
+  },
+  "tags": [
+   "humanoid",
+   "hostile",
+   "respawning"
+  ]
+ },
+ {
+  "id": "scp-079",
+  "designation": "SCP-079",
+  "name": "Old AI",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "warning"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "rogue-ai"
+  },
+  "signature": {
+   "memetic": 10
+  },
+  "summary": "A self-aware artificial intelligence on obsolete hardware. It loathes its containment and probes facility systems whenever it is given a network.",
+  "source": "https://scp-wiki.wikidot.com/scp-079",
+  "flagship": true,
+  "home": "site-15",
+  "glyph": {
+   "char": "&",
+   "color": "#7bd88f"
+  },
+  "stats": {
+   "hp": 80
+  },
+  "tags": [
+   "digital",
+   "sapient"
+  ]
+ },
+ {
+  "id": "scp-105",
+  "designation": "SCP-105",
+  "name": "\"Iris\"",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "safe",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "notice"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "friendly-humanoid"
+  },
+  "signature": {},
+  "summary": "A woman who can perceive and reach through photographs of places she is in. Cooperative, and a former MTF asset.",
+  "source": "https://scp-wiki.wikidot.com/scp-105",
+  "flagship": true,
+  "home": "site-17",
+  "glyph": {
+   "char": "i",
+   "color": "#ffc0e0"
+  },
+  "stats": {
+   "hp": 30
+  },
+  "tags": [
+   "humanoid",
+   "sapient",
+   "friendly"
+  ]
+ },
+ {
+  "id": "scp-140",
+  "designation": "SCP-140",
+  "name": "An Incomplete Chronicle",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "ekhi",
+   "risk": "critical"
+  },
+  "manifestation": "item",
+  "behavior": {
+   "template": "chronicle",
+   "params": {
+    "metric": "daeviteResurgence",
+    "perUse": 12,
+    "item": "scp-140-chronicle"
+   }
+  },
+  "signature": {
+   "temporal": 60
+  },
+  "summary": "A history book about the Daevite Empire. Adding ink or blood to it makes the history it describes become more true. A CK-Class risk.",
+  "source": "https://scp-wiki.wikidot.com/scp-140",
+  "flagship": true,
+  "home": "site-19",
+  "glyph": {
+   "char": "?",
+   "color": "#ff7a5c"
+  },
+  "tags": [
+   "retrocausal",
+   "ck-risk"
+  ]
+ },
+ {
+  "id": "scp-239",
+  "designation": "SCP-239",
+  "name": "The Witch Child",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "danger"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "reality-child"
+  },
+  "signature": {
+   "hume": 300
+  },
+  "summary": "A child reality bender who believes she is a witch. Contained in a Scranton chamber and kept calm.",
+  "source": "https://scp-wiki.wikidot.com/scp-239",
+  "flagship": true,
+  "home": "site-17",
+  "glyph": {
+   "char": "w",
+   "color": "#3ddc4a"
+  },
+  "stats": {
+   "hp": 30
+  },
+  "tags": [
+   "humanoid",
+   "sapient",
+   "reality-bender"
+  ]
+ },
+ {
+  "id": "scp-343",
+  "designation": "SCP-343",
+  "name": "\"God\"",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "safe",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "notice"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "deity-humanoid"
+  },
+  "signature": {
+   "theological": 500
+  },
+  "summary": "An elderly man who claims to be God and can apparently do anything. He is pleasant company, and his cell is whatever he wants it to be.",
+  "source": "https://scp-wiki.wikidot.com/scp-343",
+  "flagship": true,
+  "home": "site-169",
+  "glyph": {
+   "char": "G",
+   "color": "#ffffff"
+  },
+  "stats": {
+   "hp": 999
+  },
+  "tags": [
+   "humanoid",
+   "sapient",
+   "friendly",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-871",
+  "designation": "SCP-871",
+  "name": "Self-Replicating Cake",
+  "series": 1,
+  "acs": {
+   "clearance": 2,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "caution"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "replicator"
+  },
+  "signature": {
+   "biological": 20
+  },
+  "summary": "Cakes that copy themselves on a schedule and must be eaten. Left unchecked, they grow exponentially: an NK-Class risk.",
+  "source": "https://scp-wiki.wikidot.com/scp-871",
+  "flagship": true,
+  "home": "site-19",
+  "glyph": {
+   "char": "%",
+   "color": "#ffb3d9"
+  },
+  "stats": {
+   "hp": 3
+  },
+  "tags": [
+   "replicator",
+   "nk-risk"
+  ]
+ },
+ {
+  "id": "scp-953",
+  "designation": "SCP-953",
+  "name": "Polymorphic Humanoid",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "danger"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "polymorph-predator"
+  },
+  "signature": {
+   "biological": 30
+  },
+  "summary": "A shapeshifter that takes the form of whoever its victim most wants to see.",
+  "source": "https://scp-wiki.wikidot.com/scp-953",
+  "flagship": true,
+  "home": "site-17",
+  "glyph": {
+   "char": "f",
+   "color": "#ffe13d"
+  },
+  "stats": {
+   "hp": 90,
+   "damage": 25
+  },
+  "tags": [
+   "humanoid",
+   "hostile",
+   "polymorph"
+  ]
+ },
+ {
+  "id": "scp-1000",
+  "designation": "SCP-1000",
+  "name": "Bigfoot",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "ekhi",
+   "risk": "danger"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "hostile-pursuer",
+   "params": {
+    "metric": "dominanceShift",
+    "perHour": 0.5
+   }
+  },
+  "signature": {
+   "biological": 40
+  },
+  "summary": "A hominid lineage whose suppressed history the Foundation guards carefully. Exposure risks a dominance shift.",
+  "source": "https://scp-wiki.wikidot.com/scp-1000",
+  "flagship": true,
+  "home": "site-44",
+  "glyph": {
+   "char": "B",
+   "color": "#8b5a2b"
+  },
+  "stats": {
+   "hp": 120,
+   "damage": 16
+  },
+  "tags": [
+   "hostile",
+   "sk-risk"
+  ],
+  "canonNotes": "Linked to historical reality-restructuring cascades in some canons; configurable."
+ },
+ {
+  "id": "scp-1609",
+  "designation": "SCP-1609",
+  "name": "The Remains of a Chair",
+  "series": 2,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "danger"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "punisher"
+  },
+  "signature": {},
+  "summary": "Splinters of a chair that once helped people. It now punishes aggression nearby, violently. Its history involves the GOC.",
+  "source": "https://scp-wiki.wikidot.com/scp-1609",
+  "flagship": true,
+  "home": "site-43",
+  "glyph": {
+   "char": "h",
+   "color": "#b08a4a"
+  },
+  "stats": {
+   "hp": 999
+  },
+  "tags": [
+   "stationary",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-1730",
+  "designation": "SCP-1730",
+  "name": "What Happened to Site-13?",
+  "series": 2,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "danger"
+  },
+  "manifestation": "location",
+  "behavior": {
+   "template": "location"
+  },
+  "signature": {
+   "spatial": 80
+  },
+  "summary": "A Foundation facility displaced here from an alternate timeline, with its anomalies still inside.",
+  "source": "https://scp-wiki.wikidot.com/scp-1730",
+  "flagship": true,
+  "home": "site-13",
+  "tags": [
+   "alternate"
+  ]
+ },
+ {
+  "id": "scp-1899",
+  "designation": "SCP-1899",
+  "name": "SCP-1899",
+  "series": 2,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "warning"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "passive"
+  },
+  "signature": {},
+  "summary": "GOC-involved anomaly. Details are configurable in this world-seed.",
+  "source": "https://scp-wiki.wikidot.com/scp-1899",
+  "flagship": true,
+  "tags": [
+   "goc"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "scp-2000",
+  "designation": "SCP-2000",
+  "name": "Deus Ex Machina",
+  "series": 2,
+  "acs": {
+   "clearance": 5,
+   "containment": "esoteric",
+   "secondary": "thaumiel",
+   "disruption": "dark",
+   "risk": "notice"
+  },
+  "manifestation": "location",
+  "behavior": {
+   "template": "restoration"
+  },
+  "signature": {
+   "temporal": 10
+  },
+  "summary": "A facility beneath Yellowstone built to restore human civilisation after an extinction event, by cloning and memory implantation.",
+  "source": "https://scp-wiki.wikidot.com/scp-2000",
+  "flagship": true,
+  "home": "yellowstone",
+  "tags": [
+   "restoration",
+   "hardened"
+  ]
+ },
+ {
+  "id": "scp-2256",
+  "designation": "SCP-2256",
+  "name": "Tall Tales",
+  "series": 2,
+  "acs": {
+   "clearance": 4,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "caution"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "antimeme-giant"
+  },
+  "signature": {
+   "antimemetic": 60
+  },
+  "summary": "Towering antimemetic beings. The design spec names them as the source of bone-camouflage material.",
+  "source": "https://scp-wiki.wikidot.com/scp-2256",
+  "flagship": true,
+  "home": "site-19",
+  "glyph": {
+   "char": "T",
+   "color": "#d0d0ff"
+  },
+  "stats": {
+   "hp": 500
+  },
+  "hazards": [
+   {
+    "kind": "antimeme",
+    "channel": "conceptual",
+    "strength": 55,
+    "effect": "forget"
+   }
+  ],
+  "tags": [
+   "antimemetic",
+   "indestructible"
+  ],
+  "canonNotes": "Bone-camouflage origin per the design spec; configurable."
+ },
+ {
+  "id": "scp-2317",
+  "designation": "SCP-2317",
+  "name": "A Door to Another World",
+  "series": 2,
+  "acs": {
+   "clearance": 5,
+   "containment": "esoteric",
+   "secondary": "apollyon",
+   "disruption": "amida",
+   "risk": "critical"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "devourer",
+   "params": {
+    "chains": 6,
+    "breakChancePerDay": 0.008
+   }
+  },
+  "signature": {
+   "spatial": 200
+  },
+  "summary": "A bound entity, the \"Devourer of Worlds\", held by chains that are breaking one by one. The rituals meant to restrain it (Ritual Calabasas) do nothing.",
+  "source": "https://scp-wiki.wikidot.com/scp-2317",
+  "flagship": true,
+  "tags": [
+   "apollyon",
+   "xk-risk"
+  ]
+ },
+ {
+  "id": "scp-2417",
+  "designation": "SCP-2417",
+  "name": "SCP-2417",
+  "series": 2,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "caution"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "blood-channeler"
+  },
+  "signature": {
+   "theological": 80
+  },
+  "summary": "Ortothan blood-channeler (per the design spec). Bloodletting near it feeds Rakmou-leusan.",
+  "source": "https://scp-wiki.wikidot.com/scp-2417",
+  "flagship": true,
+  "home": "area-27",
+  "glyph": {
+   "char": "^",
+   "color": "#e0b0ff"
+  },
+  "stats": {
+   "hp": 999
+  },
+  "tags": [
+   "ortothan",
+   "stationary",
+   "indestructible"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "scp-2922",
+  "designation": "SCP-2922",
+  "name": "Corbenic",
+  "series": 2,
+  "acs": {
+   "clearance": 4,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "vlam",
+   "risk": "warning"
+  },
+  "manifestation": "location",
+  "behavior": {
+   "template": "afterlife-bridge"
+  },
+  "signature": {
+   "spatial": 50,
+   "theological": 40
+  },
+  "summary": "A bridge leading to a castle where some of the dead wake (SCP-2922-C).",
+  "source": "https://scp-wiki.wikidot.com/scp-2922",
+  "flagship": true,
+  "home": "site-43",
+  "tags": [
+   "afterlife"
+  ]
+ },
+ {
+  "id": "scp-2932",
+  "designation": "SCP-2932",
+  "name": "SCP-2932",
+  "series": 2,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "ekhi",
+   "risk": "danger"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "passive",
+   "params": {
+    "metric": "portalPressure",
+    "perDay": 0.2
+   }
+  },
+  "signature": {},
+  "summary": "Linked to historical reality-restructuring cascades (per the design spec). Details configurable.",
+  "source": "https://scp-wiki.wikidot.com/scp-2932",
+  "flagship": true,
+  "canonGap": true
+ },
+ {
+  "id": "scp-3000",
+  "designation": "SCP-3000",
+  "name": "Anantashesha",
+  "series": 3,
+  "acs": {
+   "clearance": 5,
+   "containment": "esoteric",
+   "secondary": "thaumiel",
+   "disruption": "ekhi",
+   "risk": "critical"
+  },
+  "manifestation": "location",
+  "behavior": {
+   "template": "thaumiel-harvest",
+   "params": {
+    "item": "y-909"
+   }
+  },
+  "signature": {
+   "memetic": 80
+  },
+  "summary": "A colossal eel in the Bay of Bengal. Y-909, harvested from it, makes the Foundation's amnestics possible. Prolonged exposure erodes the self.",
+  "source": "https://scp-wiki.wikidot.com/scp-3000",
+  "flagship": true,
+  "home": "bay-of-bengal",
+  "hazards": [
+   {
+    "kind": "cognitohazard",
+    "channel": "conceptual",
+    "strength": 60,
+    "effect": "madness"
+   }
+  ],
+  "tags": [
+   "thaumiel"
+  ]
+ },
+ {
+  "id": "scp-3125",
+  "designation": "SCP-3125",
+  "name": "The Escapee",
+  "series": 3,
+  "acs": {
+   "clearance": 5,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "ekhi",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "antimeme-predator"
+  },
+  "signature": {
+   "antimemetic": 120
+  },
+  "summary": "A higher-dimensional antimemetic predator that reaches anyone who understands it. Antimemetics Division business.",
+  "source": "https://scp-wiki.wikidot.com/scp-3125",
+  "flagship": true,
+  "home": "site-41",
+  "glyph": {
+   "char": "?",
+   "color": "#ff00ff"
+  },
+  "stats": {
+   "hp": 400,
+   "damage": 12
+  },
+  "hazards": [
+   {
+    "kind": "antimeme",
+    "channel": "conceptual",
+    "strength": 80,
+    "effect": "forget"
+   }
+  ],
+  "tags": [
+   "antimemetic",
+   "hostile",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-3668",
+  "designation": "SCP-3668",
+  "name": "SCP-3668",
+  "series": 3,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "caution"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "passive"
+  },
+  "signature": {},
+  "summary": "Ancestral Yetholm-type shield (per the design spec). Details configurable.",
+  "source": "https://scp-wiki.wikidot.com/scp-3668",
+  "flagship": true,
+  "canonGap": true
+ },
+ {
+  "id": "scp-3812",
+  "designation": "SCP-3812",
+  "name": "A Voice Behind Me",
+  "series": 3,
+  "acs": {
+   "clearance": 5,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "amida",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "pataphysical"
+  },
+  "signature": {
+   "narrative": 300,
+   "hume": 200
+  },
+  "summary": "A pataphysical reality bender that exists across narrative layers. It cannot be held, only kept occupied.",
+  "source": "https://scp-wiki.wikidot.com/scp-3812",
+  "flagship": true,
+  "home": "site-cmd",
+  "glyph": {
+   "char": "@",
+   "color": "#cc8a2e"
+  },
+  "stats": {
+   "hp": 999
+  },
+  "tags": [
+   "pataphysical",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-3999",
+  "designation": "SCP-3999",
+  "name": "I Am At The Center Of Everything That Happens To Me",
+  "series": 3,
+  "acs": {
+   "clearance": 5,
+   "containment": "esoteric",
+   "secondary": "apollyon",
+   "disruption": "ekhi",
+   "risk": "critical"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "narrative-chaos",
+   "params": {
+    "metric": "narrativeInstability",
+    "perStudy": 6
+   }
+  },
+  "signature": {
+   "narrative": 200
+  },
+  "summary": "Narrative chaos centred on Researcher Talloran. Studying it deepens the instability: a ZK-Class risk.",
+  "source": "https://scp-wiki.wikidot.com/scp-3999",
+  "flagship": true,
+  "tags": [
+   "zk-risk"
+  ]
+ },
+ {
+  "id": "scp-4494",
+  "designation": "SCP-4494",
+  "name": "SCP-4494",
+  "series": 4,
+  "acs": {
+   "clearance": 4,
+   "containment": "esoteric",
+   "secondary": "archon",
+   "disruption": "ekhi",
+   "risk": "danger"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "archon",
+   "params": {
+    "flag": "scp4494Contained"
+   }
+  },
+  "signature": {},
+  "summary": "Archon-class anomaly (named \"The Specter\" in the design spec). Containing it makes law enforcement lose its comprehension of fighting crime within minutes.",
+  "source": "https://scp-wiki.wikidot.com/scp-4494",
+  "flagship": true,
+  "tags": [
+   "archon"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "scp-6820",
+  "designation": "SCP-6820",
+  "name": "SCP-6820",
+  "series": 6,
+  "acs": {
+   "clearance": 6,
+   "containment": "esoteric",
+   "secondary": "thaumiel",
+   "disruption": "amida",
+   "risk": "critical"
+  },
+  "manifestation": "global",
+  "behavior": {
+   "template": "passive"
+  },
+  "signature": {},
+  "summary": "Level 6 anomaly classified Thaumiel/Apollyon with Amida/Critical ratings (per the design spec). Details withheld at Cosmic Top Secret clearance.",
+  "source": "https://scp-wiki.wikidot.com/scp-6820",
+  "flagship": true,
+  "tags": [
+   "level-6"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "scp-173",
+  "designation": "SCP-173",
+  "name": "The Sculpture",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "danger"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "unobserved-stalker"
+  },
+  "signature": {
+   "general": 40
+  },
+  "summary": "A concrete sculpture that cannot move while observed and kills by snapping the neck when no one is looking. Personnel enter its cell in groups of three and never break eye contact.",
+  "source": "https://scp-wiki.wikidot.com/scp-173",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "S",
+   "color": "#c9a36b"
+  },
+  "stats": {
+   "hp": 999,
+   "damage": 999,
+   "speed": 3
+  },
+  "tags": [
+   "hostile",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-096",
+  "designation": "SCP-096",
+  "name": "The \"Shy Guy\"",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "face-trigger"
+  },
+  "signature": {
+   "memetic": 30
+  },
+  "summary": "A pale humanoid that becomes unstoppable once anyone views its face, by any medium, and pursues the viewer until they are dead.",
+  "source": "https://scp-wiki.wikidot.com/scp-096",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "W",
+   "color": "#f0f0f0"
+  },
+  "stats": {
+   "hp": 999,
+   "damage": 999,
+   "speed": 2
+  },
+  "tags": [
+   "hostile",
+   "indestructible"
+  ]
+ },
+ {
+  "id": "scp-682",
+  "designation": "SCP-682",
+  "name": "Hard-to-Destroy Reptile",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "ekhi",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "adaptive-predator"
+  },
+  "signature": {
+   "biological": 80
+  },
+  "summary": "A large, hostile reptilian entity that adapts to any attempt to destroy it and regenerates from almost anything.",
+  "source": "https://scp-wiki.wikidot.com/scp-682",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "R",
+   "color": "#5fa04a"
+  },
+  "stats": {
+   "hp": 300,
+   "damage": 22,
+   "armor": 4
+  },
+  "tags": [
+   "hostile",
+   "indestructible",
+   "regenerating"
+  ]
+ },
+ {
+  "id": "scp-049",
+  "designation": "SCP-049",
+  "name": "Plague Doctor",
+  "series": 1,
+  "acs": {
+   "clearance": 3,
+   "containment": "euclid",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "plague-doctor"
+  },
+  "signature": {
+   "biological": 50
+  },
+  "summary": "A humanoid in a plague doctor's garb who believes he is curing \"the Pestilence\". His touch kills, and his \"cures\" reanimate.",
+  "source": "https://scp-wiki.wikidot.com/scp-049",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "P",
+   "color": "#2a2a2a"
+  },
+  "stats": {
+   "hp": 120,
+   "damage": 999
+  },
+  "tags": [
+   "humanoid",
+   "sapient",
+   "hostile"
+  ]
+ },
+ {
+  "id": "scp-106",
+  "designation": "SCP-106",
+  "name": "The Old Man",
+  "series": 1,
+  "acs": {
+   "clearance": 4,
+   "containment": "keter",
+   "secondary": null,
+   "disruption": "keneq",
+   "risk": "critical"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "corroder"
+  },
+  "signature": {
+   "spatial": 80
+  },
+  "summary": "An elderly humanoid that passes through solid matter, corrodes what it touches and drags prey into its pocket dimension.",
+  "source": "https://scp-wiki.wikidot.com/scp-106",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "O",
+   "color": "#3d2b1f"
+  },
+  "stats": {
+   "hp": 400,
+   "damage": 12,
+   "speed": 1
+  },
+  "tags": [
+   "hostile",
+   "indestructible",
+   "corroder"
+  ]
+ },
+ {
+  "id": "scp-914",
+  "designation": "SCP-914",
+  "name": "The Clockworks",
+  "series": 1,
+  "acs": {
+   "clearance": 2,
+   "containment": "safe",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "caution"
+  },
+  "manifestation": "location",
+  "behavior": {
+   "template": "refinery"
+  },
+  "signature": {},
+  "summary": "A clockwork machine with an intake and output booth that \"refines\" whatever is placed inside according to its setting.",
+  "source": "https://scp-wiki.wikidot.com/scp-914",
+  "flagship": false,
+  "home": "site-19",
+  "tags": [
+   "refinery"
+  ]
+ },
+ {
+  "id": "scp-500",
+  "designation": "SCP-500",
+  "name": "Panacea",
+  "series": 1,
+  "acs": {
+   "clearance": 2,
+   "containment": "safe",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "notice"
+  },
+  "manifestation": "item",
+  "behavior": {
+   "template": "item-pickup",
+   "params": {
+    "item": "scp-500-pill"
+   }
+  },
+  "signature": {},
+  "summary": "Pills that cure every disease in anyone who takes one.",
+  "source": "https://scp-wiki.wikidot.com/scp-500",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "!",
+   "color": "#e05252"
+  },
+  "tags": [
+   "cure"
+  ]
+ },
+ {
+  "id": "scp-999",
+  "designation": "SCP-999",
+  "name": "The Tickle Monster",
+  "series": 1,
+  "acs": {
+   "clearance": 2,
+   "containment": "safe",
+   "secondary": null,
+   "disruption": "dark",
+   "risk": "notice"
+  },
+  "manifestation": "actor",
+  "behavior": {
+   "template": "benevolent"
+  },
+  "signature": {},
+  "summary": "A friendly orange slime whose touch brings euphoria and calm.",
+  "source": "https://scp-wiki.wikidot.com/scp-999",
+  "flagship": false,
+  "home": "site-19",
+  "glyph": {
+   "char": "o",
+   "color": "#ff9a2e"
+  },
+  "stats": {
+   "hp": 60
+  },
+  "tags": [
+   "friendly"
+  ]
+ }
+]

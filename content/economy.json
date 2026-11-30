@@ -1,59 +1,479 @@
 {
-  "menus": [
-    { "id": "memory-souffle", "name": "Memory soufflé", "price": 180, "effect": { "kind": "crv", "amount": 15, "duration": 480 }, "description": "Light and airy. You remember things clearly for a while." },
-    { "id": "phoenix-broth", "name": "Phoenix broth", "price": 250, "effect": { "kind": "heal", "amount": 35 }, "description": "Warms you to the bone; wounds close." },
-    { "id": "courage-tartare", "name": "Courage tartare", "price": 220, "effect": { "kind": "buff", "amount": 3, "duration": 480 }, "description": "Raw, red and emboldening." },
-    { "id": "eve-consomme", "name": "Élan consommé", "price": 300, "effect": { "kind": "eve", "amount": 40 }, "description": "Clear broth humming with vital energy." },
-    { "id": "lethe-sorbet", "name": "Lethe sorbet", "price": 400, "effect": { "kind": "cure", "amount": 5 }, "description": "Palate cleanser for body and mind." },
-    { "id": "centenarian-cake", "name": "Centenarian cake", "price": 2500, "effect": { "kind": "longevity", "amount": 5 }, "description": "A slice of extra years." }
-  ],
-  "insurance": [
-    { "id": "gr-life", "name": "Goldbaker-Reinz Mortality Bond", "premium": 2000, "payout": 50000, "covers": ["death"], "description": "Pays your estate (or your next life) on death." },
-    { "id": "gr-limb", "name": "Goldbaker-Reinz Injury Rider", "premium": 800, "payout": 5000, "covers": ["injury"], "description": "Pays out once per day when you are badly hurt." },
-    { "id": "gr-anomalous", "name": "Goldbaker-Reinz Anomalous Casualty Contract", "premium": 6000, "payout": 120000, "covers": ["death", "anomalous"], "description": "Covers death by anomalous causes. Read the fine print." }
-  ],
-  "recipes": [
-    { "id": "craft-kant-counter", "name": "Improvised Kant Counter", "inputs": ["electronics", "electronics", "scrap-metal"], "output": "kant-counter", "skill": ["engineering", 3], "station": "workshop", "description": "Hume meter from salvage." },
-    { "id": "craft-scramble", "name": "Jury-rigged SCRAMBLE goggles", "inputs": ["electronics", "electronics", "scrap-metal"], "output": "scramble-goggles", "skill": ["engineering", 4], "station": "workshop", "description": "Cognitohazard scrambler." },
-    { "id": "craft-sra", "name": "Portable Scranton Reality Anchor", "inputs": ["electronics", "electronics", "electronics", "scrap-metal", "scrap-metal", "scrap-metal"], "output": "sra-portable", "skill": ["engineering", 6], "station": "workshop", "description": "Reality anchor harness." },
-    { "id": "craft-everhart", "name": "Everhart Resonator", "inputs": ["electronics", "electronics", "chalk"], "output": "everhart-resonator", "skill": ["thaumaturgy", 3], "station": "workshop", "description": "Electricity to EVE." },
-    { "id": "craft-focus", "name": "Thaumic focus", "inputs": ["electronics", "chalk", "salt"], "output": "thaumic-focus", "skill": ["thaumaturgy", 2], "station": "workshop", "description": "EVE-conducting wand." },
-    { "id": "craft-ward-robe", "name": "Warded robe", "inputs": ["salt", "salt", "chalk"], "output": "ward-robe", "skill": ["occult", 2], "station": "altar", "description": "Sigil-stitched protection." },
-    { "id": "craft-effigy", "name": "Effigy", "inputs": ["chalk", "salt"], "output": "effigy", "skill": ["occult", 1], "station": "altar", "description": "A likeness for sympathetic workings." },
-    { "id": "craft-medkit", "name": "Field medkit", "inputs": ["ration", "salt"], "output": "medkit", "skill": ["medicine", 2], "station": "clinic", "description": "Basic trauma kit." },
-    { "id": "craft-hacking-deck", "name": "Hacking deck", "inputs": ["electronics", "electronics", "electronics"], "output": "hacking-deck", "skill": ["hacking", 3], "station": "workshop", "description": "Intrusion kit." }
-  ],
-  "refinery": [
-    { "input": "pistol", "setting": "rough", "output": "scrap-metal" },
-    { "input": "pistol", "setting": "coarse", "output": "scrap-metal" },
-    { "input": "pistol", "setting": "1:1", "output": "combat-knife" },
-    { "input": "pistol", "setting": "fine", "output": "rifle" },
-    { "input": "pistol", "setting": "very fine", "output": "thaumic-focus", "note": "It hums with intent." },
-    { "input": "ration", "setting": "fine", "output": "medkit" },
-    { "input": "medkit", "setting": "fine", "output": "mnestic-w-kit" },
-    { "input": "keycard-l1", "setting": "fine", "output": "keycard-l2" },
-    { "input": "keycard-l2", "setting": "fine", "output": "keycard-l3" },
-    { "input": "keycard-l3", "setting": "fine", "output": "keycard-l4" },
-    { "input": "keycard-l1", "setting": "very fine", "output": "keycard-l3" },
-    { "input": "phone", "setting": "fine", "output": "hacking-deck" },
-    { "input": "phone", "setting": "very fine", "output": null, "note": "The phone screams once and dissolves." },
-    { "input": "notebook", "setting": "very fine", "output": "raisa-dossier", "note": "The notebook now contains things you should not know." },
-    { "input": "scrap-metal", "setting": "fine", "output": "electronics" },
-    { "input": "lab-coat", "setting": "fine", "output": "kevlar-vest" },
-    { "input": "lab-coat", "setting": "very fine", "output": "hazmat-suit" },
-    { "input": "kevlar-vest", "setting": "fine", "output": "mtf-armor" },
-    { "input": "amnestic-a-kit", "setting": "1:1", "output": "amnestic-b-kit" },
-    { "input": "amnestic-a-kit", "setting": "fine", "output": "amnestic-c-kit" },
-    { "input": "orange-jumpsuit", "setting": "fine", "output": "lab-coat" },
-    { "input": "kant-counter", "setting": "very fine", "output": "eve-scanner" }
-  ],
-  "vendors": [
-    { "id": "wondertainment-store", "faction": "wondertainment", "name": "Wondertainment Toy Emporium", "stock": ["ration", "medkit", "flashlight", "effigy", "camera", "phone"], "markup": 1.3 },
-    { "id": "anderson-outlet", "faction": "anderson-robotics", "name": "Anderson Robotics Outlet", "stock": ["hacking-deck", "kevlar-vest", "scramble-goggles", "electronics", "pistol", "aic-subroutine", "aic-firewall"], "markup": 1.2 },
-    { "id": "prometheus-surplus", "faction": "prometheus-labs", "name": "Prometheus Labs Surplus", "stock": ["kant-counter", "eve-scanner", "akiva-counter", "everhart-resonator", "sra-portable", "mobile-amnestic-clinic"], "markup": 1.5 },
-    { "id": "occult-bazaar", "faction": "black-lodge", "name": "Bazaar Macabre", "stock": ["chalk", "salt", "blood-vial", "effigy", "ward-robe", "thaumic-focus"], "markup": 1.4 },
-    { "id": "hy-brasil-market", "faction": "hy-brasil", "name": "Hy-Brasil Market", "stock": ["chalk", "salt", "everhart-resonator", "ward-robe", "thaumic-focus", "medkit"], "markup": 1.1 },
-    { "id": "the-net-exchange", "faction": "pseudogenesis", "name": "The Net Exchange", "stock": ["aic-subroutine", "aic-firewall", "aic-scanner", "hacking-deck"], "markup": 1.0 },
-    { "id": "arcadia-commissary", "faction": "arcadia", "name": "Arcadia Commissary", "stock": ["ration", "medkit", "kevlar-vest", "pistol"], "markup": 1.2 }
-  ]
+ "menus": [
+  {
+   "id": "memory-souffle",
+   "name": "Memory soufflé",
+   "price": 180,
+   "effect": {
+    "kind": "crv",
+    "amount": 15,
+    "duration": 480
+   },
+   "description": "Light and airy. You remember things clearly for a while."
+  },
+  {
+   "id": "phoenix-broth",
+   "name": "Phoenix broth",
+   "price": 250,
+   "effect": {
+    "kind": "heal",
+    "amount": 35
+   },
+   "description": "Warms you to the bone; wounds close."
+  },
+  {
+   "id": "courage-tartare",
+   "name": "Courage tartare",
+   "price": 220,
+   "effect": {
+    "kind": "buff",
+    "amount": 3,
+    "duration": 480
+   },
+   "description": "Raw, red and emboldening."
+  },
+  {
+   "id": "eve-consomme",
+   "name": "Élan consommé",
+   "price": 300,
+   "effect": {
+    "kind": "eve",
+    "amount": 40
+   },
+   "description": "Clear broth humming with vital energy."
+  },
+  {
+   "id": "lethe-sorbet",
+   "name": "Lethe sorbet",
+   "price": 400,
+   "effect": {
+    "kind": "cure",
+    "amount": 5
+   },
+   "description": "Palate cleanser for body and mind."
+  },
+  {
+   "id": "centenarian-cake",
+   "name": "Centenarian cake",
+   "price": 2500,
+   "effect": {
+    "kind": "longevity",
+    "amount": 5
+   },
+   "description": "A slice of extra years."
+  }
+ ],
+ "insurance": [
+  {
+   "id": "gr-life",
+   "name": "Goldbaker-Reinz Mortality Bond",
+   "premium": 2000,
+   "payout": 50000,
+   "covers": [
+    "death"
+   ],
+   "description": "Pays your estate (or your next life) on death."
+  },
+  {
+   "id": "gr-limb",
+   "name": "Goldbaker-Reinz Injury Rider",
+   "premium": 800,
+   "payout": 5000,
+   "covers": [
+    "injury"
+   ],
+   "description": "Pays out once per day when you are badly hurt."
+  },
+  {
+   "id": "gr-anomalous",
+   "name": "Goldbaker-Reinz Anomalous Casualty Contract",
+   "premium": 6000,
+   "payout": 120000,
+   "covers": [
+    "death",
+    "anomalous"
+   ],
+   "description": "Covers death by anomalous causes. Read the fine print."
+  }
+ ],
+ "recipes": [
+  {
+   "id": "craft-kant-counter",
+   "name": "Improvised Kant Counter",
+   "inputs": [
+    "electronics",
+    "electronics",
+    "scrap-metal"
+   ],
+   "output": "kant-counter",
+   "skill": [
+    "engineering",
+    3
+   ],
+   "station": "workshop",
+   "description": "Hume meter from salvage."
+  },
+  {
+   "id": "craft-scramble",
+   "name": "Jury-rigged SCRAMBLE goggles",
+   "inputs": [
+    "electronics",
+    "electronics",
+    "scrap-metal"
+   ],
+   "output": "scramble-goggles",
+   "skill": [
+    "engineering",
+    4
+   ],
+   "station": "workshop",
+   "description": "Cognitohazard scrambler."
+  },
+  {
+   "id": "craft-sra",
+   "name": "Portable Scranton Reality Anchor",
+   "inputs": [
+    "electronics",
+    "electronics",
+    "electronics",
+    "scrap-metal",
+    "scrap-metal",
+    "scrap-metal"
+   ],
+   "output": "sra-portable",
+   "skill": [
+    "engineering",
+    6
+   ],
+   "station": "workshop",
+   "description": "Reality anchor harness."
+  },
+  {
+   "id": "craft-everhart",
+   "name": "Everhart Resonator",
+   "inputs": [
+    "electronics",
+    "electronics",
+    "chalk"
+   ],
+   "output": "everhart-resonator",
+   "skill": [
+    "thaumaturgy",
+    3
+   ],
+   "station": "workshop",
+   "description": "Electricity to EVE."
+  },
+  {
+   "id": "craft-focus",
+   "name": "Thaumic focus",
+   "inputs": [
+    "electronics",
+    "chalk",
+    "salt"
+   ],
+   "output": "thaumic-focus",
+   "skill": [
+    "thaumaturgy",
+    2
+   ],
+   "station": "workshop",
+   "description": "EVE-conducting wand."
+  },
+  {
+   "id": "craft-ward-robe",
+   "name": "Warded robe",
+   "inputs": [
+    "salt",
+    "salt",
+    "chalk"
+   ],
+   "output": "ward-robe",
+   "skill": [
+    "occult",
+    2
+   ],
+   "station": "altar",
+   "description": "Sigil-stitched protection."
+  },
+  {
+   "id": "craft-effigy",
+   "name": "Effigy",
+   "inputs": [
+    "chalk",
+    "salt"
+   ],
+   "output": "effigy",
+   "skill": [
+    "occult",
+    1
+   ],
+   "station": "altar",
+   "description": "A likeness for sympathetic workings."
+  },
+  {
+   "id": "craft-medkit",
+   "name": "Field medkit",
+   "inputs": [
+    "ration",
+    "salt"
+   ],
+   "output": "medkit",
+   "skill": [
+    "medicine",
+    2
+   ],
+   "station": "clinic",
+   "description": "Basic trauma kit."
+  },
+  {
+   "id": "craft-hacking-deck",
+   "name": "Hacking deck",
+   "inputs": [
+    "electronics",
+    "electronics",
+    "electronics"
+   ],
+   "output": "hacking-deck",
+   "skill": [
+    "hacking",
+    3
+   ],
+   "station": "workshop",
+   "description": "Intrusion kit."
+  },
+  {
+   "id": "craft-amnestic-a",
+   "name": "Synthesise Class-A amnestics",
+   "inputs": [
+    "y-909",
+    "medkit"
+   ],
+   "output": "amnestic-a-kit",
+   "skill": [
+    "medicine",
+    3
+   ],
+   "station": "clinic",
+   "description": "Y-909 refined into field amnestics."
+  }
+ ],
+ "refinery": [
+  {
+   "input": "pistol",
+   "setting": "rough",
+   "output": "scrap-metal"
+  },
+  {
+   "input": "pistol",
+   "setting": "coarse",
+   "output": "scrap-metal"
+  },
+  {
+   "input": "pistol",
+   "setting": "1:1",
+   "output": "combat-knife"
+  },
+  {
+   "input": "pistol",
+   "setting": "fine",
+   "output": "rifle"
+  },
+  {
+   "input": "pistol",
+   "setting": "very fine",
+   "output": "thaumic-focus",
+   "note": "It hums with intent."
+  },
+  {
+   "input": "ration",
+   "setting": "fine",
+   "output": "medkit"
+  },
+  {
+   "input": "medkit",
+   "setting": "fine",
+   "output": "mnestic-w-kit"
+  },
+  {
+   "input": "keycard-l1",
+   "setting": "fine",
+   "output": "keycard-l2"
+  },
+  {
+   "input": "keycard-l2",
+   "setting": "fine",
+   "output": "keycard-l3"
+  },
+  {
+   "input": "keycard-l3",
+   "setting": "fine",
+   "output": "keycard-l4"
+  },
+  {
+   "input": "keycard-l1",
+   "setting": "very fine",
+   "output": "keycard-l3"
+  },
+  {
+   "input": "phone",
+   "setting": "fine",
+   "output": "hacking-deck"
+  },
+  {
+   "input": "phone",
+   "setting": "very fine",
+   "output": null,
+   "note": "The phone screams once and dissolves."
+  },
+  {
+   "input": "notebook",
+   "setting": "very fine",
+   "output": "raisa-dossier",
+   "note": "The notebook now contains things you should not know."
+  },
+  {
+   "input": "scrap-metal",
+   "setting": "fine",
+   "output": "electronics"
+  },
+  {
+   "input": "lab-coat",
+   "setting": "fine",
+   "output": "kevlar-vest"
+  },
+  {
+   "input": "lab-coat",
+   "setting": "very fine",
+   "output": "hazmat-suit"
+  },
+  {
+   "input": "kevlar-vest",
+   "setting": "fine",
+   "output": "mtf-armor"
+  },
+  {
+   "input": "amnestic-a-kit",
+   "setting": "1:1",
+   "output": "amnestic-b-kit"
+  },
+  {
+   "input": "amnestic-a-kit",
+   "setting": "fine",
+   "output": "amnestic-c-kit"
+  },
+  {
+   "input": "orange-jumpsuit",
+   "setting": "fine",
+   "output": "lab-coat"
+  },
+  {
+   "input": "kant-counter",
+   "setting": "very fine",
+   "output": "eve-scanner"
+  },
+  {
+   "input": "ration",
+   "setting": "very fine",
+   "output": "scp-500-pill",
+   "note": "The output booth holds a single red pill. Nobody believes you."
+  }
+ ],
+ "vendors": [
+  {
+   "id": "wondertainment-store",
+   "faction": "wondertainment",
+   "name": "Wondertainment Toy Emporium",
+   "stock": [
+    "ration",
+    "medkit",
+    "flashlight",
+    "effigy",
+    "camera",
+    "phone"
+   ],
+   "markup": 1.3
+  },
+  {
+   "id": "anderson-outlet",
+   "faction": "anderson-robotics",
+   "name": "Anderson Robotics Outlet",
+   "stock": [
+    "hacking-deck",
+    "kevlar-vest",
+    "scramble-goggles",
+    "electronics",
+    "pistol",
+    "aic-subroutine",
+    "aic-firewall"
+   ],
+   "markup": 1.2
+  },
+  {
+   "id": "prometheus-surplus",
+   "faction": "prometheus-labs",
+   "name": "Prometheus Labs Surplus",
+   "stock": [
+    "kant-counter",
+    "eve-scanner",
+    "akiva-counter",
+    "everhart-resonator",
+    "sra-portable",
+    "mobile-amnestic-clinic"
+   ],
+   "markup": 1.5
+  },
+  {
+   "id": "occult-bazaar",
+   "faction": "black-lodge",
+   "name": "Bazaar Macabre",
+   "stock": [
+    "chalk",
+    "salt",
+    "blood-vial",
+    "effigy",
+    "ward-robe",
+    "thaumic-focus"
+   ],
+   "markup": 1.4
+  },
+  {
+   "id": "hy-brasil-market",
+   "faction": "hy-brasil",
+   "name": "Hy-Brasil Market",
+   "stock": [
+    "chalk",
+    "salt",
+    "everhart-resonator",
+    "ward-robe",
+    "thaumic-focus",
+    "medkit"
+   ],
+   "markup": 1.1
+  },
+  {
+   "id": "the-net-exchange",
+   "faction": "pseudogenesis",
+   "name": "The Net Exchange",
+   "stock": [
+    "aic-subroutine",
+    "aic-firewall",
+    "aic-scanner",
+    "hacking-deck"
+   ],
+   "markup": 1.0
+  },
+  {
+   "id": "arcadia-commissary",
+   "faction": "arcadia",
+   "name": "Arcadia Commissary",
+   "stock": [
+    "ration",
+    "medkit",
+    "kevlar-vest",
+    "pistol"
+   ],
+   "markup": 1.2
+  }
+ ]
 }

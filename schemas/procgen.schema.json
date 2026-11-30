@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "procgen.schema.json", "title": "ProceduralAnomalyTables",
+  "type": "object", "additionalProperties": false, "required": ["triggers", "vectors", "flaws", "origins", "forms", "adjectives"],
+  "properties": {
+    "triggers": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["id", "text"], "properties": { "id": { "type": "string" }, "text": { "type": "string" } } } },
+    "vectors": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["id", "text", "signature", "template", "manifestation"], "properties": { "id": { "type": "string" }, "text": { "type": "string" }, "signature": { "$ref": "common.schema.json#/$defs/signatureKind" }, "template": { "type": "string" }, "manifestation": { "enum": ["actor", "item", "location", "global"] } } } },
+    "flaws": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["id", "text", "driftMult"], "properties": { "id": { "type": "string" }, "text": { "type": "string" }, "driftMult": { "type": "number", "minimum": 0 } } } },
+    "origins": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["id", "faction", "text"], "properties": { "id": { "type": "string" }, "faction": { "type": ["string", "null"] }, "text": { "type": "string" } } } },
+    "forms": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "adjectives": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+  }
+}

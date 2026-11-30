@@ -1,0 +1,47 @@
+{
+  "clearance": [
+    { "level": 1, "abbr": "UR", "name": "Unrestricted", "description": "Available to all salaried staff." },
+    { "level": 2, "abbr": "RS", "name": "Restricted", "description": "Staff directly involved with the anomaly." },
+    { "level": 3, "abbr": "CF", "name": "Confidential", "description": "Senior staff and task-force personnel." },
+    { "level": 4, "abbr": "SC", "name": "Secret", "description": "Site administrators and directors." },
+    { "level": 5, "abbr": "TS", "name": "Top Secret", "description": "The Ethics Committee and the O5 Council." },
+    { "level": 6, "abbr": "CTS", "name": "Cosmic Top Secret", "description": "Strictly at O5 Council discretion." }
+  ],
+  "containment": [
+    { "id": "safe", "name": "Safe", "description": "Reliably contained.", "driftPerHour": 0.04 },
+    { "id": "euclid", "name": "Euclid", "description": "Default for autonomous, sapient or poorly understood anomalies.", "driftPerHour": 0.2 },
+    { "id": "keter", "name": "Keter", "description": "Difficult to contain consistently or reliably.", "driftPerHour": 0.55 },
+    { "id": "neutralized", "name": "Neutralized", "description": "No longer anomalous, or destroyed.", "driftPerHour": 0 },
+    { "id": "pending", "name": "Pending", "description": "Classification not yet determined.", "driftPerHour": 0.3 },
+    { "id": "explained", "name": "Explained", "description": "Fully understood by mainstream science.", "driftPerHour": 0 },
+    { "id": "esoteric", "name": "Esoteric", "description": "Uses a secondary class.", "driftPerHour": 0.35 }
+  ],
+  "secondary": [
+    { "id": "thaumiel", "name": "Thaumiel", "description": "Used to contain or counteract other anomalies (e.g. SCP-3000)." },
+    { "id": "apollyon", "name": "Apollyon", "description": "Uncontainable; expected to bring about the end of the world." },
+    { "id": "archon", "name": "Archon", "description": "Could be contained, but containing it causes severe fallout." },
+    { "id": "cernunnos", "name": "Cernunnos", "description": "Containable in theory; blocked by logistical or ethical limits." },
+    { "id": "hiemal", "name": "Hiemal", "description": "Two or more anomalies that contain one another." },
+    { "id": "tiamat", "name": "Tiamat", "description": "Containment requires open, Veil-breaking warfare." },
+    { "id": "ticonderoga", "name": "Ticonderoga", "description": "Uncontainable, but needs no containment." },
+    { "id": "decommissioned", "name": "Decommissioned", "description": "Deliberately destroyed by the Foundation." },
+    { "id": "uncontained", "name": "Uncontained", "description": "Currently outside containment." },
+    { "id": "maksur", "name": "Maksur", "description": "Divided into components that must never be reunited." },
+    { "id": "aegis", "name": "Aegis", "description": "Protects against other anomalies (as referenced at Site-43)." },
+    { "id": "entos", "name": "Entos", "description": "Esoteric class referenced at Site-43; doctrine configurable." }
+  ],
+  "disruption": [
+    { "id": "dark", "rank": 1, "name": "Dark", "veilDrainPerHour": 0, "description": "Almost no Veil impact." },
+    { "id": "vlam", "rank": 2, "name": "Vlam", "veilDrainPerHour": 0.05, "description": "Local, easily covered up." },
+    { "id": "keneq", "rank": 3, "name": "Keneq", "veilDrainPerHour": 0.15, "description": "Regional disruption." },
+    { "id": "ekhi", "rank": 4, "name": "Ekhi", "veilDrainPerHour": 0.4, "description": "National or global disruption." },
+    { "id": "amida", "rank": 5, "name": "Amida", "veilDrainPerHour": 1.0, "description": "Planetary-scale disruption." }
+  ],
+  "risk": [
+    { "id": "notice", "rank": 1, "name": "Notice", "lethality": 0.2, "description": "Little to no harm." },
+    { "id": "caution", "rank": 2, "name": "Caution", "lethality": 0.4, "description": "Minor harm." },
+    { "id": "warning", "rank": 3, "name": "Warning", "lethality": 0.6, "description": "Significant harm." },
+    { "id": "danger", "rank": 4, "name": "Danger", "lethality": 0.8, "description": "Severe harm or death." },
+    { "id": "critical", "rank": 5, "name": "Critical", "lethality": 1.0, "description": "Death or worse." }
+  ]
+}

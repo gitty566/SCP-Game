@@ -32,9 +32,9 @@ export function stepBlocked(world: ReadonlyWorld, content: ContentRegistry, id: 
   if (hasStatus(world, id, 'bound')) return 'You are bound in place.';
   if (hasStatus(world, id, 'decontaminating')) return 'Decontamination in progress.';
   const an = world.get(id, 'Anomaly');
-  if (an?.status === 'contained' && an.cell) {
+  if (an?.status === 'contained' || an?.status === 'dormant') {
     const c = an.cell;
-    if (nx < c.x || ny < c.y || nx >= c.x + c.w || ny >= c.y + c.h) return 'Contained.';
+    if (!c || nx < c.x || ny < c.y || nx >= c.x + c.w || ny >= c.y + c.h) return 'Contained.';
   }
   const cleared = canPassSecured(world, content, id);
   const opts = { incorporeal: hasTrait(world, id, 'incorporeal'), cleared, ignoreSeals: hasTrait(world, id, 'corroder') };

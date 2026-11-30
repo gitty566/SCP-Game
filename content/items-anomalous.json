@@ -1,0 +1,7 @@
+[
+  { "id": "scp-006-water", "name": "Vial of SCP-006", "kind": "consumable", "description": "Water from the Fountain of Youth.", "value": 90000, "anomaly": "scp-006", "effects": [{ "kind": "heal", "amount": 60 }, { "kind": "longevity", "amount": 20 }], "tags": ["anomalous-item"] },
+  { "id": "scp-500-pill", "name": "SCP-500 pill", "kind": "consumable", "description": "Panacea. Cures everything.", "value": 150000, "anomaly": "scp-500", "effects": [{ "kind": "cure", "amount": 100 }], "tags": ["anomalous-item"] },
+  { "id": "scp-140-chronicle", "name": "SCP-140 (An Incomplete Chronicle)", "kind": "anomalous", "description": "Do not write in it.", "value": 400000, "anomaly": "scp-140", "tags": ["anomalous-item", "chronicle"] },
+  { "id": "scp-871-slice", "name": "Slice of SCP-871", "kind": "consumable", "description": "Delicious. Eat it before it becomes two.", "value": 20, "anomaly": "scp-871", "effects": [{ "kind": "heal", "amount": 3 }], "tags": ["anomalous-item"] },
+  { "id": "y-909", "name": "Y-909 extract", "kind": "material", "description": "Amnestic precursor harvested from SCP-3000. Handle with gloves and a stable sense of self.", "value": 25000, "anomaly": "scp-3000", "tags": ["amnestic-precursor"] }
+]

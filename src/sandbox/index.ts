@@ -89,3 +89,4 @@ export * from './dispatch.ts';
 export * from './npc-ai.ts';
 export * from './economy.ts';
 export * from './missions.ts';
+export * from './metrics.ts';

@@ -1,0 +1,44 @@
+{
+  "triggers": [
+    { "id": "observed", "text": "when observed" }, { "id": "unobserved", "text": "whenever no one is watching" }, { "id": "touched", "text": "on skin contact" },
+    { "id": "heard", "text": "when its sound is heard" }, { "id": "sleep", "text": "while nearby subjects sleep" }, { "id": "read", "text": "when its text is read" },
+    { "id": "dark", "text": "in total darkness" }, { "id": "mirror", "text": "when reflected" }, { "id": "music", "text": "in the presence of music" },
+    { "id": "anniversary", "text": "on a specific calendar date" }, { "id": "named", "text": "when its name is spoken" }, { "id": "counted", "text": "when someone counts its parts" }
+  ],
+  "vectors": [
+    { "id": "hume", "text": "rewrites local reality", "signature": "hume", "template": "reality-child", "manifestation": "actor" },
+    { "id": "thaumic", "text": "radiates Aspect energy that warps flesh", "signature": "thaumic", "template": "generic-hazard", "manifestation": "actor" },
+    { "id": "theological", "text": "draws worship and strips faith from others", "signature": "theological", "template": "passive", "manifestation": "item" },
+    { "id": "memetic", "text": "implants a compulsive idea", "signature": "memetic", "template": "generic-hazard", "manifestation": "item" },
+    { "id": "antimemetic", "text": "erases itself from every memory", "signature": "antimemetic", "template": "antimeme-predator", "manifestation": "actor" },
+    { "id": "biological", "text": "spreads a transformative contagion", "signature": "biological", "template": "generic-hostile", "manifestation": "actor" },
+    { "id": "temporal", "text": "loops short stretches of time", "signature": "temporal", "template": "passive", "manifestation": "item" },
+    { "id": "spatial", "text": "opens doors to elsewhere", "signature": "spatial", "template": "generic-hostile", "manifestation": "actor" },
+    { "id": "narrative", "text": "imposes a plot on bystanders", "signature": "narrative", "template": "pataphysical", "manifestation": "actor" },
+    { "id": "replication", "text": "copies itself", "signature": "biological", "template": "replicator", "manifestation": "actor" },
+    { "id": "predatory", "text": "hunts the living", "signature": "general", "template": "generic-hostile", "manifestation": "actor" },
+    { "id": "consumptive", "text": "consumes matter to grow", "signature": "spatial", "template": "generic-hostile", "manifestation": "actor" }
+  ],
+  "flaws": [
+    { "id": "power", "text": "Containment depends on uninterrupted power.", "driftMult": 1.4 },
+    { "id": "sra", "text": "Containment requires a continuously running Scranton Reality Anchor.", "driftMult": 1.2 },
+    { "id": "fatigue", "text": "Staff assigned to it suffer cumulative fatigue.", "driftMult": 1.3 },
+    { "id": "ritual", "text": "A daily ritual must be performed exactly.", "driftMult": 1.5 },
+    { "id": "sensory", "text": "It must never be seen by more than one person at a time.", "driftMult": 1.6 },
+    { "id": "boredom", "text": "It escapes when bored.", "driftMult": 1.2 },
+    { "id": "none", "text": "No known containment weakness.", "driftMult": 0.8 },
+    { "id": "sympathy", "text": "It responds to kindness, and escapes when treated as an object.", "driftMult": 1.1 }
+  ],
+  "origins": [
+    { "id": "wondertainment", "faction": "wondertainment", "text": "bears a Dr. Wondertainment logo" },
+    { "id": "factory", "faction": "the-factory", "text": "carries a Factory serial plate" },
+    { "id": "sarkic", "faction": "sarkic-cults", "text": "is grown from Sarkic flesh" },
+    { "id": "mekhanite", "faction": "church-broken-god", "text": "contains brass Mekhanite components" },
+    { "id": "awcy", "faction": "awcy", "text": "is signed by an AWCY? anartist" },
+    { "id": "prometheus", "faction": "prometheus-labs", "text": "has a Prometheus Labs asset tag" },
+    { "id": "unknown", "faction": null, "text": "is of unknown origin" },
+    { "id": "goc", "faction": "goc", "text": "is a failed GOC weapons project" }
+  ],
+  "forms": ["a porcelain doll", "a vending machine", "a sedan", "a lighthouse lens", "a house cat", "a radio", "a staircase", "a chess set", "a wedding dress", "a jar of honey", "a swing set", "a tuba", "a mannequin", "a library card", "a weather balloon", "a hospital bed"],
+  "adjectives": ["Hungry", "Whispering", "Patient", "Hollow", "Grinning", "Recursive", "Weeping", "Clockwork", "Borrowed", "Unfinished", "Lonely", "Polite", "Infinite", "Second", "Quiet", "Gilded"]
+}

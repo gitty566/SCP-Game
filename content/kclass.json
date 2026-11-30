@@ -1,0 +1,669 @@
+[
+ {
+  "id": "lifted-veil",
+  "code": "Lifted Veil",
+  "name": "Broken Masquerade",
+  "description": "Veil Integrity has reached 0%. The public knows. Global restructuring begins, along with Vanguard and UN debates.",
+  "trigger": {
+   "any": [
+    {
+     "metric": "veil",
+     "op": "<=",
+     "value": 0
+    },
+    {
+     "flag": "veilBroken"
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "set-flag",
+    "flag": "veilLifted"
+   },
+   {
+    "kind": "faction-strength",
+    "faction": "vanguard",
+    "value": 60
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "unveiled-world",
+    "global-class-e",
+    "open-diplomacy"
+   ],
+   "description": "Play on in an unveiled world. Overwatch can attempt a global Class-E Ennui dispersal."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000",
+   "global-amnestic"
+  ],
+  "canonBasis": "primary",
+  "precedence": 10
+ },
+ {
+  "id": "ik",
+  "code": "IK-Class",
+  "name": "Collapse of Global Civilization",
+  "description": "Disasters, natural or eigenweapon-made, have shattered global infrastructure.",
+  "trigger": {
+   "any": [
+    {
+     "metric": "infrastructure",
+     "op": "<=",
+     "value": 25
+    },
+    {
+     "metric": "earthDestruction",
+     "op": ">=",
+     "value": 30
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "add-metric",
+    "metric": "humanity",
+    "value": -30
+   },
+   {
+    "kind": "veil",
+    "value": 20
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "post-collapse-survival"
+   ],
+   "description": "Survive among fractured Sites and GoI warlords."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "secondary",
+  "precedence": 20
+ },
+ {
+  "id": "sk",
+  "code": "RK/SK-Class",
+  "name": "Out-Competition / Dominance Shift",
+  "description": "An anomalous species or civilisation has supplanted humanity.",
+  "trigger": {
+   "metric": "dominanceShift",
+   "op": ">=",
+   "value": 100
+  },
+  "effects": [
+   {
+    "kind": "add-metric",
+    "metric": "humanity",
+    "value": -40
+   },
+   {
+    "kind": "schedule",
+    "scenario": "adk",
+    "afterTicks": 525600
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "play-dominant-power",
+    "human-resistance"
+   ],
+   "description": "Play as the dominant non-human power or as the human resistance underground."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "primary",
+  "precedence": 30
+ },
+ {
+  "id": "gh0",
+  "code": "GH-0/GK-Class",
+  "name": "Dead / Hostile Greenhouse",
+  "description": "Humanity is endangered or extinct while Earth stays habitable, or the climate inverts.",
+  "trigger": {
+   "any": [
+    {
+     "all": [
+      {
+       "metric": "humanity",
+       "op": "<=",
+       "value": 5
+      },
+      {
+       "metric": "habitability",
+       "op": ">=",
+       "value": 50
+      }
+     ]
+    },
+    {
+     "metric": "habitability",
+     "op": "<=",
+     "value": 15
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "set-flag",
+    "flag": "greenhouse"
+   },
+   {
+    "kind": "kill-unprotected",
+    "fraction": 0.9,
+    "protectedBy": [
+     "digital",
+     "undead",
+     "off-world",
+     "extradimensional",
+     "cosmic",
+     "scp-2000"
+    ]
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "aic-survival",
+    "type-grey-survival",
+    "enclave-survival",
+    "scp-2000-reset"
+   ],
+   "description": "Survive as a .aic, a Type Grey or an enclave survivor, or reset humanity through SCP-2000."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "primary",
+  "precedence": 40
+ },
+ {
+  "id": "ak",
+  "code": "AK-Class",
+  "name": "Perceptual Madness",
+  "description": "Global memetic corruption: human perception can no longer be trusted.",
+  "trigger": {
+   "metric": "memeticCorruption",
+   "op": ">=",
+   "value": 100
+  },
+  "effects": [
+   {
+    "kind": "set-flag",
+    "flag": "perceptualMadness"
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "high-crv-survival",
+    "mnestic-refuge",
+    "omega-0-refuge"
+   ],
+   "description": "Endure with high CRV, mnestics, or a digital refuge with Omega-0."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "secondary",
+  "precedence": 50
+ },
+ {
+  "id": "ek",
+  "code": "EK-Class",
+  "name": "End of Consciousness",
+  "description": "Human consciousness has been obliterated or replaced.",
+  "trigger": {
+   "metric": "memeticCorruption",
+   "op": ">=",
+   "value": 200
+  },
+  "effects": [
+   {
+    "kind": "kill-unprotected",
+    "fraction": 0.95,
+    "protectedBy": [
+     "digital",
+     "iwt",
+     "extradimensional",
+     "cosmic",
+     "scp-2000"
+    ]
+   },
+   {
+    "kind": "set-metric",
+    "metric": "humanity",
+    "value": 3
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "omega-0-refuge",
+    "digital-survival"
+   ],
+   "description": "Only informational constructs and the shielded remain."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "primary",
+  "precedence": 55
+ },
+ {
+  "id": "dk",
+  "code": "DK-Class",
+  "name": "Reality Invasion",
+  "description": "An alternate-universe empire invades through an opened portal.",
+  "trigger": {
+   "metric": "portalPressure",
+   "op": ">=",
+   "value": 100
+  },
+  "effects": [
+   {
+    "kind": "add-metric",
+    "metric": "humanity",
+    "value": -20
+   },
+   {
+    "kind": "add-metric",
+    "metric": "infrastructure",
+    "value": -30
+   },
+   {
+    "kind": "veil",
+    "value": 0
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "total-war",
+    "collaboration"
+   ],
+   "description": "Defend Earth in total war, or collaborate with the occupiers."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "primary",
+  "precedence": 60
+ },
+ {
+  "id": "adk",
+  "code": "ADK-Class",
+  "name": "Complete Anomalous Destabilization",
+  "description": "One to three years after an extinction or dominance shift, the anomalous reclaims the Earth.",
+  "trigger": {
+   "flag": "adkForced"
+  },
+  "effects": [
+   {
+    "kind": "set-metric",
+    "metric": "realityFracture",
+    "value": 500
+   },
+   {
+    "kind": "veil",
+    "value": 0
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "reclaimed-earth-exploration"
+   ],
+   "description": "Explore a high-chaos Earth reclaimed by the anomalous."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "primary",
+  "precedence": 65
+ },
+ {
+  "id": "nk",
+  "code": "NK-Class",
+  "name": "\"Grey Goo\" Self-Replication",
+  "description": "Exponential replicators (nanomachines, or SCP-871's cakes) are consuming planetary mass.",
+  "trigger": {
+   "metric": "replicatorMass",
+   "op": ">=",
+   "value": 1000000
+  },
+  "effects": [
+   {
+    "kind": "destroy-layer",
+    "layer": "baseline",
+    "fraction": 0.6
+   },
+   {
+    "kind": "add-metric",
+    "metric": "habitability",
+    "value": -60
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "lunar-evacuation",
+    "way-exodus",
+    "ad-astra-exodus"
+   ],
+   "description": "Evacuate to Lunar Area-32, through the Ways, or off-world."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "secondary",
+  "precedence": 70
+ },
+ {
+  "id": "hk",
+  "code": "HK-Class",
+  "name": "Deific Subjugation",
+  "description": "A Pluripotent Entity, or a Type Black, conquers Earth under divine dominion.",
+  "trigger": {
+   "any": [
+    {
+     "metric": "hkPressure",
+     "op": ">=",
+     "value": 100
+    },
+    {
+     "metric": "deificFollowers",
+     "op": ">=",
+     "value": 200
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "set-flag",
+    "flag": "deificDominion"
+   },
+   {
+    "kind": "veil",
+    "value": 0
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "rule-as-deity",
+    "tactical-theology-rebellion"
+   ],
+   "description": "Rule as the sovereign deity, or lead a Tactical Theology rebellion."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000"
+  ],
+  "canonBasis": "primary",
+  "precedence": 75
+ },
+ {
+  "id": "ck",
+  "code": "CK-Class",
+  "name": "Reality Restructuring",
+  "description": "A reality bender, deity or retrocausal artefact (such as SCP-140) has rewritten history or physics.",
+  "trigger": {
+   "any": [
+    {
+     "metric": "daeviteResurgence",
+     "op": ">=",
+     "value": 100
+    },
+    {
+     "flag": "realityRewritten"
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "set-flag",
+    "flag": "restructured"
+   },
+   {
+    "kind": "faction-strength",
+    "faction": "daevites",
+    "value": 80
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "regenerated-world"
+   ],
+   "description": "The world regenerates around the new history. Reality-anchored and temporally protected actors keep their old memories."
+  },
+  "recoverable": false,
+  "canonBasis": "primary",
+  "precedence": 80
+ },
+ {
+  "id": "omega-k",
+  "code": "ΩK-Class",
+  "name": "End of Death",
+  "description": "Death has ceased. Decay and injury go on forever without release.",
+  "trigger": {
+   "metric": "deathFailure",
+   "op": ">=",
+   "value": 100
+  },
+  "effects": [
+   {
+    "kind": "set-flag",
+    "flag": "deathEnded"
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "immortality-ethics",
+    "consciousness-transfer"
+   ],
+   "description": "A permanent canon transition into immortality ethics and consciousness transfer."
+  },
+  "recoverable": false,
+  "canonBasis": "primary",
+  "precedence": 85
+ },
+ {
+  "id": "xk-salted",
+  "code": "XK-Class (Salted Earth)",
+  "name": "End-of-the-World: Salted Earth",
+  "description": "Sterilisation leaves ruins and no humans.",
+  "trigger": {
+   "metric": "humanity",
+   "op": "<=",
+   "value": 0
+  },
+  "effects": [
+   {
+    "kind": "kill-unprotected",
+    "fraction": 1,
+    "protectedBy": [
+     "off-world",
+     "extradimensional",
+     "cosmic",
+     "scp-2000",
+     "digital"
+    ]
+   },
+   {
+    "kind": "set-metric",
+    "metric": "humanity",
+    "value": 0
+   },
+   {
+    "kind": "set-flag",
+    "flag": "earthSalted"
+   },
+   {
+    "kind": "schedule",
+    "scenario": "adk",
+    "afterTicks": 1051200
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "off-world-survival",
+    "scp-2000-recovery",
+    "temporal-reset"
+   ],
+   "description": "Survive off-world, or restore humanity with SCP-2000."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000",
+   "temporal"
+  ],
+  "canonBasis": "secondary",
+  "precedence": 90
+ },
+ {
+  "id": "xk-scorched",
+  "code": "XK-Class (Scorched Earth)",
+  "name": "End-of-the-World: Scorched Earth",
+  "description": "Physical planet-cracking destruction.",
+  "trigger": {
+   "any": [
+    {
+     "metric": "devourerChains",
+     "op": "<=",
+     "value": 0
+    },
+    {
+     "metric": "earthDestruction",
+     "op": ">=",
+     "value": 60
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "destroy-layer",
+    "layer": "baseline",
+    "fraction": 1
+   },
+   {
+    "kind": "destroy-layer",
+    "layer": "nexus",
+    "fraction": 1
+   },
+   {
+    "kind": "kill-unprotected",
+    "fraction": 1,
+    "protectedBy": [
+     "off-world",
+     "extradimensional",
+     "cosmic",
+     "scp-2000"
+    ]
+   },
+   {
+    "kind": "set-metric",
+    "metric": "humanity",
+    "value": 0
+   },
+   {
+    "kind": "set-metric",
+    "metric": "habitability",
+    "value": 0
+   },
+   {
+    "kind": "set-flag",
+    "flag": "earthLost"
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "lunar-area-32",
+    "corbenic",
+    "alagadda",
+    "ways",
+    "scp-2000-recovery",
+    "temporal-reset"
+   ],
+   "description": "Survive off-world (Lunar Area-32, Corbenic, Alagadda, the Ways), or recover through SCP-2000 or a temporal reset."
+  },
+  "recoverable": true,
+  "recoveryVia": [
+   "scp-2000",
+   "temporal"
+  ],
+  "canonBasis": "secondary",
+  "precedence": 95
+ },
+ {
+  "id": "zk",
+  "code": "ZK-Class",
+  "name": "Reality Failure",
+  "description": "Local or universal physics and existence are unravelling (SCP-3999, a Voruteut breach).",
+  "trigger": {
+   "any": [
+    {
+     "metric": "narrativeInstability",
+     "op": ">=",
+     "value": 100
+    },
+    {
+     "metric": "rakmouLeusan",
+     "op": "<=",
+     "value": 0
+    },
+    {
+     "metric": "realityFracture",
+     "op": ">=",
+     "value": 2000
+    }
+   ]
+  },
+  "effects": [
+   {
+    "kind": "destroy-layer",
+    "layer": "baseline",
+    "fraction": 1
+   },
+   {
+    "kind": "destroy-layer",
+    "layer": "nexus",
+    "fraction": 1
+   },
+   {
+    "kind": "destroy-layer",
+    "layer": "freeport",
+    "fraction": 1
+   },
+   {
+    "kind": "kill-unprotected",
+    "fraction": 1,
+    "protectedBy": [
+     "extradimensional",
+     "cosmic",
+     "pataphysical"
+    ]
+   },
+   {
+    "kind": "set-flag",
+    "flag": "realityFailed"
+   }
+  ],
+  "continuation": {
+   "modes": [
+    "way-escape",
+    "pataphysical-escape"
+   ],
+   "description": "Irreversible for the baseline universe. Survival means escaping through a Way, or pataphysically, into another reality."
+  },
+  "recoverable": false,
+  "canonBasis": "primary",
+  "precedence": 100
+ }
+]
