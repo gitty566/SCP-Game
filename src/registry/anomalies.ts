@@ -11,6 +11,7 @@ import type { Ctx, Kernel, QueuedAction } from '../core/kernel.ts';
 import type { EntityId, MapZone } from '../core/components.ts';
 import type { SCPDef, SignatureKind } from '../content/types.ts';
 import { chebyshev, isPassable, zonesAt } from '../core/grid.ts';
+import { Rng } from '../core/rng.ts';
 import { addStatus, hasStatus, isAliveActor, revive } from '../parascience/biology.ts';
 import { remember } from '../parascience/memory.ts';
 import { awardMerit } from '../actors/progression.ts';
@@ -69,12 +70,27 @@ export function spawnAnomaly(ctx: Ctx, def: SCPDef, district: string, opts: { st
   if (reg.entities[def.id] !== undefined && w.isAlive(reg.entities[def.id])) return reg.entities[def.id];
   const map = w.res('maps')[district];
   if (!map) return null;
-  const cell = opts.x === undefined ? freeCell(w, district) : undefined;
-  let x = opts.x ?? (cell ? cell.x + 1 : Math.floor(map.width / 2));
-  let y = opts.y ?? (cell ? cell.y + 1 : Math.floor(map.height / 2));
+  const rng = new Rng(`${w.seed}:spawn-anomaly:${def.id}`);
+  const zoneTile = (kinds: string[]): [number, number] | null => {
+    const zones = map.zones.filter((z) => kinds.includes(z.kind));
+    for (let t = 0; t < 60 && zones.length; t++) {
+      const z = rng.pick(zones);
+      const tx = rng.int(z.x + 1, z.x + z.w - 2), ty = rng.int(z.y + 1, z.y + z.h - 2);
+      if (isPassable(map, tx, ty) && !zonesAt(map, tx, ty).some((zz) => zz.kind === 'cell') && !w.at(district, tx, ty).some((e) => w.has(e, 'Blocker') || w.has(e, 'ItemPile'))) return [tx, ty];
+    }
+    return null;
+  };
+  const isItem = def.manifestation === 'item';
+  let cell = opts.x === undefined && !isItem ? freeCell(w, district) : undefined;
+  let makeshift: [number, number] | null = null;
+  if (opts.x === undefined && !isItem && !cell) makeshift = zoneTile(['containment', 'reliquary', 'unit-bio', 'unit-dimensional', 'storage']);
+  const itemSpot = opts.x === undefined && isItem ? zoneTile(['storage', 'reliquary', 'archive', 'research']) : null;
+  let x = opts.x ?? (cell ? cell.x + 1 : makeshift ? makeshift[0] : itemSpot ? itemSpot[0] : Math.floor(map.width / 2));
+  let y = opts.y ?? (cell ? cell.y + 1 : makeshift ? makeshift[1] : itemSpot ? itemSpot[1] : Math.floor(map.height / 2));
   if (!isPassable(map, x, y)) { const f = nearestFree(w, map, x, y); if (f) [x, y] = f; }
+  if (makeshift) cell = { id: `makeshift-${def.id}`, kind: 'cell', x: x - 1, y: y - 1, w: 1, h: 1 } as MapZone;
   const id = w.create();
-  if (def.manifestation === 'item') {
+  if (isItem) {
     const itemId = String(def.behavior.params?.item ?? '');
     if (!ctx.content.has('items', itemId)) { w.destroy(id); return null; }
     w.add(id, 'ItemPile', { items: [{ uid: 1, id: itemId, qty: def.id === 'scp-500' ? 3 : 1 }] });
@@ -98,7 +114,8 @@ export function spawnAnomaly(ctx: Ctx, def: SCPDef, district: string, opts: { st
     w.add(id, 'Actor', { species: 'human', overlays: [], age: 0, lifespanYears: 1000, sapient: true });
   }
   const status = opts.status ?? (cell ? 'contained' : 'uncontained');
-  w.add(id, 'Anomaly', { scp: def.id, status, integrity: 100, cell: cell ? { x: cell.x, y: cell.y, w: cell.w, h: cell.h } : null, home: def.home ?? district, state: {} });
+  const cellRect = makeshift ? { x, y, w: 1, h: 1 } : cell ? { x: cell.x, y: cell.y, w: cell.w, h: cell.h } : null;
+  w.add(id, 'Anomaly', { scp: def.id, status, integrity: 100, cell: cellRect, home: def.home ?? district, state: makeshift ? { makeshift: true } : {} });
   w.add(id, 'Blocker', {});
   if (def.behavior.template === 'reality-child' || (def.signature.hume ?? 0) >= 200) {
     w.add(id, 'Hume', { hi: 2, bretons: 120, maxBretons: 120, anchorExposure: 0, lockedUntil: 0 });
@@ -182,8 +199,10 @@ export function recontain(ctx: Ctx, id: EntityId, by: EntityId | null): boolean 
   if (s) s.effects = s.effects.filter((e) => e.id !== 'bound');
   const homeMap = w.hasRes('maps') ? w.res('maps')[an.home] : undefined;
   if (homeMap) {
-    const cellFree = an.cell && !w.at(an.home, an.cell.x + 1, an.cell.y + 1).some((e) => e !== id && w.has(e, 'Blocker'));
-    if (an.cell && cellFree) w.move(id, an.cell.x + 1, an.cell.y + 1, an.home);
+    const c0 = an.cell;
+    const cx = c0 ? c0.x + Math.floor(c0.w / 2) : 0, cy = c0 ? c0.y + Math.floor(c0.h / 2) : 0;
+    const cellFree = c0 && !w.at(an.home, cx, cy).some((e) => e !== id && w.has(e, 'Blocker'));
+    if (c0 && cellFree) w.move(id, cx, cy, an.home);
     else {
       const cell = freeCell(w, an.home);
       if (cell) { an.cell = { x: cell.x, y: cell.y, w: cell.w, h: cell.h }; w.move(id, cell.x + 1, cell.y + 1, an.home); }

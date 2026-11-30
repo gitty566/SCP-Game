@@ -162,7 +162,7 @@ export function enterLocation(ctx: Ctx, entity: EntityId, locId: string, opts: A
   if (w.has(entity, 'Player')) {
     w.setActiveDistricts([locId]);
     const loc = ctx.content.must('locations', locId);
-    ctx.log(`${loc.designation ? `${loc.designation} — ` : ''}${loc.name}. ${loc.description}`, 'lore', locId);
+    ctx.log(`${loc.designation && loc.designation !== loc.name ? `${loc.designation} — ` : ''}${loc.name}. ${loc.description}`, 'lore', locId);
   }
   ctx.emit({ type: 'entered', entity, location: locId });
 }
