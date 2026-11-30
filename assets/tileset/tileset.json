@@ -1,0 +1,5465 @@
+{
+ "version": 1,
+ "tileSize": 16,
+ "columns": 32,
+ "width": 512,
+ "height": 288,
+ "sprites": {
+  "tile:facility:wall:0": {
+   "frames": [
+    [
+     0,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 0)"
+  },
+  "tile:facility:wall:1": {
+   "frames": [
+    [
+     16,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 1)"
+  },
+  "tile:facility:wall:2": {
+   "frames": [
+    [
+     32,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 2)"
+  },
+  "tile:facility:wall:3": {
+   "frames": [
+    [
+     48,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 3)"
+  },
+  "tile:facility:wall:4": {
+   "frames": [
+    [
+     64,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 4)"
+  },
+  "tile:facility:wall:5": {
+   "frames": [
+    [
+     80,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 5)"
+  },
+  "tile:facility:wall:6": {
+   "frames": [
+    [
+     96,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 6)"
+  },
+  "tile:facility:wall:7": {
+   "frames": [
+    [
+     112,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 7)"
+  },
+  "tile:facility:wall:8": {
+   "frames": [
+    [
+     128,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 8)"
+  },
+  "tile:facility:wall:9": {
+   "frames": [
+    [
+     144,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 9)"
+  },
+  "tile:facility:wall:10": {
+   "frames": [
+    [
+     160,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 10)"
+  },
+  "tile:facility:wall:11": {
+   "frames": [
+    [
+     176,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 11)"
+  },
+  "tile:facility:wall:12": {
+   "frames": [
+    [
+     192,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 12)"
+  },
+  "tile:facility:wall:13": {
+   "frames": [
+    [
+     208,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 13)"
+  },
+  "tile:facility:wall:14": {
+   "frames": [
+    [
+     224,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 14)"
+  },
+  "tile:facility:wall:15": {
+   "frames": [
+    [
+     240,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility wall (mask 15)"
+  },
+  "tile:facility:floor:0": {
+   "frames": [
+    [
+     256,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility floor"
+  },
+  "tile:facility:floor:1": {
+   "frames": [
+    [
+     272,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility floor (variant)"
+  },
+  "tile:facility:door": {
+   "frames": [
+    [
+     288,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility door"
+  },
+  "tile:facility:growth": {
+   "frames": [
+    [
+     304,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility growth"
+  },
+  "tile:facility:street": {
+   "frames": [
+    [
+     320,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility street"
+  },
+  "tile:facility:tree": {
+   "frames": [
+    [
+     336,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility tree"
+  },
+  "tile:facility:void": {
+   "frames": [
+    [
+     352,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "facility void"
+  },
+  "tile:town:wall:0": {
+   "frames": [
+    [
+     368,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 0)"
+  },
+  "tile:town:wall:1": {
+   "frames": [
+    [
+     384,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 1)"
+  },
+  "tile:town:wall:2": {
+   "frames": [
+    [
+     400,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 2)"
+  },
+  "tile:town:wall:3": {
+   "frames": [
+    [
+     416,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 3)"
+  },
+  "tile:town:wall:4": {
+   "frames": [
+    [
+     432,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 4)"
+  },
+  "tile:town:wall:5": {
+   "frames": [
+    [
+     448,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 5)"
+  },
+  "tile:town:wall:6": {
+   "frames": [
+    [
+     464,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 6)"
+  },
+  "tile:town:wall:7": {
+   "frames": [
+    [
+     480,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 7)"
+  },
+  "tile:town:wall:8": {
+   "frames": [
+    [
+     496,
+     0
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 8)"
+  },
+  "tile:town:wall:9": {
+   "frames": [
+    [
+     0,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 9)"
+  },
+  "tile:town:wall:10": {
+   "frames": [
+    [
+     16,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 10)"
+  },
+  "tile:town:wall:11": {
+   "frames": [
+    [
+     32,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 11)"
+  },
+  "tile:town:wall:12": {
+   "frames": [
+    [
+     48,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 12)"
+  },
+  "tile:town:wall:13": {
+   "frames": [
+    [
+     64,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 13)"
+  },
+  "tile:town:wall:14": {
+   "frames": [
+    [
+     80,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 14)"
+  },
+  "tile:town:wall:15": {
+   "frames": [
+    [
+     96,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town wall (mask 15)"
+  },
+  "tile:town:floor:0": {
+   "frames": [
+    [
+     112,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town floor"
+  },
+  "tile:town:floor:1": {
+   "frames": [
+    [
+     128,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town floor (variant)"
+  },
+  "tile:town:door": {
+   "frames": [
+    [
+     144,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town door"
+  },
+  "tile:town:growth": {
+   "frames": [
+    [
+     160,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town growth"
+  },
+  "tile:town:street": {
+   "frames": [
+    [
+     176,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town street"
+  },
+  "tile:town:tree": {
+   "frames": [
+    [
+     192,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town tree"
+  },
+  "tile:town:void": {
+   "frames": [
+    [
+     208,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "town void"
+  },
+  "tile:realm:wall:0": {
+   "frames": [
+    [
+     224,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 0)"
+  },
+  "tile:realm:wall:1": {
+   "frames": [
+    [
+     240,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 1)"
+  },
+  "tile:realm:wall:2": {
+   "frames": [
+    [
+     256,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 2)"
+  },
+  "tile:realm:wall:3": {
+   "frames": [
+    [
+     272,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 3)"
+  },
+  "tile:realm:wall:4": {
+   "frames": [
+    [
+     288,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 4)"
+  },
+  "tile:realm:wall:5": {
+   "frames": [
+    [
+     304,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 5)"
+  },
+  "tile:realm:wall:6": {
+   "frames": [
+    [
+     320,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 6)"
+  },
+  "tile:realm:wall:7": {
+   "frames": [
+    [
+     336,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 7)"
+  },
+  "tile:realm:wall:8": {
+   "frames": [
+    [
+     352,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 8)"
+  },
+  "tile:realm:wall:9": {
+   "frames": [
+    [
+     368,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 9)"
+  },
+  "tile:realm:wall:10": {
+   "frames": [
+    [
+     384,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 10)"
+  },
+  "tile:realm:wall:11": {
+   "frames": [
+    [
+     400,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 11)"
+  },
+  "tile:realm:wall:12": {
+   "frames": [
+    [
+     416,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 12)"
+  },
+  "tile:realm:wall:13": {
+   "frames": [
+    [
+     432,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 13)"
+  },
+  "tile:realm:wall:14": {
+   "frames": [
+    [
+     448,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 14)"
+  },
+  "tile:realm:wall:15": {
+   "frames": [
+    [
+     464,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm wall (mask 15)"
+  },
+  "tile:realm:floor:0": {
+   "frames": [
+    [
+     480,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm floor"
+  },
+  "tile:realm:floor:1": {
+   "frames": [
+    [
+     496,
+     16
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm floor (variant)"
+  },
+  "tile:realm:door": {
+   "frames": [
+    [
+     0,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm door"
+  },
+  "tile:realm:growth": {
+   "frames": [
+    [
+     16,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm growth"
+  },
+  "tile:realm:street": {
+   "frames": [
+    [
+     32,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm street"
+  },
+  "tile:realm:tree": {
+   "frames": [
+    [
+     48,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm tree"
+  },
+  "tile:realm:void": {
+   "frames": [
+    [
+     64,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "realm void"
+  },
+  "tile:region:wall:0": {
+   "frames": [
+    [
+     80,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 0)"
+  },
+  "tile:region:wall:1": {
+   "frames": [
+    [
+     96,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 1)"
+  },
+  "tile:region:wall:2": {
+   "frames": [
+    [
+     112,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 2)"
+  },
+  "tile:region:wall:3": {
+   "frames": [
+    [
+     128,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 3)"
+  },
+  "tile:region:wall:4": {
+   "frames": [
+    [
+     144,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 4)"
+  },
+  "tile:region:wall:5": {
+   "frames": [
+    [
+     160,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 5)"
+  },
+  "tile:region:wall:6": {
+   "frames": [
+    [
+     176,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 6)"
+  },
+  "tile:region:wall:7": {
+   "frames": [
+    [
+     192,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 7)"
+  },
+  "tile:region:wall:8": {
+   "frames": [
+    [
+     208,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 8)"
+  },
+  "tile:region:wall:9": {
+   "frames": [
+    [
+     224,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 9)"
+  },
+  "tile:region:wall:10": {
+   "frames": [
+    [
+     240,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 10)"
+  },
+  "tile:region:wall:11": {
+   "frames": [
+    [
+     256,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 11)"
+  },
+  "tile:region:wall:12": {
+   "frames": [
+    [
+     272,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 12)"
+  },
+  "tile:region:wall:13": {
+   "frames": [
+    [
+     288,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 13)"
+  },
+  "tile:region:wall:14": {
+   "frames": [
+    [
+     304,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 14)"
+  },
+  "tile:region:wall:15": {
+   "frames": [
+    [
+     320,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region wall (mask 15)"
+  },
+  "tile:region:floor:0": {
+   "frames": [
+    [
+     336,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region floor"
+  },
+  "tile:region:floor:1": {
+   "frames": [
+    [
+     352,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region floor (variant)"
+  },
+  "tile:region:door": {
+   "frames": [
+    [
+     368,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region door"
+  },
+  "tile:region:growth": {
+   "frames": [
+    [
+     384,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region growth"
+  },
+  "tile:region:street": {
+   "frames": [
+    [
+     400,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region street"
+  },
+  "tile:region:tree": {
+   "frames": [
+    [
+     416,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region tree"
+  },
+  "tile:region:void": {
+   "frames": [
+    [
+     432,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "region void"
+  },
+  "tile:seal-open": {
+   "frames": [
+    [
+     448,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "Seal door (open)"
+  },
+  "tile:seal-closed": {
+   "frames": [
+    [
+     464,
+     32
+    ],
+    [
+     480,
+     32
+    ]
+   ],
+   "category": "terrain",
+   "label": "Sealed blast door"
+  },
+  "tile:containment-door": {
+   "frames": [
+    [
+     496,
+     32
+    ],
+    [
+     0,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Containment door"
+  },
+  "tile:decon": {
+   "frames": [
+    [
+     16,
+     48
+    ],
+    [
+     32,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Decontamination floor"
+  },
+  "tile:exit": {
+   "frames": [
+    [
+     48,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Exit"
+  },
+  "tile:way": {
+   "frames": [
+    [
+     64,
+     48
+    ],
+    [
+     80,
+     48
+    ],
+    [
+     96,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Way gate"
+  },
+  "tile:terminal": {
+   "frames": [
+    [
+     112,
+     48
+    ],
+    [
+     128,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Terminal"
+  },
+  "tile:warhead": {
+   "frames": [
+    [
+     144,
+     48
+    ],
+    [
+     160,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Nuclear warhead"
+  },
+  "tile:water": {
+   "frames": [
+    [
+     176,
+     48
+    ],
+    [
+     192,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Water"
+  },
+  "tile:rubble": {
+   "frames": [
+    [
+     208,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Rubble"
+  },
+  "tile:crater": {
+   "frames": [
+    [
+     224,
+     48
+    ],
+    [
+     240,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Crater"
+  },
+  "tile:counter": {
+   "frames": [
+    [
+     256,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Counter"
+  },
+  "tile:table": {
+   "frames": [
+    [
+     272,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Table"
+  },
+  "tile:desk": {
+   "frames": [
+    [
+     288,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Desk"
+  },
+  "tile:altar": {
+   "frames": [
+    [
+     304,
+     48
+    ],
+    [
+     320,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Altar"
+  },
+  "tile:refinery": {
+   "frames": [
+    [
+     336,
+     48
+    ],
+    [
+     352,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "SCP-914"
+  },
+  "tile:spring": {
+   "frames": [
+    [
+     368,
+     48
+    ],
+    [
+     384,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Spring"
+  },
+  "tile:workbench": {
+   "frames": [
+    [
+     400,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Workbench"
+  },
+  "tile:shelves": {
+   "frames": [
+    [
+     416,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Shelves"
+  },
+  "tile:server": {
+   "frames": [
+    [
+     432,
+     48
+    ],
+    [
+     448,
+     48
+    ]
+   ],
+   "category": "terrain",
+   "label": "Server rack"
+  },
+  "actor:human:class-d": {
+   "frames": [
+    [
+     464,
+     48
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Class-D jumpsuit"
+  },
+  "actor:human:researcher": {
+   "frames": [
+    [
+     480,
+     48
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Lab coat"
+  },
+  "actor:human:staff": {
+   "frames": [
+    [
+     496,
+     48
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Staff suit"
+  },
+  "actor:human:guard": {
+   "frames": [
+    [
+     0,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Security uniform"
+  },
+  "actor:human:mtf": {
+   "frames": [
+    [
+     16,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · MTF tactical"
+  },
+  "actor:human:alpha-1": {
+   "frames": [
+    [
+     32,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Alpha-1 tactical"
+  },
+  "actor:human:omega-1": {
+   "frames": [
+    [
+     48,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Omega-1 armour"
+  },
+  "actor:human:hazmat": {
+   "frames": [
+    [
+     64,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Hazmat suit"
+  },
+  "actor:human:goc": {
+   "frames": [
+    [
+     80,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · GOC strike armour"
+  },
+  "actor:human:ci": {
+   "frames": [
+    [
+     96,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Insurgent fatigues"
+  },
+  "actor:human:serpents-hand": {
+   "frames": [
+    [
+     112,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Serpent's Hand cloak"
+  },
+  "actor:human:uiu": {
+   "frames": [
+    [
+     128,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · UIU jacket"
+  },
+  "actor:human:civilian": {
+   "frames": [
+    [
+     144,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Casual"
+  },
+  "actor:human:merchant": {
+   "frames": [
+    [
+     160,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Apron"
+  },
+  "actor:human:mcd": {
+   "frames": [
+    [
+     176,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · MC&D suit"
+  },
+  "actor:human:chef": {
+   "frames": [
+    [
+     192,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Chef whites"
+  },
+  "actor:human:recruiter": {
+   "frames": [
+    [
+     208,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Recruiter suit"
+  },
+  "actor:human:scarlet": {
+   "frames": [
+    [
+     224,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Scarlet robe"
+  },
+  "actor:human:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Sarkic vestments"
+  },
+  "actor:human:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Mekhanite brass"
+  },
+  "actor:human:librarian": {
+   "frames": [
+    [
+     272,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Librarian robe"
+  },
+  "actor:human:fae-courtier": {
+   "frames": [
+    [
+     288,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Court gown"
+  },
+  "actor:human:gru-p": {
+   "frames": [
+    [
+     304,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · GRU-P uniform"
+  },
+  "actor:human:overseer": {
+   "frames": [
+    [
+     320,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Overseer"
+  },
+  "actor:human:ethics": {
+   "frames": [
+    [
+     336,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Ethics Committee"
+  },
+  "actor:human:agent": {
+   "frames": [
+    [
+     352,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Field agent suit"
+  },
+  "actor:human:student": {
+   "frames": [
+    [
+     368,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Hoodie"
+  },
+  "actor:human:theologian": {
+   "frames": [
+    [
+     384,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Cassock"
+  },
+  "actor:human:contractor": {
+   "frames": [
+    [
+     400,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Contractor kit"
+  },
+  "actor:human:corporate": {
+   "frames": [
+    [
+     416,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Corporate suit"
+  },
+  "actor:human:fugitive": {
+   "frames": [
+    [
+     432,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Ragged hoodie"
+  },
+  "actor:human:wanderer": {
+   "frames": [
+    [
+     448,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "human · Travel cloak"
+  },
+  "actor:tuatha:class-d": {
+   "frames": [
+    [
+     464,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Class-D jumpsuit"
+  },
+  "actor:tuatha:researcher": {
+   "frames": [
+    [
+     480,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Lab coat"
+  },
+  "actor:tuatha:staff": {
+   "frames": [
+    [
+     496,
+     64
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Staff suit"
+  },
+  "actor:tuatha:guard": {
+   "frames": [
+    [
+     0,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Security uniform"
+  },
+  "actor:tuatha:mtf": {
+   "frames": [
+    [
+     16,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · MTF tactical"
+  },
+  "actor:tuatha:alpha-1": {
+   "frames": [
+    [
+     32,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Alpha-1 tactical"
+  },
+  "actor:tuatha:omega-1": {
+   "frames": [
+    [
+     48,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Omega-1 armour"
+  },
+  "actor:tuatha:hazmat": {
+   "frames": [
+    [
+     64,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Hazmat suit"
+  },
+  "actor:tuatha:goc": {
+   "frames": [
+    [
+     80,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · GOC strike armour"
+  },
+  "actor:tuatha:ci": {
+   "frames": [
+    [
+     96,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Insurgent fatigues"
+  },
+  "actor:tuatha:serpents-hand": {
+   "frames": [
+    [
+     112,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Serpent's Hand cloak"
+  },
+  "actor:tuatha:uiu": {
+   "frames": [
+    [
+     128,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · UIU jacket"
+  },
+  "actor:tuatha:civilian": {
+   "frames": [
+    [
+     144,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Casual"
+  },
+  "actor:tuatha:merchant": {
+   "frames": [
+    [
+     160,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Apron"
+  },
+  "actor:tuatha:mcd": {
+   "frames": [
+    [
+     176,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · MC&D suit"
+  },
+  "actor:tuatha:chef": {
+   "frames": [
+    [
+     192,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Chef whites"
+  },
+  "actor:tuatha:recruiter": {
+   "frames": [
+    [
+     208,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Recruiter suit"
+  },
+  "actor:tuatha:scarlet": {
+   "frames": [
+    [
+     224,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Scarlet robe"
+  },
+  "actor:tuatha:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Sarkic vestments"
+  },
+  "actor:tuatha:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Mekhanite brass"
+  },
+  "actor:tuatha:librarian": {
+   "frames": [
+    [
+     272,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Librarian robe"
+  },
+  "actor:tuatha:fae-courtier": {
+   "frames": [
+    [
+     288,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Court gown"
+  },
+  "actor:tuatha:gru-p": {
+   "frames": [
+    [
+     304,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · GRU-P uniform"
+  },
+  "actor:tuatha:overseer": {
+   "frames": [
+    [
+     320,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Overseer"
+  },
+  "actor:tuatha:ethics": {
+   "frames": [
+    [
+     336,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Ethics Committee"
+  },
+  "actor:tuatha:agent": {
+   "frames": [
+    [
+     352,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Field agent suit"
+  },
+  "actor:tuatha:student": {
+   "frames": [
+    [
+     368,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Hoodie"
+  },
+  "actor:tuatha:theologian": {
+   "frames": [
+    [
+     384,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Cassock"
+  },
+  "actor:tuatha:contractor": {
+   "frames": [
+    [
+     400,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Contractor kit"
+  },
+  "actor:tuatha:corporate": {
+   "frames": [
+    [
+     416,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Corporate suit"
+  },
+  "actor:tuatha:fugitive": {
+   "frames": [
+    [
+     432,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Ragged hoodie"
+  },
+  "actor:tuatha:wanderer": {
+   "frames": [
+    [
+     448,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "tuatha · Travel cloak"
+  },
+  "actor:fae:class-d": {
+   "frames": [
+    [
+     464,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Class-D jumpsuit"
+  },
+  "actor:fae:researcher": {
+   "frames": [
+    [
+     480,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Lab coat"
+  },
+  "actor:fae:staff": {
+   "frames": [
+    [
+     496,
+     80
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Staff suit"
+  },
+  "actor:fae:guard": {
+   "frames": [
+    [
+     0,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Security uniform"
+  },
+  "actor:fae:mtf": {
+   "frames": [
+    [
+     16,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · MTF tactical"
+  },
+  "actor:fae:alpha-1": {
+   "frames": [
+    [
+     32,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Alpha-1 tactical"
+  },
+  "actor:fae:omega-1": {
+   "frames": [
+    [
+     48,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Omega-1 armour"
+  },
+  "actor:fae:hazmat": {
+   "frames": [
+    [
+     64,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Hazmat suit"
+  },
+  "actor:fae:goc": {
+   "frames": [
+    [
+     80,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · GOC strike armour"
+  },
+  "actor:fae:ci": {
+   "frames": [
+    [
+     96,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Insurgent fatigues"
+  },
+  "actor:fae:serpents-hand": {
+   "frames": [
+    [
+     112,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Serpent's Hand cloak"
+  },
+  "actor:fae:uiu": {
+   "frames": [
+    [
+     128,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · UIU jacket"
+  },
+  "actor:fae:civilian": {
+   "frames": [
+    [
+     144,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Casual"
+  },
+  "actor:fae:merchant": {
+   "frames": [
+    [
+     160,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Apron"
+  },
+  "actor:fae:mcd": {
+   "frames": [
+    [
+     176,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · MC&D suit"
+  },
+  "actor:fae:chef": {
+   "frames": [
+    [
+     192,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Chef whites"
+  },
+  "actor:fae:recruiter": {
+   "frames": [
+    [
+     208,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Recruiter suit"
+  },
+  "actor:fae:scarlet": {
+   "frames": [
+    [
+     224,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Scarlet robe"
+  },
+  "actor:fae:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Sarkic vestments"
+  },
+  "actor:fae:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Mekhanite brass"
+  },
+  "actor:fae:librarian": {
+   "frames": [
+    [
+     272,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Librarian robe"
+  },
+  "actor:fae:fae-courtier": {
+   "frames": [
+    [
+     288,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Court gown"
+  },
+  "actor:fae:gru-p": {
+   "frames": [
+    [
+     304,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · GRU-P uniform"
+  },
+  "actor:fae:overseer": {
+   "frames": [
+    [
+     320,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Overseer"
+  },
+  "actor:fae:ethics": {
+   "frames": [
+    [
+     336,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Ethics Committee"
+  },
+  "actor:fae:agent": {
+   "frames": [
+    [
+     352,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Field agent suit"
+  },
+  "actor:fae:student": {
+   "frames": [
+    [
+     368,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Hoodie"
+  },
+  "actor:fae:theologian": {
+   "frames": [
+    [
+     384,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Cassock"
+  },
+  "actor:fae:contractor": {
+   "frames": [
+    [
+     400,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Contractor kit"
+  },
+  "actor:fae:corporate": {
+   "frames": [
+    [
+     416,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Corporate suit"
+  },
+  "actor:fae:fugitive": {
+   "frames": [
+    [
+     432,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Ragged hoodie"
+  },
+  "actor:fae:wanderer": {
+   "frames": [
+    [
+     448,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "fae · Travel cloak"
+  },
+  "actor:daevite:class-d": {
+   "frames": [
+    [
+     464,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Class-D jumpsuit"
+  },
+  "actor:daevite:researcher": {
+   "frames": [
+    [
+     480,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Lab coat"
+  },
+  "actor:daevite:staff": {
+   "frames": [
+    [
+     496,
+     96
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Staff suit"
+  },
+  "actor:daevite:guard": {
+   "frames": [
+    [
+     0,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Security uniform"
+  },
+  "actor:daevite:mtf": {
+   "frames": [
+    [
+     16,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · MTF tactical"
+  },
+  "actor:daevite:alpha-1": {
+   "frames": [
+    [
+     32,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Alpha-1 tactical"
+  },
+  "actor:daevite:omega-1": {
+   "frames": [
+    [
+     48,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Omega-1 armour"
+  },
+  "actor:daevite:hazmat": {
+   "frames": [
+    [
+     64,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Hazmat suit"
+  },
+  "actor:daevite:goc": {
+   "frames": [
+    [
+     80,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · GOC strike armour"
+  },
+  "actor:daevite:ci": {
+   "frames": [
+    [
+     96,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Insurgent fatigues"
+  },
+  "actor:daevite:serpents-hand": {
+   "frames": [
+    [
+     112,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Serpent's Hand cloak"
+  },
+  "actor:daevite:uiu": {
+   "frames": [
+    [
+     128,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · UIU jacket"
+  },
+  "actor:daevite:civilian": {
+   "frames": [
+    [
+     144,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Casual"
+  },
+  "actor:daevite:merchant": {
+   "frames": [
+    [
+     160,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Apron"
+  },
+  "actor:daevite:mcd": {
+   "frames": [
+    [
+     176,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · MC&D suit"
+  },
+  "actor:daevite:chef": {
+   "frames": [
+    [
+     192,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Chef whites"
+  },
+  "actor:daevite:recruiter": {
+   "frames": [
+    [
+     208,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Recruiter suit"
+  },
+  "actor:daevite:scarlet": {
+   "frames": [
+    [
+     224,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Scarlet robe"
+  },
+  "actor:daevite:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Sarkic vestments"
+  },
+  "actor:daevite:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Mekhanite brass"
+  },
+  "actor:daevite:librarian": {
+   "frames": [
+    [
+     272,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Librarian robe"
+  },
+  "actor:daevite:fae-courtier": {
+   "frames": [
+    [
+     288,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Court gown"
+  },
+  "actor:daevite:gru-p": {
+   "frames": [
+    [
+     304,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · GRU-P uniform"
+  },
+  "actor:daevite:overseer": {
+   "frames": [
+    [
+     320,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Overseer"
+  },
+  "actor:daevite:ethics": {
+   "frames": [
+    [
+     336,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Ethics Committee"
+  },
+  "actor:daevite:agent": {
+   "frames": [
+    [
+     352,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Field agent suit"
+  },
+  "actor:daevite:student": {
+   "frames": [
+    [
+     368,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Hoodie"
+  },
+  "actor:daevite:theologian": {
+   "frames": [
+    [
+     384,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Cassock"
+  },
+  "actor:daevite:contractor": {
+   "frames": [
+    [
+     400,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Contractor kit"
+  },
+  "actor:daevite:corporate": {
+   "frames": [
+    [
+     416,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Corporate suit"
+  },
+  "actor:daevite:fugitive": {
+   "frames": [
+    [
+     432,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Ragged hoodie"
+  },
+  "actor:daevite:wanderer": {
+   "frames": [
+    [
+     448,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "daevite · Travel cloak"
+  },
+  "actor:rattus-abissos:class-d": {
+   "frames": [
+    [
+     464,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Class-D jumpsuit"
+  },
+  "actor:rattus-abissos:researcher": {
+   "frames": [
+    [
+     480,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Lab coat"
+  },
+  "actor:rattus-abissos:staff": {
+   "frames": [
+    [
+     496,
+     112
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Staff suit"
+  },
+  "actor:rattus-abissos:guard": {
+   "frames": [
+    [
+     0,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Security uniform"
+  },
+  "actor:rattus-abissos:mtf": {
+   "frames": [
+    [
+     16,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · MTF tactical"
+  },
+  "actor:rattus-abissos:alpha-1": {
+   "frames": [
+    [
+     32,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Alpha-1 tactical"
+  },
+  "actor:rattus-abissos:omega-1": {
+   "frames": [
+    [
+     48,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Omega-1 armour"
+  },
+  "actor:rattus-abissos:hazmat": {
+   "frames": [
+    [
+     64,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Hazmat suit"
+  },
+  "actor:rattus-abissos:goc": {
+   "frames": [
+    [
+     80,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · GOC strike armour"
+  },
+  "actor:rattus-abissos:ci": {
+   "frames": [
+    [
+     96,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Insurgent fatigues"
+  },
+  "actor:rattus-abissos:serpents-hand": {
+   "frames": [
+    [
+     112,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Serpent's Hand cloak"
+  },
+  "actor:rattus-abissos:uiu": {
+   "frames": [
+    [
+     128,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · UIU jacket"
+  },
+  "actor:rattus-abissos:civilian": {
+   "frames": [
+    [
+     144,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Casual"
+  },
+  "actor:rattus-abissos:merchant": {
+   "frames": [
+    [
+     160,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Apron"
+  },
+  "actor:rattus-abissos:mcd": {
+   "frames": [
+    [
+     176,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · MC&D suit"
+  },
+  "actor:rattus-abissos:chef": {
+   "frames": [
+    [
+     192,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Chef whites"
+  },
+  "actor:rattus-abissos:recruiter": {
+   "frames": [
+    [
+     208,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Recruiter suit"
+  },
+  "actor:rattus-abissos:scarlet": {
+   "frames": [
+    [
+     224,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Scarlet robe"
+  },
+  "actor:rattus-abissos:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Sarkic vestments"
+  },
+  "actor:rattus-abissos:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Mekhanite brass"
+  },
+  "actor:rattus-abissos:librarian": {
+   "frames": [
+    [
+     272,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Librarian robe"
+  },
+  "actor:rattus-abissos:fae-courtier": {
+   "frames": [
+    [
+     288,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Court gown"
+  },
+  "actor:rattus-abissos:gru-p": {
+   "frames": [
+    [
+     304,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · GRU-P uniform"
+  },
+  "actor:rattus-abissos:overseer": {
+   "frames": [
+    [
+     320,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Overseer"
+  },
+  "actor:rattus-abissos:ethics": {
+   "frames": [
+    [
+     336,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Ethics Committee"
+  },
+  "actor:rattus-abissos:agent": {
+   "frames": [
+    [
+     352,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Field agent suit"
+  },
+  "actor:rattus-abissos:student": {
+   "frames": [
+    [
+     368,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Hoodie"
+  },
+  "actor:rattus-abissos:theologian": {
+   "frames": [
+    [
+     384,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Cassock"
+  },
+  "actor:rattus-abissos:contractor": {
+   "frames": [
+    [
+     400,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Contractor kit"
+  },
+  "actor:rattus-abissos:corporate": {
+   "frames": [
+    [
+     416,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Corporate suit"
+  },
+  "actor:rattus-abissos:fugitive": {
+   "frames": [
+    [
+     432,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Ragged hoodie"
+  },
+  "actor:rattus-abissos:wanderer": {
+   "frames": [
+    [
+     448,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "rattus-abissos · Travel cloak"
+  },
+  "actor:mekhanite:class-d": {
+   "frames": [
+    [
+     464,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Class-D jumpsuit"
+  },
+  "actor:mekhanite:researcher": {
+   "frames": [
+    [
+     480,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Lab coat"
+  },
+  "actor:mekhanite:staff": {
+   "frames": [
+    [
+     496,
+     128
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Staff suit"
+  },
+  "actor:mekhanite:guard": {
+   "frames": [
+    [
+     0,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Security uniform"
+  },
+  "actor:mekhanite:mtf": {
+   "frames": [
+    [
+     16,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · MTF tactical"
+  },
+  "actor:mekhanite:alpha-1": {
+   "frames": [
+    [
+     32,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Alpha-1 tactical"
+  },
+  "actor:mekhanite:omega-1": {
+   "frames": [
+    [
+     48,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Omega-1 armour"
+  },
+  "actor:mekhanite:hazmat": {
+   "frames": [
+    [
+     64,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Hazmat suit"
+  },
+  "actor:mekhanite:goc": {
+   "frames": [
+    [
+     80,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · GOC strike armour"
+  },
+  "actor:mekhanite:ci": {
+   "frames": [
+    [
+     96,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Insurgent fatigues"
+  },
+  "actor:mekhanite:serpents-hand": {
+   "frames": [
+    [
+     112,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Serpent's Hand cloak"
+  },
+  "actor:mekhanite:uiu": {
+   "frames": [
+    [
+     128,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · UIU jacket"
+  },
+  "actor:mekhanite:civilian": {
+   "frames": [
+    [
+     144,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Casual"
+  },
+  "actor:mekhanite:merchant": {
+   "frames": [
+    [
+     160,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Apron"
+  },
+  "actor:mekhanite:mcd": {
+   "frames": [
+    [
+     176,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · MC&D suit"
+  },
+  "actor:mekhanite:chef": {
+   "frames": [
+    [
+     192,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Chef whites"
+  },
+  "actor:mekhanite:recruiter": {
+   "frames": [
+    [
+     208,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Recruiter suit"
+  },
+  "actor:mekhanite:scarlet": {
+   "frames": [
+    [
+     224,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Scarlet robe"
+  },
+  "actor:mekhanite:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Sarkic vestments"
+  },
+  "actor:mekhanite:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Mekhanite brass"
+  },
+  "actor:mekhanite:librarian": {
+   "frames": [
+    [
+     272,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Librarian robe"
+  },
+  "actor:mekhanite:fae-courtier": {
+   "frames": [
+    [
+     288,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Court gown"
+  },
+  "actor:mekhanite:gru-p": {
+   "frames": [
+    [
+     304,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · GRU-P uniform"
+  },
+  "actor:mekhanite:overseer": {
+   "frames": [
+    [
+     320,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Overseer"
+  },
+  "actor:mekhanite:ethics": {
+   "frames": [
+    [
+     336,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Ethics Committee"
+  },
+  "actor:mekhanite:agent": {
+   "frames": [
+    [
+     352,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Field agent suit"
+  },
+  "actor:mekhanite:student": {
+   "frames": [
+    [
+     368,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Hoodie"
+  },
+  "actor:mekhanite:theologian": {
+   "frames": [
+    [
+     384,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Cassock"
+  },
+  "actor:mekhanite:contractor": {
+   "frames": [
+    [
+     400,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Contractor kit"
+  },
+  "actor:mekhanite:corporate": {
+   "frames": [
+    [
+     416,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Corporate suit"
+  },
+  "actor:mekhanite:fugitive": {
+   "frames": [
+    [
+     432,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Ragged hoodie"
+  },
+  "actor:mekhanite:wanderer": {
+   "frames": [
+    [
+     448,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "mekhanite · Travel cloak"
+  },
+  "actor:sarkic:class-d": {
+   "frames": [
+    [
+     464,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Class-D jumpsuit"
+  },
+  "actor:sarkic:researcher": {
+   "frames": [
+    [
+     480,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Lab coat"
+  },
+  "actor:sarkic:staff": {
+   "frames": [
+    [
+     496,
+     144
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Staff suit"
+  },
+  "actor:sarkic:guard": {
+   "frames": [
+    [
+     0,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Security uniform"
+  },
+  "actor:sarkic:mtf": {
+   "frames": [
+    [
+     16,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · MTF tactical"
+  },
+  "actor:sarkic:alpha-1": {
+   "frames": [
+    [
+     32,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Alpha-1 tactical"
+  },
+  "actor:sarkic:omega-1": {
+   "frames": [
+    [
+     48,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Omega-1 armour"
+  },
+  "actor:sarkic:hazmat": {
+   "frames": [
+    [
+     64,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Hazmat suit"
+  },
+  "actor:sarkic:goc": {
+   "frames": [
+    [
+     80,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · GOC strike armour"
+  },
+  "actor:sarkic:ci": {
+   "frames": [
+    [
+     96,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Insurgent fatigues"
+  },
+  "actor:sarkic:serpents-hand": {
+   "frames": [
+    [
+     112,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Serpent's Hand cloak"
+  },
+  "actor:sarkic:uiu": {
+   "frames": [
+    [
+     128,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · UIU jacket"
+  },
+  "actor:sarkic:civilian": {
+   "frames": [
+    [
+     144,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Casual"
+  },
+  "actor:sarkic:merchant": {
+   "frames": [
+    [
+     160,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Apron"
+  },
+  "actor:sarkic:mcd": {
+   "frames": [
+    [
+     176,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · MC&D suit"
+  },
+  "actor:sarkic:chef": {
+   "frames": [
+    [
+     192,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Chef whites"
+  },
+  "actor:sarkic:recruiter": {
+   "frames": [
+    [
+     208,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Recruiter suit"
+  },
+  "actor:sarkic:scarlet": {
+   "frames": [
+    [
+     224,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Scarlet robe"
+  },
+  "actor:sarkic:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Sarkic vestments"
+  },
+  "actor:sarkic:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Mekhanite brass"
+  },
+  "actor:sarkic:librarian": {
+   "frames": [
+    [
+     272,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Librarian robe"
+  },
+  "actor:sarkic:fae-courtier": {
+   "frames": [
+    [
+     288,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Court gown"
+  },
+  "actor:sarkic:gru-p": {
+   "frames": [
+    [
+     304,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · GRU-P uniform"
+  },
+  "actor:sarkic:overseer": {
+   "frames": [
+    [
+     320,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Overseer"
+  },
+  "actor:sarkic:ethics": {
+   "frames": [
+    [
+     336,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Ethics Committee"
+  },
+  "actor:sarkic:agent": {
+   "frames": [
+    [
+     352,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Field agent suit"
+  },
+  "actor:sarkic:student": {
+   "frames": [
+    [
+     368,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Hoodie"
+  },
+  "actor:sarkic:theologian": {
+   "frames": [
+    [
+     384,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Cassock"
+  },
+  "actor:sarkic:contractor": {
+   "frames": [
+    [
+     400,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Contractor kit"
+  },
+  "actor:sarkic:corporate": {
+   "frames": [
+    [
+     416,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Corporate suit"
+  },
+  "actor:sarkic:fugitive": {
+   "frames": [
+    [
+     432,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Ragged hoodie"
+  },
+  "actor:sarkic:wanderer": {
+   "frames": [
+    [
+     448,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "sarkic · Travel cloak"
+  },
+  "actor:aic:class-d": {
+   "frames": [
+    [
+     464,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Class-D jumpsuit"
+  },
+  "actor:aic:researcher": {
+   "frames": [
+    [
+     480,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Lab coat"
+  },
+  "actor:aic:staff": {
+   "frames": [
+    [
+     496,
+     160
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Staff suit"
+  },
+  "actor:aic:guard": {
+   "frames": [
+    [
+     0,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Security uniform"
+  },
+  "actor:aic:mtf": {
+   "frames": [
+    [
+     16,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · MTF tactical"
+  },
+  "actor:aic:alpha-1": {
+   "frames": [
+    [
+     32,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Alpha-1 tactical"
+  },
+  "actor:aic:omega-1": {
+   "frames": [
+    [
+     48,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Omega-1 armour"
+  },
+  "actor:aic:hazmat": {
+   "frames": [
+    [
+     64,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Hazmat suit"
+  },
+  "actor:aic:goc": {
+   "frames": [
+    [
+     80,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · GOC strike armour"
+  },
+  "actor:aic:ci": {
+   "frames": [
+    [
+     96,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Insurgent fatigues"
+  },
+  "actor:aic:serpents-hand": {
+   "frames": [
+    [
+     112,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Serpent's Hand cloak"
+  },
+  "actor:aic:uiu": {
+   "frames": [
+    [
+     128,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · UIU jacket"
+  },
+  "actor:aic:civilian": {
+   "frames": [
+    [
+     144,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Casual"
+  },
+  "actor:aic:merchant": {
+   "frames": [
+    [
+     160,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Apron"
+  },
+  "actor:aic:mcd": {
+   "frames": [
+    [
+     176,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · MC&D suit"
+  },
+  "actor:aic:chef": {
+   "frames": [
+    [
+     192,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Chef whites"
+  },
+  "actor:aic:recruiter": {
+   "frames": [
+    [
+     208,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Recruiter suit"
+  },
+  "actor:aic:scarlet": {
+   "frames": [
+    [
+     224,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Scarlet robe"
+  },
+  "actor:aic:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Sarkic vestments"
+  },
+  "actor:aic:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Mekhanite brass"
+  },
+  "actor:aic:librarian": {
+   "frames": [
+    [
+     272,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Librarian robe"
+  },
+  "actor:aic:fae-courtier": {
+   "frames": [
+    [
+     288,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Court gown"
+  },
+  "actor:aic:gru-p": {
+   "frames": [
+    [
+     304,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · GRU-P uniform"
+  },
+  "actor:aic:overseer": {
+   "frames": [
+    [
+     320,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Overseer"
+  },
+  "actor:aic:ethics": {
+   "frames": [
+    [
+     336,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Ethics Committee"
+  },
+  "actor:aic:agent": {
+   "frames": [
+    [
+     352,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Field agent suit"
+  },
+  "actor:aic:student": {
+   "frames": [
+    [
+     368,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Hoodie"
+  },
+  "actor:aic:theologian": {
+   "frames": [
+    [
+     384,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Cassock"
+  },
+  "actor:aic:contractor": {
+   "frames": [
+    [
+     400,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Contractor kit"
+  },
+  "actor:aic:corporate": {
+   "frames": [
+    [
+     416,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Corporate suit"
+  },
+  "actor:aic:fugitive": {
+   "frames": [
+    [
+     432,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Ragged hoodie"
+  },
+  "actor:aic:wanderer": {
+   "frames": [
+    [
+     448,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "aic · Travel cloak"
+  },
+  "actor:saint:class-d": {
+   "frames": [
+    [
+     464,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Class-D jumpsuit"
+  },
+  "actor:saint:researcher": {
+   "frames": [
+    [
+     480,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Lab coat"
+  },
+  "actor:saint:staff": {
+   "frames": [
+    [
+     496,
+     176
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Staff suit"
+  },
+  "actor:saint:guard": {
+   "frames": [
+    [
+     0,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Security uniform"
+  },
+  "actor:saint:mtf": {
+   "frames": [
+    [
+     16,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · MTF tactical"
+  },
+  "actor:saint:alpha-1": {
+   "frames": [
+    [
+     32,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Alpha-1 tactical"
+  },
+  "actor:saint:omega-1": {
+   "frames": [
+    [
+     48,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Omega-1 armour"
+  },
+  "actor:saint:hazmat": {
+   "frames": [
+    [
+     64,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Hazmat suit"
+  },
+  "actor:saint:goc": {
+   "frames": [
+    [
+     80,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · GOC strike armour"
+  },
+  "actor:saint:ci": {
+   "frames": [
+    [
+     96,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Insurgent fatigues"
+  },
+  "actor:saint:serpents-hand": {
+   "frames": [
+    [
+     112,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Serpent's Hand cloak"
+  },
+  "actor:saint:uiu": {
+   "frames": [
+    [
+     128,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · UIU jacket"
+  },
+  "actor:saint:civilian": {
+   "frames": [
+    [
+     144,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Casual"
+  },
+  "actor:saint:merchant": {
+   "frames": [
+    [
+     160,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Apron"
+  },
+  "actor:saint:mcd": {
+   "frames": [
+    [
+     176,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · MC&D suit"
+  },
+  "actor:saint:chef": {
+   "frames": [
+    [
+     192,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Chef whites"
+  },
+  "actor:saint:recruiter": {
+   "frames": [
+    [
+     208,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Recruiter suit"
+  },
+  "actor:saint:scarlet": {
+   "frames": [
+    [
+     224,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Scarlet robe"
+  },
+  "actor:saint:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Sarkic vestments"
+  },
+  "actor:saint:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Mekhanite brass"
+  },
+  "actor:saint:librarian": {
+   "frames": [
+    [
+     272,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Librarian robe"
+  },
+  "actor:saint:fae-courtier": {
+   "frames": [
+    [
+     288,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Court gown"
+  },
+  "actor:saint:gru-p": {
+   "frames": [
+    [
+     304,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · GRU-P uniform"
+  },
+  "actor:saint:overseer": {
+   "frames": [
+    [
+     320,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Overseer"
+  },
+  "actor:saint:ethics": {
+   "frames": [
+    [
+     336,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Ethics Committee"
+  },
+  "actor:saint:agent": {
+   "frames": [
+    [
+     352,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Field agent suit"
+  },
+  "actor:saint:student": {
+   "frames": [
+    [
+     368,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Hoodie"
+  },
+  "actor:saint:theologian": {
+   "frames": [
+    [
+     384,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Cassock"
+  },
+  "actor:saint:contractor": {
+   "frames": [
+    [
+     400,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Contractor kit"
+  },
+  "actor:saint:corporate": {
+   "frames": [
+    [
+     416,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Corporate suit"
+  },
+  "actor:saint:fugitive": {
+   "frames": [
+    [
+     432,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Ragged hoodie"
+  },
+  "actor:saint:wanderer": {
+   "frames": [
+    [
+     448,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "saint · Travel cloak"
+  },
+  "actor:yokai:class-d": {
+   "frames": [
+    [
+     464,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Class-D jumpsuit"
+  },
+  "actor:yokai:researcher": {
+   "frames": [
+    [
+     480,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Lab coat"
+  },
+  "actor:yokai:staff": {
+   "frames": [
+    [
+     496,
+     192
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Staff suit"
+  },
+  "actor:yokai:guard": {
+   "frames": [
+    [
+     0,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Security uniform"
+  },
+  "actor:yokai:mtf": {
+   "frames": [
+    [
+     16,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · MTF tactical"
+  },
+  "actor:yokai:alpha-1": {
+   "frames": [
+    [
+     32,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Alpha-1 tactical"
+  },
+  "actor:yokai:omega-1": {
+   "frames": [
+    [
+     48,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Omega-1 armour"
+  },
+  "actor:yokai:hazmat": {
+   "frames": [
+    [
+     64,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Hazmat suit"
+  },
+  "actor:yokai:goc": {
+   "frames": [
+    [
+     80,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · GOC strike armour"
+  },
+  "actor:yokai:ci": {
+   "frames": [
+    [
+     96,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Insurgent fatigues"
+  },
+  "actor:yokai:serpents-hand": {
+   "frames": [
+    [
+     112,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Serpent's Hand cloak"
+  },
+  "actor:yokai:uiu": {
+   "frames": [
+    [
+     128,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · UIU jacket"
+  },
+  "actor:yokai:civilian": {
+   "frames": [
+    [
+     144,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Casual"
+  },
+  "actor:yokai:merchant": {
+   "frames": [
+    [
+     160,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Apron"
+  },
+  "actor:yokai:mcd": {
+   "frames": [
+    [
+     176,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · MC&D suit"
+  },
+  "actor:yokai:chef": {
+   "frames": [
+    [
+     192,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Chef whites"
+  },
+  "actor:yokai:recruiter": {
+   "frames": [
+    [
+     208,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Recruiter suit"
+  },
+  "actor:yokai:scarlet": {
+   "frames": [
+    [
+     224,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Scarlet robe"
+  },
+  "actor:yokai:sarkic-cult": {
+   "frames": [
+    [
+     240,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Sarkic vestments"
+  },
+  "actor:yokai:mekhanite-zealot": {
+   "frames": [
+    [
+     256,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Mekhanite brass"
+  },
+  "actor:yokai:librarian": {
+   "frames": [
+    [
+     272,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Librarian robe"
+  },
+  "actor:yokai:fae-courtier": {
+   "frames": [
+    [
+     288,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Court gown"
+  },
+  "actor:yokai:gru-p": {
+   "frames": [
+    [
+     304,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · GRU-P uniform"
+  },
+  "actor:yokai:overseer": {
+   "frames": [
+    [
+     320,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Overseer"
+  },
+  "actor:yokai:ethics": {
+   "frames": [
+    [
+     336,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Ethics Committee"
+  },
+  "actor:yokai:agent": {
+   "frames": [
+    [
+     352,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Field agent suit"
+  },
+  "actor:yokai:student": {
+   "frames": [
+    [
+     368,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Hoodie"
+  },
+  "actor:yokai:theologian": {
+   "frames": [
+    [
+     384,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Cassock"
+  },
+  "actor:yokai:contractor": {
+   "frames": [
+    [
+     400,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Contractor kit"
+  },
+  "actor:yokai:corporate": {
+   "frames": [
+    [
+     416,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Corporate suit"
+  },
+  "actor:yokai:fugitive": {
+   "frames": [
+    [
+     432,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Ragged hoodie"
+  },
+  "actor:yokai:wanderer": {
+   "frames": [
+    [
+     448,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "yokai · Travel cloak"
+  },
+  "npc:creature": {
+   "frames": [
+    [
+     464,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "Anomalous creature"
+  },
+  "npc:zombie": {
+   "frames": [
+    [
+     480,
+     208
+    ]
+   ],
+   "category": "actors",
+   "label": "SCP-049-2 / Type Grey"
+  },
+  "misc:corpse": {
+   "frames": [
+    [
+     496,
+     208
+    ]
+   ],
+   "category": "misc",
+   "label": "Corpse"
+  },
+  "scp:scp-173": {
+   "frames": [
+    [
+     0,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-173"
+  },
+  "scp:scp-096": {
+   "frames": [
+    [
+     16,
+     224
+    ],
+    [
+     32,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-096"
+  },
+  "scp:scp-682": {
+   "frames": [
+    [
+     48,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-682"
+  },
+  "scp:scp-049": {
+   "frames": [
+    [
+     64,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-049"
+  },
+  "scp:scp-106": {
+   "frames": [
+    [
+     80,
+     224
+    ],
+    [
+     96,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-106"
+  },
+  "scp:scp-999": {
+   "frames": [
+    [
+     112,
+     224
+    ],
+    [
+     128,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-999"
+  },
+  "scp:scp-871": {
+   "frames": [
+    [
+     144,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-871"
+  },
+  "scp:scp-343": {
+   "frames": [
+    [
+     160,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-343"
+  },
+  "scp:scp-105": {
+   "frames": [
+    [
+     176,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-105"
+  },
+  "scp:scp-073": {
+   "frames": [
+    [
+     192,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-073"
+  },
+  "scp:scp-076": {
+   "frames": [
+    [
+     208,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-076-2"
+  },
+  "scp:scp-079": {
+   "frames": [
+    [
+     224,
+     224
+    ],
+    [
+     240,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-079"
+  },
+  "scp:scp-239": {
+   "frames": [
+    [
+     256,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-239"
+  },
+  "scp:scp-953": {
+   "frames": [
+    [
+     272,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-953"
+  },
+  "scp:scp-1000": {
+   "frames": [
+    [
+     288,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-1000"
+  },
+  "scp:scp-1609": {
+   "frames": [
+    [
+     304,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-1609"
+  },
+  "scp:scp-2256": {
+   "frames": [
+    [
+     320,
+     224
+    ],
+    [
+     336,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-2256"
+  },
+  "scp:scp-3125": {
+   "frames": [
+    [
+     352,
+     224
+    ],
+    [
+     368,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-3125"
+  },
+  "scp:scp-3812": {
+   "frames": [
+    [
+     384,
+     224
+    ],
+    [
+     400,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-3812"
+  },
+  "scp:scp-2417": {
+   "frames": [
+    [
+     416,
+     224
+    ],
+    [
+     432,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "SCP-2417"
+  },
+  "scp:template:hostile": {
+   "frames": [
+    [
+     448,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: hostile"
+  },
+  "scp:template:hazard": {
+   "frames": [
+    [
+     464,
+     224
+    ],
+    [
+     480,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: hazard"
+  },
+  "scp:template:reality": {
+   "frames": [
+    [
+     496,
+     224
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: reality bender"
+  },
+  "scp:template:replicator": {
+   "frames": [
+    [
+     0,
+     240
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: replicator"
+  },
+  "scp:template:antimeme": {
+   "frames": [
+    [
+     16,
+     240
+    ],
+    [
+     32,
+     240
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: antimeme"
+  },
+  "scp:template:pataphysical": {
+   "frames": [
+    [
+     48,
+     240
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: pataphysical"
+  },
+  "scp:template:passive": {
+   "frames": [
+    [
+     64,
+     240
+    ],
+    [
+     80,
+     240
+    ]
+   ],
+   "category": "anomalies",
+   "label": "Template: object"
+  },
+  "item:pistol": {
+   "frames": [
+    [
+     96,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "pistol"
+  },
+  "item:rifle": {
+   "frames": [
+    [
+     112,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "rifle"
+  },
+  "item:shotgun": {
+   "frames": [
+    [
+     128,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "shotgun"
+  },
+  "item:combat-knife": {
+   "frames": [
+    [
+     144,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "combat-knife"
+  },
+  "item:baton": {
+   "frames": [
+    [
+     160,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "baton"
+  },
+  "item:eigenweapon-prototype": {
+   "frames": [
+    [
+     176,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "eigenweapon-prototype"
+  },
+  "item:thaumic-focus": {
+   "frames": [
+    [
+     192,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "thaumic-focus"
+  },
+  "item:orange-jumpsuit": {
+   "frames": [
+    [
+     208,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "orange-jumpsuit"
+  },
+  "item:lab-coat": {
+   "frames": [
+    [
+     224,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "lab-coat"
+  },
+  "item:kevlar-vest": {
+   "frames": [
+    [
+     240,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "kevlar-vest"
+  },
+  "item:mtf-armor": {
+   "frames": [
+    [
+     256,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "mtf-armor"
+  },
+  "item:hazmat-suit": {
+   "frames": [
+    [
+     272,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "hazmat-suit"
+  },
+  "item:bone-camouflage-suit": {
+   "frames": [
+    [
+     288,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "bone-camouflage-suit"
+  },
+  "item:ward-robe": {
+   "frames": [
+    [
+     304,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "ward-robe"
+  },
+  "item:kant-counter": {
+   "frames": [
+    [
+     320,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "kant-counter"
+  },
+  "item:eve-scanner": {
+   "frames": [
+    [
+     336,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "eve-scanner"
+  },
+  "item:akiva-counter": {
+   "frames": [
+    [
+     352,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "akiva-counter"
+  },
+  "item:scramble-goggles": {
+   "frames": [
+    [
+     368,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "scramble-goggles"
+  },
+  "item:sra-portable": {
+   "frames": [
+    [
+     384,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "sra-portable"
+  },
+  "item:sra-buoy": {
+   "frames": [
+    [
+     400,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "sra-buoy"
+  },
+  "item:everhart-resonator": {
+   "frames": [
+    [
+     416,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "everhart-resonator"
+  },
+  "item:temporal-sink": {
+   "frames": [
+    [
+     432,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "temporal-sink"
+  },
+  "item:mobile-amnestic-clinic": {
+   "frames": [
+    [
+     448,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "mobile-amnestic-clinic"
+  },
+  "item:keycard-l1": {
+   "frames": [
+    [
+     464,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "keycard-l1"
+  },
+  "item:keycard-l2": {
+   "frames": [
+    [
+     480,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "keycard-l2"
+  },
+  "item:keycard-l3": {
+   "frames": [
+    [
+     496,
+     240
+    ]
+   ],
+   "category": "items",
+   "label": "keycard-l3"
+  },
+  "item:keycard-l4": {
+   "frames": [
+    [
+     0,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "keycard-l4"
+  },
+  "item:lockpick": {
+   "frames": [
+    [
+     16,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "lockpick"
+  },
+  "item:hacking-deck": {
+   "frames": [
+    [
+     32,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "hacking-deck"
+  },
+  "item:camera": {
+   "frames": [
+    [
+     48,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "camera"
+  },
+  "item:phone": {
+   "frames": [
+    [
+     64,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "phone"
+  },
+  "item:notebook": {
+   "frames": [
+    [
+     80,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "notebook"
+  },
+  "item:flashlight": {
+   "frames": [
+    [
+     96,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "flashlight"
+  },
+  "item:medkit": {
+   "frames": [
+    [
+     112,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "medkit"
+  },
+  "item:ration": {
+   "frames": [
+    [
+     128,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "ration"
+  },
+  "item:mnestic-w-kit": {
+   "frames": [
+    [
+     144,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "mnestic-w-kit"
+  },
+  "item:mnestic-x-kit": {
+   "frames": [
+    [
+     160,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "mnestic-x-kit"
+  },
+  "item:mnestic-y-kit": {
+   "frames": [
+    [
+     176,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "mnestic-y-kit"
+  },
+  "item:mnestic-z-kit": {
+   "frames": [
+    [
+     192,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "mnestic-z-kit"
+  },
+  "item:anomalous-footage": {
+   "frames": [
+    [
+     208,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "anomalous-footage"
+  },
+  "item:raisa-dossier": {
+   "frames": [
+    [
+     224,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "raisa-dossier"
+  },
+  "item:o5-dossier": {
+   "frames": [
+    [
+     240,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "o5-dossier"
+  },
+  "item:hair-sample": {
+   "frames": [
+    [
+     256,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "hair-sample"
+  },
+  "item:blood-vial": {
+   "frames": [
+    [
+     272,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "blood-vial"
+  },
+  "item:effigy": {
+   "frames": [
+    [
+     288,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "effigy"
+  },
+  "item:chalk": {
+   "frames": [
+    [
+     304,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "chalk"
+  },
+  "item:salt": {
+   "frames": [
+    [
+     320,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "salt"
+  },
+  "item:scrap-metal": {
+   "frames": [
+    [
+     336,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "scrap-metal"
+  },
+  "item:electronics": {
+   "frames": [
+    [
+     352,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "electronics"
+  },
+  "item:flesh-sample": {
+   "frames": [
+    [
+     368,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "flesh-sample"
+  },
+  "item:aic-subroutine": {
+   "frames": [
+    [
+     384,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "aic-subroutine"
+  },
+  "item:aic-firewall": {
+   "frames": [
+    [
+     400,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "aic-firewall"
+  },
+  "item:aic-scanner": {
+   "frames": [
+    [
+     416,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "aic-scanner"
+  },
+  "item:scp-006-water": {
+   "frames": [
+    [
+     432,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "scp-006-water"
+  },
+  "item:scp-500-pill": {
+   "frames": [
+    [
+     448,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "scp-500-pill"
+  },
+  "item:scp-140-chronicle": {
+   "frames": [
+    [
+     464,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "scp-140-chronicle"
+  },
+  "item:scp-871-slice": {
+   "frames": [
+    [
+     480,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "scp-871-slice"
+  },
+  "item:y-909": {
+   "frames": [
+    [
+     496,
+     256
+    ]
+   ],
+   "category": "items",
+   "label": "y-909"
+  },
+  "item:amnestic-a-kit": {
+   "frames": [
+    [
+     0,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-a-kit"
+  },
+  "item:amnestic-b-kit": {
+   "frames": [
+    [
+     16,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-b-kit"
+  },
+  "item:amnestic-c-kit": {
+   "frames": [
+    [
+     32,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-c-kit"
+  },
+  "item:amnestic-d-kit": {
+   "frames": [
+    [
+     48,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-d-kit"
+  },
+  "item:amnestic-e-kit": {
+   "frames": [
+    [
+     64,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-e-kit"
+  },
+  "item:amnestic-f-kit": {
+   "frames": [
+    [
+     80,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-f-kit"
+  },
+  "item:amnestic-g-kit": {
+   "frames": [
+    [
+     96,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-g-kit"
+  },
+  "item:amnestic-h-kit": {
+   "frames": [
+    [
+     112,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-h-kit"
+  },
+  "item:amnestic-i-kit": {
+   "frames": [
+    [
+     128,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "amnestic-i-kit"
+  },
+  "item:pile": {
+   "frames": [
+    [
+     144,
+     272
+    ]
+   ],
+   "category": "items",
+   "label": "Item pile"
+  },
+  "ui:player": {
+   "frames": [
+    [
+     160,
+     272
+    ]
+   ],
+   "category": "ui",
+   "label": "Player marker"
+  },
+  "ui:hostile": {
+   "frames": [
+    [
+     176,
+     272
+    ]
+   ],
+   "category": "ui",
+   "label": "Hostile marker"
+  },
+  "ui:target": {
+   "frames": [
+    [
+     192,
+     272
+    ]
+   ],
+   "category": "ui",
+   "label": "Target reticle"
+  },
+  "ui:contained": {
+   "frames": [
+    [
+     208,
+     272
+    ]
+   ],
+   "category": "ui",
+   "label": "Contained"
+  },
+  "ui:breach": {
+   "frames": [
+    [
+     224,
+     272
+    ]
+   ],
+   "category": "ui",
+   "label": "Breached / loose"
+  },
+  "ui:pip": {
+   "frames": [
+    [
+     240,
+     272
+    ]
+   ],
+   "category": "ui",
+   "label": "Threat-type pip (tinted at draw time)"
+  }
+ }
+}

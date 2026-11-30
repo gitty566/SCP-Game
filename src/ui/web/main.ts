@@ -1,9 +1,11 @@
 /**
- * Browser client. Paints the GameView, routes clicks, taps and keys into the
- * shared command language, and keeps a per-browser save in localStorage
- * (plus export and import as text).
+ * Browser client. Paints the GameView as pixel-art tiles on a canvas (or as
+ * ASCII), routes clicks, taps and keys into the shared command language, and
+ * keeps a per-browser save in localStorage (plus export and import as text).
  */
-import { Game, runCommand, buildView, PRESETS, COMMAND_NAMES, type GameView, type Preset } from '../../game/index.ts';
+import { Game, runCommand, buildView, describeEntity, PRESETS, COMMAND_NAMES, type GameView, type Preset } from '../../game/index.ts';
+import { buildAtlas, entityKey, terrainKey, floorKey, GROUND_TILES, TILE, type AtlasManifest } from '../../tileset/index.ts';
+import { TILES } from '../../core/grid.ts';
 import { createRegistry } from '../../content/core-pack.ts';
 import type { ContentPack } from '../../content/types.ts';
 import type { ContentRegistry } from '../../core/registry.ts';
@@ -14,6 +16,8 @@ import { formatDuration } from '../../core/time.ts';
 
 const SAVE_KEY = 'omniversal-foundation/save';
 const MODS_KEY = 'omniversal-foundation/mods';
+const MODE_KEY = 'omniversal-foundation/map-mode';
+const ZOOM_KEY = 'omniversal-foundation/map-zoom';
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const money = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
@@ -27,6 +31,12 @@ const history: string[] = [];
 let histIdx = -1;
 let commandsSinceSave = 0;
 let viewport = { x0: 0, y0: 0, cols: 0, rows: 0 };
+let mapMode: 'tiles' | 'ascii' = 'tiles';
+/** Steps of tile zoom relative to the default size (about 24 CSS px). */
+let zoom = 0;
+let lastView: GameView | null = null;
+let animFrame = 0;
+const reducedMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function store(key: string, value: string | null): boolean {
   try { if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, value); return true; } catch { return false; }
@@ -92,8 +102,10 @@ function loadGame(json: string): void {
 function showGame(): void {
   $('title-screen').hidden = true;
   $('game-screen').hidden = false;
+  window.scrollTo(0, 0);
   render();
-  $('cmd').focus({ preventScroll: true });
+  // On touch screens focusing the command line would raise the keyboard over the map.
+  if (typeof matchMedia !== 'function' || matchMedia('(pointer: fine)').matches) $('cmd').focus({ preventScroll: true });
 }
 
 function showTitle(): void {
@@ -139,6 +151,7 @@ function autosave(force = false): void {
 function render(): void {
   if (!game) return;
   const v = buildView(game);
+  lastView = v;
   renderHud(v);
   renderMap(v);
   renderLog();
@@ -162,6 +175,15 @@ function renderHud(v: GameView): void {
 
 function renderMap(v: GameView): void {
   const pre = $('map');
+  const canvas = $<HTMLCanvasElement>('tiles');
+  const toggle = $('map-mode');
+  toggle.textContent = mapMode === 'tiles' ? 'ASCII' : 'Tiles';
+  toggle.setAttribute('aria-label', mapMode === 'tiles' ? 'Show the map as ASCII text (V)' : 'Show the map as pixel tiles (V)');
+  const tiles = mapMode === 'tiles' && !!v.map && !!v.player;
+  canvas.hidden = !tiles;
+  pre.hidden = tiles;
+  $('zoom-in').hidden = $('zoom-out').hidden = !tiles;
+  if (tiles) { renderTiles(v); return; }
   if (!v.map || !v.player) {
     pre.innerHTML = `<span style="color:var(--muted)">${v.transit ? `In transit to ${esc(v.transit.to)}…` : v.death ? 'Signal lost.' : 'No signal.'}</span>`;
     return;
@@ -195,6 +217,152 @@ function renderMap(v: GameView): void {
     html += '\n';
   }
   pre.innerHTML = html;
+}
+
+// ------------------------------------------------------------------ tiles
+interface LoadedAtlas { manifest: AtlasManifest; image: HTMLCanvasElement }
+const atlases = new WeakMap<ContentRegistry, LoadedAtlas>();
+
+/** Draws the sprite atlas (built-ins plus mod sprites) into an offscreen canvas once per content set. */
+function atlasFor(content: ContentRegistry): LoadedAtlas {
+  let a = atlases.get(content);
+  if (!a) {
+    const { manifest, pixels } = buildAtlas(content);
+    const image = document.createElement('canvas');
+    image.width = manifest.width;
+    image.height = manifest.height;
+    image.getContext('2d')!.putImageData(new ImageData(new Uint8ClampedArray(pixels), manifest.width, manifest.height), 0, 0);
+    a = { manifest, image };
+    atlases.set(content, a);
+  }
+  return a;
+}
+
+/**
+ * Sprite pixels are scaled by a whole number of device pixels so the art
+ * stays crisp: a CSS tile is 16·p/dpr. The default is the larger of "fit the
+ * district" and about 24 CSS px (the camera follows the player); zoom steps
+ * move from there, between about 16 and 64 CSS px.
+ */
+function tileScale(availW: number, availH: number, mapW: number, mapH: number): { p: number; size: number } {
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  const pMin = Math.max(1, Math.round(dpr));
+  const pMax = pMin * 4;
+  const fitP = Math.floor((Math.min(availW / mapW, availH / mapH) * dpr) / TILE);
+  const base = Math.max(fitP, Math.round((24 * dpr) / TILE));
+  const p = Math.max(pMin, Math.min(pMax, base + zoom * Math.max(1, Math.round(dpr / 2))));
+  return { p, size: (TILE * p) / dpr };
+}
+
+function setZoom(step: number): void {
+  zoom = Math.max(-4, Math.min(6, zoom + step));
+  store(ZOOM_KEY, String(zoom));
+  if (game && lastView) renderMap(lastView);
+}
+
+function renderTiles(v: GameView): void {
+  if (!game || !v.map || !v.player) return;
+  const m = v.map;
+  const canvas = $<HTMLCanvasElement>('tiles');
+  const wrap = canvas.parentElement!;
+  const availW = Math.max(240, wrap.clientWidth - 8);
+  const narrow = availW < 620;
+  const availH = Math.max(200, window.innerHeight * (narrow ? 0.5 : 0.56));
+  const { p, size } = tileScale(availW, availH, m.width, m.height);
+  const cols = Math.min(m.width, Math.max(9, Math.floor(availW / size)));
+  const rows = Math.min(m.height, Math.max(9, Math.floor(availH / size)));
+  const x0 = Math.max(0, Math.min(m.width - cols, v.player.x - Math.floor(cols / 2)));
+  const y0 = Math.max(0, Math.min(m.height - rows, v.player.y - Math.floor(rows / 2)));
+  viewport = { x0, y0, cols, rows };
+  const px = TILE * p;
+  if (canvas.width !== cols * px || canvas.height !== rows * px) { canvas.width = cols * px; canvas.height = rows * px; }
+  canvas.style.width = `${cols * size}px`;
+  canvas.style.height = `${rows * size}px`;
+  const ctx = canvas.getContext('2d')!;
+  ctx.imageSmoothingEnabled = false;
+  const { manifest, image } = atlasFor(game.content);
+  const has = (k: string) => k in manifest.sprites;
+  const draw = (key: string, cx: number, cy: number) => {
+    const e = manifest.sprites[key];
+    if (!e) return;
+    const [sx, sy] = e.frames[animFrame % e.frames.length];
+    ctx.drawImage(image, sx, sy, TILE, TILE, (cx - x0) * px, (cy - y0) * px, px, px);
+  };
+  ctx.fillStyle = '#060a0c';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  for (let y = y0; y < y0 + rows; y++) {
+    for (let x = x0; x < x0 + cols; x++) {
+      const ch = m.terrain[y][x];
+      if (!GROUND_TILES.has(ch)) draw(floorKey(m.template, x, y), x, y);
+      draw(terrainKey(m.terrain, x, y, m.template), x, y);
+    }
+  }
+  for (const e of m.entities) {
+    if (e.x < x0 || e.y < y0 || e.x >= x0 + cols || e.y >= y0 + rows) continue;
+    draw(entityKey(game.world, game.content, e.id, has), e.x, e.y);
+    if (e.player) draw('ui:player', e.x, e.y);
+    else if (e.hostile && !e.dead) draw('ui:hostile', e.x, e.y);
+    if (e.anomaly && !e.player) draw(e.anomaly === 'contained' ? 'ui:contained' : 'ui:breach', e.x, e.y);
+  }
+  // Out-of-sight cells keep their remembered layout but sink into the dark.
+  ctx.fillStyle = 'rgba(6, 10, 12, 0.58)';
+  for (let y = y0; y < y0 + rows; y++) {
+    let run = -1;
+    for (let x = x0; x <= x0 + cols; x++) {
+      const dim = x < x0 + cols && m.rows[y][x].dim;
+      if (dim && run < 0) run = x;
+      if (!dim && run >= 0) { ctx.fillRect((run - x0) * px, (y - y0) * px, (x - run) * px, px); run = -1; }
+    }
+  }
+}
+
+/** Map cell under a pointer event, for either renderer. */
+function cellAt(e: MouseEvent): { x: number; y: number } | null {
+  const el = mapMode === 'tiles' && !$('tiles').hidden ? $('tiles') : $('map');
+  const r = el.getBoundingClientRect();
+  const cs = getComputedStyle(el);
+  const padL = parseFloat(cs.paddingLeft) || 0, padT = parseFloat(cs.paddingTop) || 0;
+  const cw = (r.width - padL * 2) / viewport.cols, chh = (r.height - padT * 2) / viewport.rows;
+  if (!(cw > 0 && chh > 0)) return null;
+  const x = viewport.x0 + Math.floor((e.clientX - r.left - padL) / cw);
+  const y = viewport.y0 + Math.floor((e.clientY - r.top - padT) / chh);
+  return x >= viewport.x0 && y >= viewport.y0 && x < viewport.x0 + viewport.cols && y < viewport.y0 + viewport.rows ? { x, y } : null;
+}
+
+function clickCell(e: MouseEvent): void {
+  if (!game) return;
+  const cell = cellAt(e);
+  const p = game.world.get(game.player, 'Position');
+  if (!cell || !p) return;
+  const { x: tx, y: ty } = cell;
+  const dx = tx - p.x, dy = ty - p.y;
+  if (dx === 0 && dy === 0) { exec('wait 1'); return; }
+  if (Math.abs(dx) <= 1 && Math.abs(dy) <= 1) { exec(`${dy < 0 ? 'n' : dy > 0 ? 's' : ''}${dx < 0 ? 'w' : dx > 0 ? 'e' : ''}`); return; }
+  const v = buildView(game);
+  const hit = v.nearby.find((n) => { const q = game!.world.get(n.id, 'Position'); return q && q.x === tx && q.y === ty; });
+  exec(hit ? `look ${hit.id}` : `goto ${tx} ${ty}`);
+}
+
+/** Hover readout for the tile canvas, since sprites carry no letters. */
+function hoverCell(e: MouseEvent): void {
+  const canvas = $('tiles');
+  const cell = game && lastView?.map ? cellAt(e) : null;
+  if (!cell || !game || !lastView?.map) { canvas.title = ''; return; }
+  const top = [...lastView.map.entities].reverse().find((en) => en.x === cell.x && en.y === cell.y);
+  const tile = TILES[lastView.map.terrain[cell.y][cell.x]]?.name ?? 'unknown';
+  canvas.title = top ? (top.player ? 'You' : describeEntity(game, top.id)) : lastView.map.rows[cell.y][cell.x].dim ? `${tile} (out of sight)` : tile;
+}
+
+function setMapMode(mode: 'tiles' | 'ascii'): void {
+  mapMode = mode;
+  store(MODE_KEY, mode);
+  if (game && lastView) renderMap(lastView);
+}
+
+function tickAnimation(): void {
+  if (reducedMotion || mapMode !== 'tiles' || !game || !lastView || document.hidden || $('game-screen').hidden) return;
+  animFrame = (animFrame + 1) % 840;
+  renderTiles(lastView);
 }
 
 function renderLog(): void {
@@ -477,27 +645,18 @@ function wire(): void {
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === 'Enter' || e.key === '/') { $('cmd').focus(); e.preventDefault(); return; }
     if (e.key === 'i') { tab = 'kit'; render(); return; }
+    if (e.key === 'v') { setMapMode(mapMode === 'tiles' ? 'ascii' : 'tiles'); return; }
+    if (mapMode === 'tiles' && (e.key === '+' || e.key === '=')) { setZoom(1); return; }
+    if (mapMode === 'tiles' && e.key === '-') { setZoom(-1); return; }
     const cmd = KEYMAP[e.key];
     if (cmd) { exec(cmd); e.preventDefault(); }
   });
-  $('map').addEventListener('click', (e) => {
-    if (!game) return;
-    const pre = $('map');
-    const r = pre.getBoundingClientRect();
-    const cs = getComputedStyle(pre);
-    const padL = parseFloat(cs.paddingLeft), padT = parseFloat(cs.paddingTop);
-    const cw = (r.width - padL * 2) / viewport.cols, ch = (r.height - padT * 2) / viewport.rows;
-    const tx = viewport.x0 + Math.floor((e.clientX - r.left - padL) / cw);
-    const ty = viewport.y0 + Math.floor((e.clientY - r.top - padT) / ch);
-    const p = game.world.get(game.player, 'Position');
-    if (!p) return;
-    const dx = tx - p.x, dy = ty - p.y;
-    if (dx === 0 && dy === 0) { exec('wait 1'); return; }
-    if (Math.abs(dx) <= 1 && Math.abs(dy) <= 1) { exec(`${dy < 0 ? 'n' : dy > 0 ? 's' : ''}${dx < 0 ? 'w' : dx > 0 ? 'e' : ''}`); return; }
-    const v = buildView(game);
-    const hit = v.nearby.find((n) => { const q = game!.world.get(n.id, 'Position'); return q && q.x === tx && q.y === ty; });
-    exec(hit ? `look ${hit.id}` : `goto ${tx} ${ty}`);
-  });
+  $('map').addEventListener('click', clickCell);
+  $('tiles').addEventListener('click', clickCell);
+  $('tiles').addEventListener('mousemove', hoverCell);
+  $('map-mode').addEventListener('click', () => setMapMode(mapMode === 'tiles' ? 'ascii' : 'tiles'));
+  $('zoom-in').addEventListener('click', () => setZoom(1));
+  $('zoom-out').addEventListener('click', () => setZoom(-1));
   $('c-start').addEventListener('click', () => {
     const overlays = [...$('c-overlays').querySelectorAll<HTMLButtonElement>('[aria-pressed="true"]')].map((b) => b.dataset.overlay!);
     const seed = $<HTMLSelectElement>('c-seed').value;
@@ -519,7 +678,10 @@ interface Hot { snapshot?(fn: () => HotData): void; ready?(fn: (d: HotData) => v
 
 function start(data: HotData = {}): void {
   try { mods = JSON.parse(read(MODS_KEY) ?? '[]') as ContentPack[]; createRegistry(mods); } catch { mods = []; }
+  mapMode = read(MODE_KEY) === 'ascii' ? 'ascii' : 'tiles';
+  zoom = Math.max(-4, Math.min(6, Number(read(ZOOM_KEY)) || 0));
   wire();
+  if (!reducedMotion) setInterval(tickAnimation, 500);
   renderTitle();
   if (data.save) loadGame(data.save);
 }

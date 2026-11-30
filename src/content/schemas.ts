@@ -25,6 +25,7 @@ import economy from '../../schemas/economy.schema.json' with { type: 'json' };
 import acs from '../../schemas/acs.schema.json' with { type: 'json' };
 import procgen from '../../schemas/procgen.schema.json' with { type: 'json' };
 import isorropia from '../../schemas/isorropia-rule.schema.json' with { type: 'json' };
+import spriteSchema from '../../schemas/sprite.schema.json' with { type: 'json' };
 
 export const CORE_SCHEMAS: Record<string, JsonSchema> = {
   'common.schema.json': common,
@@ -52,4 +53,5 @@ export const CORE_SCHEMAS: Record<string, JsonSchema> = {
   'acs.schema.json': acs,
   'procgen.schema.json': procgen,
   'isorropia-rule.schema.json': isorropia,
+  'sprite.schema.json': spriteSchema,
 };

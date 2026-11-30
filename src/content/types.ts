@@ -477,6 +477,19 @@ export interface NameTables {
   overseerTitles: string[];
 }
 
+/**
+ * A pixel-grid sprite supplied by content (mods): each frame is 16 rows of 16
+ * characters; '.' is transparent and every other character maps through the
+ * palette. An id equal to a built-in key (e.g. "scp:scp-173") replaces it.
+ */
+export interface SpriteDef {
+  id: string;
+  label?: string;
+  category?: string;
+  palette: Record<string, string>;
+  frames: string[][];
+}
+
 /** A content pack: the unit of loading for both core content and mods. */
 export interface ContentPack {
   id: string;
@@ -505,4 +518,5 @@ export interface ContentPack {
   isorropia?: IsorropiaRule[];
   economy?: EconomyDef;
   names?: NameTables;
+  sprites?: SpriteDef[];
 }

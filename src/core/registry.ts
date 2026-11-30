@@ -34,6 +34,7 @@ export const KIND_SCHEMAS: Record<ContentKind, string> = {
   scps: 'scp-anomaly.schema.json',
   scp001Seeds: 'scp001-seed.schema.json',
   kclass: 'kclass-scenario.schema.json',
+  sprites: 'sprite.schema.json',
 };
 
 const SINGLETON_SCHEMAS = {
@@ -239,6 +240,12 @@ export class ContentRegistry {
       for (const v of this.economy.vendors) { fac(v.faction, `vendor ${v.id}`); for (const i of v.stock) item(i, `vendor ${v.id}`); }
     }
     for (const r of this.isorropia) for (const side of [r.a, r.b]) if (side !== '*' && this.procgen) need(this.procgen.vectors.some((v) => v.id === side), `isorropia: unknown vector '${side}'`);
+    for (const sp of this.list('sprites')) {
+      for (const k of Object.keys(sp.palette)) need([...k].length === 1 && k !== '.', `sprite ${sp.id}: palette key '${k}' must be one character other than '.'`);
+      sp.frames.forEach((rows, f) => rows.forEach((row, y) => {
+        for (const ch of row) if (ch !== '.' && !(ch in sp.palette)) { need(false, `sprite ${sp.id}: frame ${f} row ${y} uses '${ch}', which is not in the palette`); return; }
+      }));
+    }
     return problems;
   }
 }

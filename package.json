@@ -19,6 +19,7 @@
     "validate": "node scripts/validate-content.ts",
     "play": "node src/ui/cli/main.ts",
     "build:web": "node scripts/build-web.ts",
+    "build:tileset": "node scripts/build-tileset.ts",
     "check": "npm run typecheck && npm run validate && npm test"
   },
   "devDependencies": {

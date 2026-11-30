@@ -21,6 +21,9 @@ export const VIEW_RADIUS = 14;
 
 export interface Cell { ch: string; fg: string; bg?: string; dim?: boolean }
 
+/** An entity drawn on the map, for renderers that pick sprites themselves. */
+export interface MapEntity { id: EntityId; x: number; y: number; player: boolean; hostile: boolean; dead: boolean; anomaly?: 'contained' | 'breach' }
+
 export interface NearbyEntity { id: EntityId; name: string; ch: string; fg: string; hostile: boolean; dist: number; kind: string; detail: string }
 
 export interface GameView {
@@ -36,7 +39,12 @@ export interface GameView {
   readings: { kant?: number; arad?: number; akiva?: number; fracture?: number };
   veil: number;
   kclass: string[];
-  map: { width: number; height: number; rows: Cell[][] } | null;
+  /**
+   * `rows` is the composed glyph grid; `terrain` the raw tile rows and
+   * `template` the district theme, so tile renderers can autotile walls and
+   * pick sprites for `entities` (bottom to top draw order).
+   */
+  map: { width: number; height: number; rows: Cell[][]; terrain: string[]; template: string; entities: MapEntity[] } | null;
   nearby: NearbyEntity[];
   features: string[];
   log: LogEntry[];
@@ -182,16 +190,25 @@ export function buildView(game: Game): GameView {
       .map((id) => ({ id, z: (w.get(id, 'Glyph')!.z ?? 0) + (id === pid ? 100 : 0) + (w.get(id, 'Health')?.dead ? -50 : 0) }))
       .sort((a, b) => a.z - b.z || a.id - b.id);
     const hostile = new Set(hostilesInView(game, VIEW_RADIUS));
+    const entities: MapEntity[] = [];
     for (const { id } of drawn) {
       const q = w.get(id, 'Position')!;
       const l = entityLabel(game, id);
       rows[q.y][q.x] = { ch: id === pid ? '@' : l.ch, fg: id === pid ? '#ffffff' : l.fg, bg: id === pid ? '#2b4a6f' : hostile.has(id) ? '#4a1515' : undefined };
+      const an = l.kind === 'anomaly' ? w.get(id, 'Anomaly') : undefined;
+      entities.push({ id, x: q.x, y: q.y, player: id === pid, hostile: hostile.has(id), dead: !!w.get(id, 'Health')?.dead, anomaly: an ? (an.status === 'contained' ? 'contained' : 'breach') : undefined });
       if (id !== pid && (w.has(id, 'Health') || w.has(id, 'ItemPile'))) {
         view.nearby.push({ id, ...l, hostile: hostile.has(id), dist: chebyshev(pos.x, pos.y, q.x, q.y) });
       }
     }
     view.nearby.sort((a, b) => a.dist - b.dist || a.id - b.id);
-    view.map = { width: map.width, height: map.height, rows };
+    const terrain: string[] = [];
+    for (let y = 0; y < map.height; y++) {
+      let line = '';
+      for (let x = 0; x < map.width; x++) line += tileAt(map, x, y);
+      terrain.push(line);
+    }
+    view.map = { width: map.width, height: map.height, rows, terrain, template: map.template, entities };
     view.features = map.features.filter((f) => chebyshev(f.x, f.y, pos.x, pos.y) <= 1).map((f) => f.label ?? f.kind);
   }
   return view;

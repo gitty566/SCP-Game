@@ -9,6 +9,6 @@
     "locations": { "type": "array" }, "ways": { "type": "array" }, "drugs": { "type": "array" }, "items": { "type": "array" },
     "rituals": { "type": "array" }, "augments": { "type": "array" }, "blueprints": { "type": "array" }, "scps": { "type": "array" },
     "scp001Seeds": { "type": "array" }, "kclass": { "type": "array" }, "acs": { "type": "object" }, "procgen": { "type": "object" },
-    "isorropia": { "type": "array" }, "economy": { "type": "object" }, "names": { "type": "object" }
+    "isorropia": { "type": "array" }, "economy": { "type": "object" }, "names": { "type": "object" }, "sprites": { "type": "array" }
   }
 }

@@ -86,6 +86,10 @@ input, select, textarea { background: var(--mapbg); border: 1px solid var(--line
 .map-wrap { background: var(--mapbg); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; position: relative; display: grid; place-items: center; }
 #map { margin: 0; padding: 0.35rem; font-family: var(--font-mono); line-height: 1.05; white-space: pre; user-select: none; cursor: crosshair; }
 #map .pc { outline: 1px solid var(--accent); }
+#tiles { display: block; image-rendering: pixelated; image-rendering: crisp-edges; cursor: crosshair; touch-action: manipulation; }
+.map-tools { position: absolute; top: 0.3rem; right: 0.3rem; display: flex; gap: 0.25rem; }
+.map-tools button.small { font: 600 0.72rem/1 var(--font-mono); letter-spacing: 0.08em; min-width: 2rem; min-height: 1.9rem; padding: 0.3rem 0.45rem; background: color-mix(in srgb, var(--panel-2) 85%, transparent); opacity: 0.85; }
+.map-tools button.small:hover, .map-tools button.small:focus-visible { opacity: 1; }
 .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 .dpad { display: grid; grid-template-columns: repeat(3, 2.4rem); gap: 0.2rem; }
 .dpad button { padding: 0.3rem 0; font-family: var(--font-mono); }

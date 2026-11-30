@@ -18,7 +18,15 @@ npm install
 npm run play                       # terminal client: title screen, presets or a custom dossier
 npm run play -- --preset bender    # jump straight into a preset (see src/game/presets.ts)
 npm run build:web                  # browser client → open dist/index.html (single file, works offline)
+npm run build:tileset              # export assets/tileset/{tileset.png, tileset.json, preview.html}
 ```
+
+The browser client draws the map with a 16×16 pixel-art tileset: themed,
+autotiled terrain for Foundation sites, towns, realms and regions; every species
+in every outfit; dedicated sprites for the headline SCPs with fallbacks per
+behaviour template; and an icon for every item. Press **V** (or the corner
+button) to switch between tiles and ASCII, and **+ / −** to zoom. Mods can
+replace or add sprites as pixel grids; see `docs/TILESET.md`.
 
 There are two clients: a terminal one and a browser one. They share one command
 language. Type `help` in either. A few examples:
@@ -82,7 +90,7 @@ The project was built in six test-gated phases (`docs/PHASES.md`). Each phase's
 suite is its definition of done:
 
 ```bash
-npm run check          # typecheck + content validation + all 96 tests
+npm run check          # typecheck + content validation + all 131 tests
 npm run test:phase1    # … through test:phase6
 ```
 
@@ -95,6 +103,7 @@ npm run test:phase1    # … through test:phase6
 | 5 Sandbox | Switching eras activates, transforms or retires GoIs (precursors → Foundation; Vanguard in Era VI) |
 | 6 Endgames | Ethics Committee coup seats the player; XK Scorched Earth → Corbenic survival → SCP-2000 recovery |
 | Game | All 17 presets survive random play; identical command scripts replay to identical hashes |
+| Tileset | Every tile glyph × theme, species × outfit, SCP, item and live entity resolves to a sprite; the atlas and PNG are deterministic |
 
 ## Layout
 
@@ -104,9 +113,11 @@ schemas/   JSON Schemas for every content kind
 src/core   kernel, ECS, RNG, hashing, grid, persistence, schema validator, content registry
 src/parascience  src/actors  src/atlas  src/sandbox  src/registry   (phases 2–6)
 src/game   game facade, command language, view model, presets
+src/tileset  pixel-art sprites drawn in code, atlas packer, PNG encoder, sprite resolver
 src/ui     terminal and browser clients
+assets/tileset  exported atlas PNG, manifest and preview sheet (npm run build:tileset)
 tests/     phase-gated suites
-docs/      ARCHITECTURE.md (REASONS canvas), PHASES.md, CANON-NOTES.md, MODDING.md
+docs/      ARCHITECTURE.md (REASONS canvas), PHASES.md, CANON-NOTES.md, MODDING.md, TILESET.md
 ```
 
 ## Canon and licensing

@@ -33,7 +33,15 @@
     <header class="hud" id="hud"></header>
     <main class="layout">
       <div class="left">
-        <div class="map-wrap"><pre id="map" aria-label="District map"></pre></div>
+        <div class="map-wrap">
+          <pre id="map" aria-label="District map"></pre>
+          <canvas id="tiles" role="img" aria-label="District map, drawn as tiles" hidden></canvas>
+          <div class="map-tools">
+            <button type="button" id="zoom-out" class="small" aria-label="Zoom out (−)">−</button>
+            <button type="button" id="zoom-in" class="small" aria-label="Zoom in (+)">+</button>
+            <button type="button" id="map-mode" class="small">ASCII</button>
+          </div>
+        </div>
         <div class="controls">
           <div class="dpad" aria-label="Movement">
             <button type="button" data-cmd="nw">↖</button><button type="button" data-cmd="n">↑</button><button type="button" data-cmd="ne">↗</button>

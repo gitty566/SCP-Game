@@ -35,9 +35,29 @@ Where to use it:
 
 `eras`, `species`, `threatTypes`, `occupations`, `departments`, `mtfs`,
 `careers`, `gois`, `locations`, `ways`, `drugs`, `items`, `rituals`, `augments`,
-`blueprints`, `scps`, `scp001Seeds` and `kclass` are id-keyed arrays.
+`blueprints`, `scps`, `scp001Seeds`, `kclass` and `sprites` are id-keyed arrays.
 `acs`, `procgen`, `economy` and `names` are singleton tables. `isorropia` is an
 array of rules.
+
+## Sprites
+
+A `sprites` entry is a 16×16 pixel grid. Its `id` is a sprite key: reuse a
+built-in key (`scp:scp-173`, `tile:facility:door`, `actor:human:guard`) to
+replace that art, or add a new key such as `scp:scp-9999-x` for your anomaly or
+`npc:<blueprint>` for every NPC built from that blueprint. Keys, themes and the
+wall autotile masks are listed in `docs/TILESET.md`.
+
+```json
+{ "id": "scp:scp-9999-x", "label": "The Patient Lamp", "palette": { "k": "#1b1b1b", "y": "#f5d76e", "g": "#7a7f85" },
+  "frames": [[
+    "................", "......kkkk......", ".....kyyyyk.....", "....kyyyyyyk....", "....kkkkkkkk....", ".......kk.......",
+    ".......gk.......", "......kgk.......", ".....kg.k.......", "....kg..k.......", "...kg...k.......", "...kg...k.......",
+    "...kg...k.......", "..kkkkkkkkk.....", "..kgggggggk.....", "..kkkkkkkkk....."
+  ]] }
+```
+
+`.` is transparent; every other character must be in `palette`. Up to 8 frames
+animate at two frames per second.
 
 ## Behaviour templates for SCPs
 
