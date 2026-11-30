@@ -1,0 +1,2759 @@
+[
+ {
+  "id": "foundation",
+  "name": "The SCP Foundation",
+  "category": "foundation",
+  "description": "Secure. Contain. Protect. Clandestine custodian of the anomalous and keeper of the Veil.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "nascent",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 90,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Class-D",
+   "Level 1",
+   "Level 2",
+   "Level 3",
+   "Level 4",
+   "Level 5"
+  ],
+  "short": "SCP",
+  "hq": "site-01",
+  "relations": {
+   "chaos-insurgency": -90,
+   "serpents-hand": -70,
+   "goc": -10,
+   "uiu": 10,
+   "children-scarlet-king": -90,
+   "sarkic-cults": -80,
+   "church-broken-god": -55,
+   "awcy": -40,
+   "mcd": -30,
+   "wondertainment": -20,
+   "parawatch": -30,
+   "daevites": -90,
+   "the-factory": -60,
+   "obskurakorps": -90,
+   "sapphire": -60,
+   "fifthism": -50,
+   "gru-p": -40,
+   "black-queen": -60,
+   "obskura": -60
+  },
+  "glyph": {
+   "char": "F",
+   "color": "#cfd8dc"
+  }
+ },
+ {
+  "id": "asci",
+  "name": "ASCI",
+  "category": "precursor",
+  "description": "Pre-Foundation international containment alliance. Consolidates into the Foundation.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "nascent",
+   "III": "precursor",
+   "IV": "transformed",
+   "V": "transformed",
+   "VI": "transformed"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 45,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "ASCI",
+  "relations": {
+   "chaos-insurgency": -50,
+   "children-scarlet-king": -80
+  },
+  "transforms": [
+   {
+    "era": "IV",
+    "into": "foundation"
+   }
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "hmfscp",
+  "name": "Her Majesty's Foundation for the Secure Containment of the Paranormal",
+  "category": "precursor",
+  "description": "British imperial precursor containment body. Consolidates into the Foundation.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "nascent",
+   "III": "precursor",
+   "IV": "transformed",
+   "V": "transformed",
+   "VI": "transformed"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 45,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "chaos-insurgency": -50,
+   "children-scarlet-king": -80
+  },
+  "transforms": [
+   {
+    "era": "IV",
+    "into": "foundation"
+   }
+  ]
+ },
+ {
+  "id": "commission-unusual-cargo",
+  "name": "The Commission on Unusual Cargo",
+  "category": "precursor",
+  "description": "Precursor containment body handling anomalous shipments. Consolidates into the Foundation.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "nascent",
+   "III": "precursor",
+   "IV": "transformed",
+   "V": "transformed",
+   "VI": "transformed"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 45,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "chaos-insurgency": -50,
+   "children-scarlet-king": -80
+  },
+  "transforms": [
+   {
+    "era": "IV",
+    "into": "foundation"
+   }
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "estate-noir",
+  "name": "Estate Noir",
+  "category": "precursor",
+  "description": "French precursor containment society. Consolidates into the Foundation.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "nascent",
+   "III": "precursor",
+   "IV": "transformed",
+   "V": "transformed",
+   "VI": "transformed"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 45,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "chaos-insurgency": -50,
+   "children-scarlet-king": -80
+  },
+  "transforms": [
+   {
+    "era": "IV",
+    "into": "foundation"
+   }
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "chaos-insurgency",
+  "name": "The Chaos Insurgency",
+  "category": "insurgent",
+  "description": "Independent guerrilla, military and research cells that raid Sites and repurpose anomalies for their own ends.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 55,
+  "ops": {
+   "raid": 5,
+   "research": 2,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "CI",
+  "relations": {
+   "foundation": -90,
+   "goc": -60,
+   "mcd": 20
+  },
+  "glyph": {
+   "char": "C",
+   "color": "#3fbf3f"
+  }
+ },
+ {
+  "id": "ci-delta-command",
+  "name": "Delta Command",
+  "category": "insurgent",
+  "description": "Chaos Insurgency command structure under The Engineer.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 35,
+  "ops": {
+   "raid": 4,
+   "research": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -90
+  },
+  "parent": "chaos-insurgency",
+  "canonGap": true
+ },
+ {
+  "id": "serpents-hand",
+  "name": "The Serpent's Hand",
+  "category": "insurgent",
+  "description": "Anti-Veil liberators who travel the Ways from the Wanderers' Library to free anomalies.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "liberate"
+  },
+  "strength": 40,
+  "ops": {
+   "raid": 4,
+   "leak": 3,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "wanderers-library",
+  "relations": {
+   "foundation": -70,
+   "goc": -80,
+   "awcy": 40,
+   "mcd": -40
+  },
+  "glyph": {
+   "char": "h",
+   "color": "#4fd18b"
+  }
+ },
+ {
+  "id": "sapphire",
+  "name": "SAPPHIRE",
+  "category": "insurgent",
+  "description": "Militant anti-religious faction.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "destroy"
+  },
+  "strength": 20,
+  "ops": {
+   "hunt": 4,
+   "raid": 2,
+   "coverup": 2,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "horizon-initiative": -80,
+   "church-broken-god": -60,
+   "children-scarlet-king": -70
+  },
+  "canonGap": true
+ },
+ {
+  "id": "obskura",
+  "name": "OBSKURA",
+  "category": "insurgent",
+  "description": "Insurgent occult group (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "nascent",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 15,
+  "ops": {
+   "raid": 4,
+   "leak": 3,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -60
+  },
+  "canonGap": true
+ },
+ {
+  "id": "goc",
+  "name": "Global Occult Coalition",
+  "category": "government",
+  "description": "Supranational coalition (Council of 108) that identifies and destroys threats to humanity.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "nascent",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "destroy"
+  },
+  "strength": 80,
+  "ops": {
+   "hunt": 4,
+   "raid": 2,
+   "coverup": 2,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Trainee",
+   "PHYSICS Operative",
+   "Strike Team Leader",
+   "Council Liaison",
+   "Council Delegate"
+  ],
+  "short": "GOC",
+  "hq": "geneva",
+  "relations": {
+   "chaos-insurgency": -60,
+   "serpents-hand": -80,
+   "sarkic-cults": -90,
+   "children-scarlet-king": -95,
+   "church-broken-god": -70,
+   "awcy": -50,
+   "wondertainment": -40,
+   "daevites": -95,
+   "foundation": -10
+  },
+  "glyph": {
+   "char": "G",
+   "color": "#8fbf5a"
+  }
+ },
+ {
+  "id": "physics",
+  "name": "PHYSICS Division",
+  "category": "government",
+  "description": "GOC peacekeeping and strike division.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "destroy"
+  },
+  "strength": 50,
+  "ops": {
+   "hunt": 4,
+   "raid": 2,
+   "coverup": 2,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "serpents-hand": -80,
+   "sarkic-cults": -90
+  },
+  "parent": "goc"
+ },
+ {
+  "id": "icsut",
+  "name": "ICSUT",
+  "category": "government",
+  "description": "GOC Council of 108 member body.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "study"
+  },
+  "strength": 30,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "parent": "goc",
+  "canonGap": true
+ },
+ {
+  "id": "silicon-nornir",
+  "name": "Servants of the Silicon Nornir",
+  "category": "government",
+  "description": "GOC Council of 108 member body.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "study"
+  },
+  "strength": 30,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "parent": "goc",
+  "canonGap": true
+ },
+ {
+  "id": "hy-brasil",
+  "name": "Hy-Brasil",
+  "category": "government",
+  "description": "Magical island nation of the Tuatha Dé Danann; holds a Council of 108 seat.",
+  "eraStatus": {
+   "I": "active",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "protect"
+  },
+  "strength": 35,
+  "ops": {
+   "research": 3,
+   "coverup": 2,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "hy-brasil",
+  "relations": {
+   "goc": 60
+  }
+ },
+ {
+  "id": "uiu",
+  "name": "Unusual Incidents Unit",
+  "category": "government",
+  "description": "FBI unit investigating anomalous crime.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 35,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "UIU",
+  "hq": "washington-dc",
+  "relations": {
+   "foundation": 10,
+   "awcy": -30,
+   "chicago-spirit": -60
+  },
+  "glyph": {
+   "char": "u",
+   "color": "#5a7fbf"
+  }
+ },
+ {
+  "id": "pentagram",
+  "name": "PENTAGRAM",
+  "category": "government",
+  "description": "US military paranormal command.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 45,
+  "ops": {
+   "research": 3,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "gru-p": -70
+  }
+ },
+ {
+  "id": "usaf-616",
+  "name": "USAF 616th",
+  "category": "government",
+  "description": "US Air Force paranormal unit.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 20,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "parent": "pentagram",
+  "canonGap": true
+ },
+ {
+  "id": "seal-team-bprd",
+  "name": "SEAL Team BPRD",
+  "category": "government",
+  "description": "US naval paranormal special warfare.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "destroy"
+  },
+  "strength": 20,
+  "ops": {
+   "hunt": 4,
+   "raid": 2,
+   "coverup": 2,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "parent": "pentagram",
+  "canonGap": true
+ },
+ {
+  "id": "gru-p",
+  "name": "GRU Division \"P\"",
+  "category": "government",
+  "description": "Russian military paranormal directorate.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "nascent",
+   "IV": "active",
+   "V": "active",
+   "VI": "splintered"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 45,
+  "ops": {
+   "research": 3,
+   "raid": 2,
+   "hunt": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "moscow",
+  "relations": {
+   "pentagram": -70,
+   "foundation": -40
+  },
+  "glyph": {
+   "char": "P",
+   "color": "#c04040"
+  }
+ },
+ {
+  "id": "oria",
+  "name": "ORIA",
+  "category": "government",
+  "description": "Office for the Reclamation of Islamic Artifacts.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 30,
+  "ops": {
+   "research": 3,
+   "raid": 1,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "tehran",
+  "relations": {
+   "foundation": -30
+  }
+ },
+ {
+  "id": "ijamea",
+  "name": "IJAMEA",
+  "category": "government",
+  "description": "Imperial Japanese anomalous-affairs agency.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "defunct",
+   "V": "defunct",
+   "VI": "defunct"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 30,
+  "ops": {
+   "research": 3,
+   "raid": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -50
+  }
+ },
+ {
+  "id": "obskurakorps",
+  "name": "Obskurakorps",
+  "category": "government",
+  "description": "Wartime occult military corps.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "defunct",
+   "V": "defunct",
+   "VI": "defunct"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 30,
+  "ops": {
+   "research": 3,
+   "raid": 3
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -90,
+   "goc": -90
+  }
+ },
+ {
+  "id": "british-occult-service",
+  "name": "British Occult Service",
+  "category": "government",
+  "description": "Crown occult intelligence service.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 25,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "london",
+  "relations": {
+   "foundation": 10
+  }
+ },
+ {
+  "id": "three-moons-initiative",
+  "name": "Three Moons Initiative",
+  "category": "government",
+  "description": "Government Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "study"
+  },
+  "strength": 15,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "vanguard",
+  "name": "The Vanguard",
+  "category": "government",
+  "description": "Post-Veil-era organisation active in 2037-set canons (doctrine configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "inactive",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "contain"
+  },
+  "strength": 40,
+  "ops": {
+   "coverup": 1,
+   "research": 2,
+   "hunt": 2,
+   "recruit": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "mcd",
+  "name": "Marshall, Carter and Dark Ltd.",
+  "category": "corporate",
+  "description": "Exclusive anomalous brokerage built on shell companies, blackmail, bribery and high-end auctions.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 60,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "MC&D",
+  "hq": "three-portlands",
+  "relations": {
+   "foundation": -30,
+   "goc": -30,
+   "chaos-insurgency": 20
+  },
+  "glyph": {
+   "char": "$",
+   "color": "#c9a0ff"
+  }
+ },
+ {
+  "id": "anderson-robotics",
+  "name": "Anderson Robotics",
+  "category": "corporate",
+  "description": "Anomalous robotics and cybernetics manufacturer.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "nascent",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 35,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "eurtec",
+  "relations": {
+   "prometheus-labs": -30,
+   "foundation": -20
+  }
+ },
+ {
+  "id": "prometheus-labs",
+  "name": "Prometheus Labs",
+  "category": "corporate",
+  "description": "Paratechnology research conglomerate.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "defunct",
+   "VI": "defunct"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 40,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "eurtec",
+  "relations": {
+   "anderson-robotics": -30
+  }
+ },
+ {
+  "id": "wondertainment",
+  "name": "Doctor Wondertainment",
+  "category": "corporate",
+  "description": "Anomalous toys: wonder for everyone.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 30,
+  "ops": {
+   "trade": 5,
+   "leak": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "Wondertainment",
+  "hq": "the-parashops",
+  "relations": {
+   "foundation": -20,
+   "goc": -40
+  }
+ },
+ {
+  "id": "the-factory",
+  "name": "The Factory",
+  "category": "corporate",
+  "description": "Industrial producer of malign anomalous goods.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 30,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -60
+  }
+ },
+ {
+  "id": "ambrose-restaurants",
+  "name": "Ambrose Restaurants",
+  "category": "corporate",
+  "description": "Anomalous fine dining.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 20,
+  "ops": {
+   "trade": 5
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "three-portlands"
+ },
+ {
+  "id": "goldbaker-reinz",
+  "name": "Goldbaker-Reinz Ltd.",
+  "category": "corporate",
+  "description": "Paranormal insurance, contracts and actuarial risk; holds a Council of 108 seat.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "exploit"
+  },
+  "strength": 35,
+  "ops": {
+   "trade": 5,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "london"
+ },
+ {
+  "id": "valravn",
+  "name": "Valravn Corporation",
+  "category": "corporate",
+  "description": "Anomalous private military contractor for unstable regions.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 30,
+  "ops": {
+   "raid": 3,
+   "trade": 3
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "eurtec"
+ },
+ {
+  "id": "arcadia",
+  "name": "Arcadia",
+  "category": "corporate",
+  "description": "Corporate Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 20,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "totleighsoft",
+  "name": "TotleighSoft",
+  "category": "corporate",
+  "description": "Anomalous software publisher.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 15,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "vktm",
+  "name": "Vikander-Kneed Technical Media",
+  "category": "corporate",
+  "description": "Technical media corporation (VKTM).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 15,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "fuller-circus",
+  "name": "Herman Fuller's Circus of the Disquieting",
+  "category": "corporate",
+  "description": "Travelling circus of horrors.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 15,
+  "ops": {
+   "trade": 3,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -40
+  }
+ },
+ {
+  "id": "greazeburger",
+  "name": "Greazeburger Inc.",
+  "category": "corporate",
+  "description": "Fast food chain (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "trade": 5
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "febris-pharmaceuticals",
+  "name": "Febris Pharmaceuticals",
+  "category": "corporate",
+  "description": "Pharmaceutical Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 15,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "church-broken-god",
+  "name": "Church of the Broken God",
+  "category": "religious",
+  "description": "Worshippers of Mekhane seeking to rebuild the Broken God.",
+  "eraStatus": {
+   "I": "active",
+   "II": "active",
+   "III": "active",
+   "IV": "splintered",
+   "V": "splintered",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 40,
+  "ops": {
+   "ritual": 5,
+   "recruit": 3,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "CotBG",
+  "hq": "eurtec",
+  "relations": {
+   "sarkic-cults": -95,
+   "foundation": -55,
+   "goc": -70
+  },
+  "glyph": {
+   "char": "k",
+   "color": "#d4b26a"
+  }
+ },
+ {
+  "id": "cogwork-orthodox",
+  "name": "Cogwork Orthodox",
+  "category": "religious",
+  "description": "Orthodox sect of the Broken Church.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 20,
+  "ops": {
+   "ritual": 5,
+   "recruit": 3,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "sarkic-cults": -95
+  },
+  "parent": "church-broken-god"
+ },
+ {
+  "id": "maxwellism",
+  "name": "Church of Maxwellism",
+  "category": "religious",
+  "description": "Silicon Valley sect compiling the WAN under Saint Hedwig.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 25,
+  "ops": {
+   "research": 4,
+   "recruit": 3,
+   "ritual": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "sarkic-cults": -95
+  },
+  "parent": "church-broken-god"
+ },
+ {
+  "id": "sarkic-cults",
+  "name": "Sarkic Cults",
+  "category": "religious",
+  "description": "Adytite fleshcrafting traditions, from cult enclaves to affluent Neo-Sarkic families.",
+  "eraStatus": {
+   "I": "active",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 40,
+  "ops": {
+   "ritual": 5,
+   "recruit": 3,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "adytite-republic",
+  "relations": {
+   "church-broken-god": -95,
+   "cogwork-orthodox": -95,
+   "maxwellism": -95,
+   "foundation": -80,
+   "goc": -90
+  },
+  "glyph": {
+   "char": "k",
+   "color": "#e06a8a"
+  }
+ },
+ {
+  "id": "black-lodge",
+  "name": "Hunter's Black Lodge",
+  "category": "religious",
+  "description": "Sarkic splinter.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 15,
+  "ops": {
+   "ritual": 5,
+   "recruit": 3,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "parent": "sarkic-cults",
+  "canonGap": true
+ },
+ {
+  "id": "church-second-hytoth",
+  "name": "Church of the Second Hytoth",
+  "category": "religious",
+  "description": "Ortothans sustaining Rakmou-leusan against the Voruteut.",
+  "eraStatus": {
+   "I": "active",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 25,
+  "ops": {
+   "ritual": 5,
+   "recruit": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "daevites": -95,
+   "children-scarlet-king": -80
+  }
+ },
+ {
+  "id": "children-scarlet-king",
+  "name": "Children of the Scarlet King",
+  "category": "religious",
+  "description": "Cultists working to bring the Scarlet King into the world.",
+  "eraStatus": {
+   "I": "nascent",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "splintered",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "worship"
+  },
+  "strength": 35,
+  "ops": {
+   "ritual": 5,
+   "raid": 2,
+   "recruit": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "la-rue-macabre",
+  "relations": {
+   "foundation": -90,
+   "goc": -95,
+   "church-second-hytoth": -80
+  },
+  "glyph": {
+   "char": "k",
+   "color": "#d01c1c"
+  }
+ },
+ {
+  "id": "fifthism",
+  "name": "Fifthist Church",
+  "category": "religious",
+  "description": "Fifthist cult (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "nascent",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "worship"
+  },
+  "strength": 20,
+  "ops": {
+   "ritual": 5,
+   "recruit": 3,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -50
+  },
+  "canonGap": true
+ },
+ {
+  "id": "horizon-initiative",
+  "name": "The Horizon Initiative",
+  "category": "religious",
+  "description": "Abrahamic coalition against anomalous threats.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "destroy"
+  },
+  "strength": 30,
+  "ops": {
+   "hunt": 4,
+   "raid": 2,
+   "coverup": 2,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "sapphire": -80,
+   "children-scarlet-king": -80
+  }
+ },
+ {
+  "id": "alexylva-university",
+  "name": "Alexylva University",
+  "category": "educational",
+  "description": "Anomalous university watched by Site-38.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "study"
+  },
+  "strength": 20,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "alexylva-university"
+ },
+ {
+  "id": "deer-college",
+  "name": "Deer College",
+  "category": "educational",
+  "description": "Paranormal college in Three Portlands.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "study"
+  },
+  "strength": 15,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "three-portlands"
+ },
+ {
+  "id": "mages-academy",
+  "name": "Mages Academy",
+  "category": "educational",
+  "description": "Thaumaturgy academy (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "study"
+  },
+  "strength": 10,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "madao",
+  "name": "MADAO",
+  "category": "educational",
+  "description": "Educational Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "study"
+  },
+  "strength": 10,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "awcy",
+  "name": "Are We Cool Yet?",
+  "category": "artistic",
+  "description": "Anartists whose public installations test the Veil.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "nascent",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "exploit"
+  },
+  "strength": 25,
+  "ops": {
+   "leak": 4,
+   "trade": 2,
+   "recruit": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "short": "AWCY?",
+  "hq": "three-portlands",
+  "relations": {
+   "foundation": -40,
+   "goc": -50,
+   "serpents-hand": 40,
+   "uiu": -30
+  }
+ },
+ {
+  "id": "pseudogenesis",
+  "name": "Pseudogenesis Productions",
+  "category": "artistic",
+  "description": "Anomalous media productions (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "leak": 5,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "gamers-against-weed",
+  "name": "Gamers Against Weed",
+  "category": "online",
+  "description": "Online anomalous community.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 8,
+  "ops": {
+   "leak": 5,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ]
+ },
+ {
+  "id": "just-girly-things",
+  "name": "Just Girly Things",
+  "category": "online",
+  "description": "Online anomalous community.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 8,
+  "ops": {
+   "leak": 5,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ]
+ },
+ {
+  "id": "parawatch",
+  "name": "Parawatch",
+  "category": "online",
+  "description": "Online community of paranormal investigators.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "break",
+   "anomalies": "study"
+  },
+  "strength": 15,
+  "ops": {
+   "leak": 5,
+   "recruit": 2,
+   "research": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "new-york",
+  "relations": {
+   "foundation": -30
+  }
+ },
+ {
+  "id": "manna-charitable",
+  "name": "Manna Charitable Foundation",
+  "category": "nonprofit",
+  "description": "Humanitarian charity using anomalies.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "protect"
+  },
+  "strength": 20,
+  "ops": {
+   "research": 3,
+   "coverup": 2,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ]
+ },
+ {
+  "id": "wilsons-wildlife",
+  "name": "Wilson's Wildlife Solutions",
+  "category": "nonprofit",
+  "description": "Anomalous wildlife rescue in Boring, Oregon.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "protect"
+  },
+  "strength": 10,
+  "ops": {
+   "research": 3,
+   "coverup": 2,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "boring-or",
+  "relations": {
+   "foundation": 30
+  }
+ },
+ {
+  "id": "alcur-hospital",
+  "name": "The Alcur Hospital",
+  "category": "nonprofit",
+  "description": "Anomalous medical non-profit (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "protect"
+  },
+  "strength": 10,
+  "ops": {
+   "research": 3,
+   "coverup": 2,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "chicago-spirit",
+  "name": "The Chicago Spirit",
+  "category": "criminal",
+  "description": "Prohibition-era anomalous mob that never quite went away.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 20,
+  "ops": {
+   "trade": 3,
+   "raid": 2
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "uiu": -60
+  }
+ },
+ {
+  "id": "dark-sushi",
+  "name": "Dark Sushi",
+  "category": "criminal",
+  "description": "Criminal Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "black-queen",
+  "name": "The Black Queen",
+  "category": "alternate",
+  "description": "Multiversal wildcard.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 20,
+  "ops": {
+   "raid": 2,
+   "research": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "foundation": -60
+  }
+ },
+ {
+  "id": "wandsmen",
+  "name": "The Wandsmen",
+  "category": "criminal",
+  "description": "Criminal Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "spc",
+  "name": "Shark Punching Center",
+  "category": "alternate",
+  "description": "Dedicated to punching sharks.",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "destroy"
+  },
+  "strength": 10,
+  "ops": {
+   "hunt": 5
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ]
+ },
+ {
+  "id": "nobody",
+  "name": "\"Nobody\"",
+  "category": "alternate",
+  "description": "Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "oneiroi-collective",
+  "name": "Oneiroi Collective",
+  "category": "alternate",
+  "description": "Collective of dreamers.",
+  "eraStatus": {
+   "I": "active",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "study"
+  },
+  "strength": 15,
+  "ops": {
+   "research": 5,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "annwn"
+ },
+ {
+  "id": "daevites",
+  "name": "The Daevites",
+  "category": "anomalous",
+  "description": "Remnant or retrocausal Daevite Empire.",
+  "eraStatus": {
+   "I": "active",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "inactive",
+   "VI": "inactive"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "worship"
+  },
+  "strength": 30,
+  "ops": {
+   "ritual": 4,
+   "raid": 3
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "relations": {
+   "church-second-hytoth": -95,
+   "foundation": -90,
+   "goc": -95
+  }
+ },
+ {
+  "id": "joicl",
+  "name": "JOICL",
+  "category": "international",
+  "description": "International-branch Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 15,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "pamwac",
+  "name": "PAMWAC",
+  "category": "international",
+  "description": "International-branch Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "contain"
+  },
+  "strength": 15,
+  "ops": {
+   "coverup": 4,
+   "research": 3,
+   "recruit": 2,
+   "hunt": 2,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "tono-yokai-sanctuary",
+  "name": "Tōno Yōkai Sanctuary",
+  "category": "international",
+  "description": "Sanctuary and polity of yōkai.",
+  "eraStatus": {
+   "I": "active",
+   "II": "active",
+   "III": "active",
+   "IV": "active",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "maintain",
+   "anomalies": "protect"
+  },
+  "strength": 20,
+  "ops": {
+   "research": 3,
+   "coverup": 2,
+   "recruit": 2,
+   "trade": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "hq": "tono-sanctuary"
+ },
+ {
+  "id": "tou-hei",
+  "name": "Tou-Hei Heavy Industries",
+  "category": "international",
+  "description": "International-branch Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 15,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "ttt",
+  "name": "TTT",
+  "category": "international",
+  "description": "International-branch Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "pzga",
+  "name": "PZGA",
+  "category": "international",
+  "description": "International-branch Group of Interest (details configurable).",
+  "eraStatus": {
+   "I": "inactive",
+   "II": "inactive",
+   "III": "inactive",
+   "IV": "inactive",
+   "V": "active",
+   "VI": "active"
+  },
+  "ideology": {
+   "veil": "neutral",
+   "anomalies": "exploit"
+  },
+  "strength": 10,
+  "ops": {
+   "trade": 5,
+   "research": 2,
+   "recruit": 1,
+   "raid": 1
+  },
+  "playable": true,
+  "ranks": [
+   "Recruit",
+   "Operative",
+   "Veteran",
+   "Cell Leader",
+   "Inner Circle"
+  ],
+  "canonGap": true
+ }
+]

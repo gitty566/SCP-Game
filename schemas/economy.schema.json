@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "economy.schema.json", "title": "ParaEconomy",
+  "type": "object", "additionalProperties": false, "required": ["menus", "insurance", "recipes", "refinery", "vendors"],
+  "properties": {
+    "menus": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "name", "price", "effect", "description"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "price": { "type": "number", "minimum": 0 }, "effect": { "$ref": "common.schema.json#/$defs/itemEffect" }, "description": { "type": "string" } } } },
+    "insurance": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "name", "premium", "payout", "covers", "description"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "premium": { "type": "number", "minimum": 0 }, "payout": { "type": "number", "minimum": 0 },
+        "covers": { "type": "array", "items": { "enum": ["death", "injury", "anomalous"] } }, "description": { "type": "string" } } } },
+    "recipes": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "name", "inputs", "output", "skill", "station", "description"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "inputs": { "type": "array", "minItems": 1, "items": { "type": "string" } }, "output": { "type": "string" },
+        "skill": { "type": "array", "prefixItems": [ { "$ref": "common.schema.json#/$defs/skillId" }, { "type": "number" } ], "minItems": 2, "maxItems": 2 },
+        "station": { "type": "string" }, "description": { "type": "string" } } } },
+    "refinery": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["input", "setting", "output"],
+      "properties": { "input": { "type": "string" }, "setting": { "enum": ["rough", "coarse", "1:1", "fine", "very fine"] }, "output": { "type": ["string", "null"] }, "note": { "type": "string" } } } },
+    "vendors": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "faction", "name", "stock", "markup"],
+      "properties": { "id": { "type": "string" }, "faction": { "type": "string" }, "name": { "type": "string" }, "stock": { "type": "array", "items": { "type": "string" } }, "markup": { "type": "number", "minimum": 0 } } } }
+  }
+}

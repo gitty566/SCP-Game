@@ -106,7 +106,7 @@ export function pickUp(ctx: Ctx, actor: EntityId): string[] {
   if (pile === undefined) return [];
   const got: string[] = [];
   const items = w.get(pile, 'ItemPile')!.items;
-  const keep = [];
+  const keep: typeof items = [];
   for (const s of items) {
     const def = ctx.content.get('items', s.id);
     const digital = hasTrait(w, actor, 'digital');
@@ -114,7 +114,9 @@ export function pickUp(ctx: Ctx, actor: EntityId): string[] {
     addItem(w, ctx.content, actor, s.id, s.qty, { charges: s.charges, link: s.link, note: s.note });
     got.push(`${def.name}${s.qty > 1 ? ` ×${s.qty}` : ''}`);
   }
+  const notes = items.filter((s) => !keep.includes(s)).map((s) => s.note).filter((n): n is string => !!n);
   if (keep.length) w.get(pile, 'ItemPile')!.items = keep;
   else w.destroy(pile);
+  if (got.length) ctx.emit({ type: 'picked-up', entity: actor, location: pos.district, notes });
   return got;
 }

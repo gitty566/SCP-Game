@@ -97,3 +97,13 @@ export function runUntil(k: Kernel, pred: () => boolean, max = 5000): boolean {
   for (let i = 0; i < max; i++) { if (pred()) return true; k.step(); }
   return pred();
 }
+
+import { initSandboxWorld, installSandbox } from '../src/sandbox/index.ts';
+
+export function sandboxKernel(seed = 'sandbox', era = 'V', mods: ContentPack[] = [], extra: Partial<import('../src/sandbox/index.ts').WorldOptions> = {}): Kernel {
+  const world = new World(seed);
+  const k = new Kernel(world, createRegistry(mods));
+  initSandboxWorld(world, k.content, { era, ...extra });
+  installSandbox(k);
+  return k;
+}

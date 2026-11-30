@@ -281,8 +281,8 @@ export interface Mission {
 }
 export interface EconomyState {
   auctionDay: number;
-  lots: { item: string; price: number }[];
-  policies: { id: string; holder: EntityId; since: number }[];
+  lots: Record<string, { item: string; price: number; sold: boolean }[]>;
+  policies: { id: string; holder: EntityId; since: number; lastPayoutDay?: number }[];
   frontCompanyIncome: number;
   treasury: number;
 }
