@@ -5,7 +5,7 @@
  */
 import type {
   ContentPack, DrugDef, RitualDef, SpeciesDef, ThreatTypeDef, OccupationDef, DepartmentDef, MtfDef,
-  CareerTrackDef, ItemDef, AugmentDef, EntityBlueprint, NameTables,
+  CareerTrackDef, ItemDef, AugmentDef, EntityBlueprint, NameTables, LocationDef, WayDef,
 } from './types.ts';
 import { ContentRegistry } from '../core/registry.ts';
 import { CORE_SCHEMAS } from './schemas.ts';
@@ -21,6 +21,8 @@ import items from '../../content/items.json' with { type: 'json' };
 import augments from '../../content/augments.json' with { type: 'json' };
 import blueprints from '../../content/blueprints.json' with { type: 'json' };
 import names from '../../content/names.json' with { type: 'json' };
+import locations from '../../content/locations.json' with { type: 'json' };
+import ways from '../../content/ways.json' with { type: 'json' };
 
 export const CORE_PACK: ContentPack = {
   id: 'core',
@@ -38,6 +40,8 @@ export const CORE_PACK: ContentPack = {
   augments: augments as AugmentDef[],
   blueprints: blueprints as EntityBlueprint[],
   names: names as NameTables,
+  locations: locations as LocationDef[],
+  ways: ways as WayDef[],
 };
 
 export function createRegistry(mods: ContentPack[] = []): ContentRegistry {

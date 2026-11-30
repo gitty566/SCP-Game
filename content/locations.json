@@ -1,0 +1,2746 @@
+[
+ {
+  "id": "site-01",
+  "name": "Site-01",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "classified",
+  "coords": [
+   -100,
+   45
+  ],
+  "description": "O5 Overwatch Command HQ. No anomalies of any kind are permitted nearby. Location strictly classified.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 60,
+  "veilRule": "covert",
+  "designation": "Site-01",
+  "cover": "Strictly classified",
+  "sectors": [
+   "entrance",
+   "security",
+   "overwatch",
+   "archive",
+   "server",
+   "barracks",
+   "security",
+   "admin"
+  ],
+  "clearanceToEnter": 5,
+  "protected": true,
+  "field": {
+   "network": true
+  },
+  "canonGap": true,
+  "tags": [
+   "overwatch"
+  ]
+ },
+ {
+  "id": "site-05",
+  "name": "Site-5",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "pacific",
+  "coords": [
+   160,
+   10
+  ],
+  "description": "Man-made hazardous island for high-hazard storage (canonically including SCP-001 variants, SCP-1661, SCP-2193, SCP-2923 and SCP-3247).",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 80,
+  "veilRule": "covert",
+  "designation": "Site-5",
+  "cover": "Artificial island",
+  "sectors": [
+   "entrance",
+   "security",
+   "containment",
+   "containment",
+   "containment",
+   "research",
+   "storage",
+   "unit-dimensional",
+   "barracks"
+  ],
+  "clearanceToEnter": 4,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-13",
+  "name": "Joint Containment Site-13",
+  "kind": "joint-site",
+  "layer": "baseline",
+  "region": "classified",
+  "coords": [
+   -95,
+   38
+  ],
+  "description": "Interdimensional containment facility displaced from an alternate timeline (SCP-1730). An arena-convertible variant is available as a world-seed option.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 30,
+  "veilRule": "covert",
+  "designation": "Site-13",
+  "sectors": [
+   "entrance",
+   "containment",
+   "containment",
+   "unit-dimensional",
+   "storage",
+   "research",
+   "security"
+  ],
+  "contains": [
+   "scp-1730"
+  ],
+  "clearanceToEnter": 4,
+  "field": {
+   "hume": 0.85,
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-15",
+  "name": "Site-15",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -77.5,
+   39.5
+  ],
+  "description": "Secure electronic facility. Contains SCP-079, SCP-5094, SCP-5241 (Maksur), SCP-6276 and numerous electronic Safe/Euclid SCPs.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 70,
+  "veilRule": "covert",
+  "designation": "Site-15",
+  "cover": "Data centre",
+  "sectors": [
+   "entrance",
+   "security",
+   "server",
+   "server",
+   "research",
+   "containment",
+   "admin",
+   "storage"
+  ],
+  "contains": [
+   "scp-079"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-17",
+  "name": "Site-17",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -98,
+   36
+  ],
+  "description": "Major flagship repository, here specialised in humanoid anomalies. Layout configurable to canon.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 120,
+  "veilRule": "covert",
+  "designation": "Site-17",
+  "sectors": [
+   "entrance",
+   "security",
+   "admin",
+   "research",
+   "containment",
+   "containment",
+   "medical",
+   "storage",
+   "barracks",
+   "archive"
+  ],
+  "contains": [
+   "scp-105",
+   "scp-073",
+   "scp-953",
+   "scp-239"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-19",
+  "name": "Site-19",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -90,
+   38
+  ],
+  "description": "The Foundation flagship repository, holding hundreds of anomalies. Layout configurable to canon.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 180,
+  "veilRule": "covert",
+  "designation": "Site-19",
+  "cover": "Pharmaceutical research campus",
+  "sectors": [
+   "entrance",
+   "security",
+   "admin",
+   "research",
+   "containment",
+   "containment",
+   "containment",
+   "medical",
+   "storage",
+   "unit-bio",
+   "barracks",
+   "workshop"
+  ],
+  "contains": [
+   "scp-173",
+   "scp-096",
+   "scp-682",
+   "scp-049",
+   "scp-106",
+   "scp-914",
+   "scp-999",
+   "scp-500",
+   "scp-871",
+   "scp-006",
+   "scp-140",
+   "scp-2256"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-37",
+  "name": "Site-37",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -85,
+   50
+  ],
+  "description": "Human Resources HQ in Northern Ontario: an underfunded facility staffed by HR cases fighting a war against anomalous appliances.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 40,
+  "veilRule": "covert",
+  "designation": "Site-37",
+  "cover": "Regional office park",
+  "sectors": [
+   "entrance",
+   "admin",
+   "admin",
+   "storage",
+   "containment",
+   "barracks"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-38",
+  "name": "Site-38",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -85.5,
+   35.5
+  ],
+  "description": "Rural Tennessee observatory: inanimate containment, the Astronomy Department, and the main surveillance hub for Alexylva University.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 45,
+  "veilRule": "covert",
+  "designation": "Site-38",
+  "cover": "Observatory",
+  "sectors": [
+   "entrance",
+   "research",
+   "admin",
+   "containment",
+   "storage",
+   "security"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-41",
+  "name": "Site-41",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -105.5,
+   39
+  ],
+  "description": "Antimemetics Division HQ in central Colorado: mnestic training and conceptual containment.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 50,
+  "veilRule": "covert",
+  "designation": "Site-41",
+  "sectors": [
+   "entrance",
+   "security",
+   "research",
+   "containment",
+   "medical",
+   "archive",
+   "barracks"
+  ],
+  "contains": [
+   "scp-3125"
+  ],
+  "clearanceToEnter": 3,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-43",
+  "name": "Site-43",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -81,
+   43
+  ],
+  "description": "Esoteric research hub housing Hiemal, Aegis, Thaumiel, Cernunnos, Tiamat, Entos and Keter anomalies.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 90,
+  "veilRule": "covert",
+  "designation": "Site-43",
+  "sectors": [
+   "entrance",
+   "security",
+   "research",
+   "research",
+   "containment",
+   "containment",
+   "reliquary",
+   "storage",
+   "workshop",
+   "medical"
+  ],
+  "contains": [
+   "scp-1609",
+   "scp-2922"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true,
+   "arad": 2
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-44",
+  "name": "Site-44",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -112,
+   47
+  ],
+  "description": "Cryptozoology Division HQ (Parazoology with Mythology/Folkloristics).",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 50,
+  "veilRule": "covert",
+  "designation": "Site-44",
+  "sectors": [
+   "entrance",
+   "research",
+   "containment",
+   "containment",
+   "unit-bio",
+   "medical",
+   "storage"
+  ],
+  "contains": [
+   "scp-1000"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-64",
+  "name": "Site-64",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -122.36,
+   45.42
+  ],
+  "description": "Supervises the Boring Nexus and Wilson's Wildlife Solutions.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 30,
+  "veilRule": "covert",
+  "designation": "Site-64",
+  "sectors": [
+   "entrance",
+   "research",
+   "containment",
+   "storage",
+   "medical"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-87",
+  "name": "Site-87",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -89.42,
+   45.58
+  ],
+  "description": "Supervises Sloth's Pit, where narrative force runs high.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 35,
+  "veilRule": "covert",
+  "designation": "Site-87",
+  "sectors": [
+   "entrance",
+   "research",
+   "containment",
+   "admin",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true,
+   "narrative": 2
+  }
+ },
+ {
+  "id": "site-88",
+  "name": "Site-88",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -88,
+   31
+  ],
+  "description": "Regional humanoid-containment site.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 60,
+  "veilRule": "covert",
+  "designation": "Site-88",
+  "sectors": [
+   "entrance",
+   "security",
+   "containment",
+   "containment",
+   "medical",
+   "barracks",
+   "admin"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-91",
+  "name": "Site-91",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -117,
+   34
+  ],
+  "description": "Xenobiology site.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 40,
+  "veilRule": "covert",
+  "designation": "Site-91",
+  "sectors": [
+   "entrance",
+   "research",
+   "unit-bio",
+   "containment",
+   "medical",
+   "storage"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-95",
+  "name": "Site-95",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -95,
+   30
+  ],
+  "description": "Biology site.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 40,
+  "veilRule": "covert",
+  "designation": "Site-95",
+  "sectors": [
+   "entrance",
+   "research",
+   "unit-bio",
+   "unit-bio",
+   "medical",
+   "storage"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-120",
+  "name": "Site-120",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   19.5,
+   50.1
+  ],
+  "description": "Polish site led by Director Asheworth. Manages relations with Esterberg and holds historical archives.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 40,
+  "veilRule": "covert",
+  "designation": "Site-120",
+  "sectors": [
+   "entrance",
+   "admin",
+   "archive",
+   "research",
+   "containment",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-169",
+  "name": "Site-169",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -80,
+   35
+  ],
+  "description": "AEED headquarters for cooperative containment.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 50,
+  "veilRule": "covert",
+  "designation": "Site-169",
+  "sectors": [
+   "entrance",
+   "admin",
+   "research",
+   "containment",
+   "medical",
+   "storage",
+   "barracks"
+  ],
+  "contains": [
+   "scp-343"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-333",
+  "name": "Site-333",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -74.45,
+   39.37
+  ],
+  "description": "Supervises the Atlantic City Nexus.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 30,
+  "veilRule": "covert",
+  "designation": "Site-333",
+  "sectors": [
+   "entrance",
+   "research",
+   "containment",
+   "admin"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true,
+   "akiva": 0.2
+  }
+ },
+ {
+  "id": "site-666",
+  "name": "Site-666",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -115.18,
+   36.1
+  ],
+  "description": "Inside the Luxor casino on the Las Vegas Strip, anchoring the Strip within Undervegas. Specialises in mutually beneficial employment of anomalies (\"creative containment\").",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 70,
+  "veilRule": "covert",
+  "designation": "Site-666",
+  "cover": "Luxor Casino",
+  "sectors": [
+   "entrance",
+   "admin",
+   "research",
+   "containment",
+   "security",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-898",
+  "name": "Site-898",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -76.3,
+   41.2
+  ],
+  "description": "Coal-mine facility at Dutch Mountain, Pennsylvania, built in 1966. Hydroelectrically self-sufficient; geological and cryptozoological watch.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 35,
+  "veilRule": "covert",
+  "designation": "Site-898",
+  "cover": "Coal mine",
+  "sectors": [
+   "entrance",
+   "research",
+   "containment",
+   "storage",
+   "barracks",
+   "workshop"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-cmd",
+  "name": "Site-⌘",
+  "kind": "site",
+  "layer": "extradimensional",
+  "region": "meta",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Meta-metaphysical HQ of the Surrealistics Department, in meta-space.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "way-only",
+  "population": 20,
+  "veilRule": "covert",
+  "designation": "Site-⌘",
+  "sectors": [
+   "entrance",
+   "research",
+   "archive",
+   "containment",
+   "admin"
+  ],
+  "contains": [
+   "scp-3812"
+  ],
+  "field": {
+   "narrative": 3,
+   "hume": 0.6,
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-03",
+  "name": "Site-03",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   -10.5,
+   52
+  ],
+  "description": "Supervises Nx-03 Hy-Brasil.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 25,
+  "veilRule": "covert",
+  "designation": "Site-03",
+  "sectors": [
+   "entrance",
+   "research",
+   "admin",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-12",
+  "name": "Site-12",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   -4.5,
+   54.2
+  ],
+  "description": "Former supervisor of Nx-02 Annwn. Its access has been revoked.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 15,
+  "veilRule": "covert",
+  "designation": "Site-12",
+  "sectors": [
+   "entrance",
+   "research",
+   "storage"
+  ],
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-14",
+  "name": "Site-14",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "south-america",
+  "coords": [
+   -59.5,
+   4.5
+  ],
+  "description": "Supervises Nx-14 Hoiohiña under a cooperative treaty with Rattus abissos.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 25,
+  "veilRule": "covert",
+  "designation": "Site-14",
+  "sectors": [
+   "entrance",
+   "research",
+   "admin",
+   "storage",
+   "barracks"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "site-21-vn",
+  "name": "Site-21-VN",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "asia",
+  "coords": [
+   108.0,
+   12.7
+  ],
+  "description": "Supervises Nx-13 Buôn Ma Thuật.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 25,
+  "veilRule": "covert",
+  "designation": "Site-21-VN",
+  "sectors": [
+   "entrance",
+   "research",
+   "admin",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-51",
+  "name": "Site-51",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -121.3,
+   44.1
+  ],
+  "description": "Supervises Nx-51 Eventide.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 25,
+  "veilRule": "covert",
+  "designation": "Site-51",
+  "sectors": [
+   "entrance",
+   "research",
+   "admin",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "site-99",
+  "name": "Site-99",
+  "kind": "site",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   8.1,
+   48.0
+  ],
+  "description": "Supervises Nx-43 Verstecktedorf.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 25,
+  "veilRule": "covert",
+  "designation": "Site-99",
+  "sectors": [
+   "entrance",
+   "research",
+   "admin",
+   "storage"
+  ],
+  "clearanceToEnter": 1,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "area-02",
+  "name": "Armed Reliquary and Containment Area-02",
+  "kind": "area",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -112,
+   40
+  ],
+  "description": "Armed reliquary for high-risk anomalies, with an on-site nuclear fail-safe.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 60,
+  "veilRule": "covert",
+  "designation": "Area-02",
+  "sectors": [
+   "entrance",
+   "security",
+   "containment",
+   "reliquary",
+   "warhead",
+   "barracks",
+   "storage"
+  ],
+  "contains": [
+   "scp-076"
+  ],
+  "nuke": true,
+  "clearanceToEnter": 3,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "area-12",
+  "name": "Area-12",
+  "kind": "area",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -104,
+   33
+  ],
+  "description": "Remote biological Area with a nuclear fail-safe.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 30,
+  "veilRule": "covert",
+  "designation": "Area-12",
+  "sectors": [
+   "entrance",
+   "unit-bio",
+   "unit-bio",
+   "research",
+   "warhead",
+   "security"
+  ],
+  "nuke": true,
+  "clearanceToEnter": 3,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "area-14",
+  "name": "Area-14",
+  "kind": "area",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -116,
+   40
+  ],
+  "description": "Remote biological Area with a nuclear fail-safe.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 30,
+  "veilRule": "covert",
+  "designation": "Area-14",
+  "sectors": [
+   "entrance",
+   "unit-bio",
+   "research",
+   "warhead",
+   "security",
+   "storage"
+  ],
+  "nuke": true,
+  "clearanceToEnter": 3,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "area-27",
+  "name": "Reliquary Area-27",
+  "kind": "area",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   12.5,
+   41.9
+  ],
+  "description": "Headquarters of the Department of Tactical Theology. Deific and theological anomalies, with a nuclear fail-safe.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 45,
+  "veilRule": "covert",
+  "designation": "Area-27",
+  "sectors": [
+   "entrance",
+   "reliquary",
+   "reliquary",
+   "research",
+   "containment",
+   "warhead",
+   "barracks"
+  ],
+  "contains": [
+   "scp-2417"
+  ],
+  "nuke": true,
+  "clearanceToEnter": 2,
+  "field": {
+   "akiva": 2.5,
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "area-32",
+  "name": "Lunar Area-32",
+  "kind": "area",
+  "layer": "off-world",
+  "region": "lunar",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Off-world Area on the Moon. A refuge if Earth is lost.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 20,
+  "veilRule": "covert",
+  "designation": "Area-32",
+  "sectors": [
+   "entrance",
+   "hangar",
+   "research",
+   "storage",
+   "barracks",
+   "warhead",
+   "medical"
+  ],
+  "nuke": true,
+  "clearanceToEnter": 4,
+  "field": {
+   "hume": 0.9,
+   "akiva": 0.6,
+   "network": true
+  },
+  "tags": [
+   "refuge"
+  ]
+ },
+ {
+  "id": "area-37",
+  "name": "Area-37",
+  "kind": "area",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -70.2,
+   44.0
+  ],
+  "description": "Area supervising the depopulated Daleport Nexus.",
+  "template": "facility",
+  "control": "foundation",
+  "access": "restricted",
+  "population": 20,
+  "veilRule": "covert",
+  "designation": "Area-37",
+  "sectors": [
+   "entrance",
+   "security",
+   "containment",
+   "warhead",
+   "storage"
+  ],
+  "nuke": true,
+  "clearanceToEnter": 2,
+  "field": {
+   "network": true
+  },
+  "canonGap": true
+ },
+ {
+  "id": "portland-or",
+  "name": "Portland, Oregon",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -122.68,
+   45.52
+  ],
+  "description": "Rainy city of bridges, home to the mundane side of the Way to Three Portlands.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 90000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "new-york",
+  "name": "New York City",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -74.0,
+   40.71
+  ],
+  "description": "Eight million witnesses.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 800000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "washington-dc",
+  "name": "Washington, D.C.",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -77.04,
+   38.9
+  ],
+  "description": "Seat of the US government, the UIU and PENTAGRAM.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 70000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "las-vegas",
+  "name": "Las Vegas",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -115.14,
+   36.17
+  ],
+  "description": "The Strip, anchored by Site-666 within Undervegas.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 60000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "chicago",
+  "name": "Chicago",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -87.63,
+   41.88
+  ],
+  "description": "Lakefront city with a long underworld memory.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 270000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "new-orleans",
+  "name": "New Orleans",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -90.07,
+   29.95
+  ],
+  "description": "Swamp-edge city near La Rue Macabre.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 40000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "yellowstone",
+  "name": "Yellowstone",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -110.5,
+   44.6
+  ],
+  "description": "National park sitting over the SCP-2000 facility.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 2000,
+  "veilRule": "covert",
+  "contains": [
+   "scp-2000"
+  ]
+ },
+ {
+  "id": "alexylva-university",
+  "name": "Alexylva University",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -85.3,
+   35.6
+  ],
+  "description": "Campus of the anomalous university watched by Site-38.",
+  "template": "region",
+  "control": "alexylva-university",
+  "access": "mundane",
+  "population": 8000,
+  "veilRule": "enclave",
+  "gois": [
+   "alexylva-university"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "london",
+  "name": "London",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   -0.12,
+   51.5
+  ],
+  "description": "Old city stacked on older cities: Backdoor SoHo, UnLondon, Other London.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 880000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "dublin",
+  "name": "Dublin",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   -6.26,
+   53.35
+  ],
+  "description": "Irish capital facing the sea that hides Hy-Brasil and Annwn.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 50000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "geneva",
+  "name": "Geneva",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   6.14,
+   46.2
+  ],
+  "description": "International city. GOC operations base in this world-seed.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 20000,
+  "veilRule": "covert",
+  "canonGap": true,
+  "gois": [
+   "goc"
+  ]
+ },
+ {
+  "id": "krakow",
+  "name": "Kraków",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   19.94,
+   50.06
+  ],
+  "description": "Polish city near Site-120 and the Esterberg interface.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 77000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "berlin",
+  "name": "Berlin",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   13.4,
+   52.52
+  ],
+  "description": "Capital with a Lichtenberg that goes further out than the maps.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 360000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "rhineland",
+  "name": "Rhineland",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   7.6,
+   50.3
+  ],
+  "description": "River valley near Sjhlfels am Rhein.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 30000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "ljubljana",
+  "name": "Ljubljana",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   14.5,
+   46.05
+  ],
+  "description": "Gateway to Gorična.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 29000,
+  "veilRule": "covert",
+  "canonGap": true
+ },
+ {
+  "id": "moscow",
+  "name": "Moscow",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   37.62,
+   55.75
+  ],
+  "description": "Home of GRU Division \"P\".",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 1200000,
+  "veilRule": "covert",
+  "gois": [
+   "gru-p"
+  ]
+ },
+ {
+  "id": "tehran",
+  "name": "Tehran",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "middle-east",
+  "coords": [
+   51.39,
+   35.69
+  ],
+  "description": "ORIA operating territory.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 900000,
+  "veilRule": "covert",
+  "gois": [
+   "oria"
+  ]
+ },
+ {
+  "id": "cairo",
+  "name": "Cairo",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "middle-east",
+  "coords": [
+   31.24,
+   30.04
+  ],
+  "description": "Ancient city near the City of Aph in this world-seed.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 950000,
+  "veilRule": "covert",
+  "canonGap": true
+ },
+ {
+  "id": "tokyo",
+  "name": "Tokyo",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "asia",
+  "coords": [
+   139.69,
+   35.69
+  ],
+  "description": "Metropolis bordering the Tōno Yōkai Sanctuary and Butai.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 1400000,
+  "veilRule": "covert"
+ },
+ {
+  "id": "shanghai",
+  "name": "Shanghai",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "asia",
+  "coords": [
+   121.47,
+   31.23
+  ],
+  "description": "Gateway to the Chūgoku Cellar in this world-seed.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 2400000,
+  "veilRule": "covert",
+  "canonGap": true
+ },
+ {
+  "id": "mexico-city",
+  "name": "Mexico City",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "north-america",
+  "coords": [
+   -99.13,
+   19.43
+  ],
+  "description": "Gateway to Tlaneyanco.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 900000,
+  "veilRule": "covert",
+  "canonGap": true
+ },
+ {
+  "id": "brisbane",
+  "name": "Brisbane",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "oceania",
+  "coords": [
+   153.03,
+   -27.47
+  ],
+  "description": "Gateway to Two Blackbutts.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 250000,
+  "veilRule": "covert",
+  "canonGap": true
+ },
+ {
+  "id": "guiana-shield",
+  "name": "Guiana Shield",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "south-america",
+  "coords": [
+   -60,
+   5
+  ],
+  "description": "Ancient highlands above Hoiohiña.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 500,
+  "veilRule": "covert"
+ },
+ {
+  "id": "bay-of-bengal",
+  "name": "Bay of Bengal",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "asia",
+  "coords": [
+   88,
+   15
+  ],
+  "description": "Open sea. Something enormous swims below.",
+  "template": "region",
+  "control": "none",
+  "access": "mundane",
+  "population": 100,
+  "veilRule": "covert",
+  "contains": [
+   "scp-3000"
+  ]
+ },
+ {
+  "id": "adytite-republic",
+  "name": "Adytite Republic of Polynesia",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "oceania",
+  "coords": [
+   -150,
+   -17
+  ],
+  "description": "Autonomous anomalous state.",
+  "template": "region",
+  "control": "sarkic-cults",
+  "access": "restricted",
+  "population": 20000,
+  "veilRule": "enclave",
+  "gois": [
+   "sarkic-cults"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "eastern-samothrace",
+  "name": "Islamic Republic of Eastern Samothrace",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "europe",
+  "coords": [
+   25.6,
+   40.48
+  ],
+  "description": "Autonomous anomalous state.",
+  "template": "region",
+  "control": "none",
+  "access": "restricted",
+  "population": 3000,
+  "veilRule": "enclave",
+  "canonGap": true
+ },
+ {
+  "id": "shigastan",
+  "name": "Republic of Shigastan",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "asia",
+  "coords": [
+   70,
+   40
+  ],
+  "description": "Autonomous anomalous state.",
+  "template": "region",
+  "control": "none",
+  "access": "restricted",
+  "population": 20000,
+  "veilRule": "enclave",
+  "canonGap": true
+ },
+ {
+  "id": "west-korea",
+  "name": "Republic of West Korea",
+  "kind": "region",
+  "layer": "baseline",
+  "region": "asia",
+  "coords": [
+   124.5,
+   38
+  ],
+  "description": "Autonomous anomalous state.",
+  "template": "region",
+  "control": "none",
+  "access": "restricted",
+  "population": 30000,
+  "veilRule": "enclave",
+  "canonGap": true
+ },
+ {
+  "id": "annwn",
+  "name": "Annwn / Avalon",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "europe",
+  "coords": [
+   -5,
+   53.8
+  ],
+  "description": "Extradimensional isle in the Irish Sea, reached through oneirological triggers. Site-12's access has been revoked.",
+  "template": "town",
+  "control": "none",
+  "access": "dream",
+  "population": 3000,
+  "veilRule": "enclave",
+  "designation": "Nx-02",
+  "nexusClass": "Camelot",
+  "supervisingSite": "site-12",
+  "field": {
+   "arad": 3,
+   "akiva": 1.5
+  },
+  "gois": [
+   "oneiroi-collective"
+  ]
+ },
+ {
+  "id": "hy-brasil",
+  "name": "Hy-Brasil",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "europe",
+  "coords": [
+   -12,
+   51.5
+  ],
+  "description": "Magical island nation of the Tuatha Dé Danann. Reachable by mundane means one day every seven years.",
+  "template": "town",
+  "control": "none",
+  "access": "periodic",
+  "population": 9000,
+  "veilRule": "enclave",
+  "designation": "Nx-03",
+  "nexusClass": "Camelot / Free Port",
+  "supervisingSite": "site-03",
+  "gois": [
+   "hy-brasil",
+   "goc"
+  ],
+  "field": {
+   "arad": 4
+  },
+  "shops": [
+   "vendor:hy-brasil-market"
+  ]
+ },
+ {
+  "id": "buon-ma-thuat",
+  "name": "Buôn Ma Thuật",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "asia",
+  "coords": [
+   108.05,
+   12.67
+  ],
+  "description": "Vietnamese community of witches and thaumaturges.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 6000,
+  "veilRule": "enclave",
+  "designation": "Nx-13",
+  "nexusClass": "Camelot",
+  "supervisingSite": "site-21-vn",
+  "field": {
+   "arad": 2
+  },
+  "shops": [
+   "clinic"
+  ]
+ },
+ {
+  "id": "hoiohina",
+  "name": "Hoiohiña",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "south-america",
+  "coords": [
+   -60,
+   4.8
+  ],
+  "description": "Cavern city at least 40 km beneath the Guiana Shield, home of the Rattus abissos.",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 4000,
+  "veilRule": "enclave",
+  "designation": "Nx-14",
+  "nexusClass": "Dunwich",
+  "supervisingSite": "site-14",
+  "field": {
+   "arad": 2,
+   "akiva": 0.8
+  }
+ },
+ {
+  "id": "boring-or",
+  "name": "Boring, Oregon",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "north-america",
+  "coords": [
+   -122.37,
+   45.43
+  ],
+  "description": "Hub of anomalous fauna and headquarters of Wilson's Wildlife Solutions.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 8000,
+  "veilRule": "enclave",
+  "designation": "Nx-17",
+  "nexusClass": "Briar",
+  "supervisingSite": "site-64",
+  "gois": [
+   "wilsons-wildlife"
+  ]
+ },
+ {
+  "id": "sloths-pit",
+  "name": "Sloth's Pit, Wisconsin",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "north-america",
+  "coords": [
+   -89.4,
+   45.6
+  ],
+  "description": "Small town driven by narrative force.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 3500,
+  "veilRule": "enclave",
+  "designation": "Nx-18",
+  "nexusClass": "Shangri-La",
+  "supervisingSite": "site-87",
+  "field": {
+   "narrative": 3
+  }
+ },
+ {
+  "id": "atlantic-city",
+  "name": "Atlantic City",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "north-america",
+  "coords": [
+   -74.42,
+   39.36
+  ],
+  "description": "Zero-Akiva despair zone, relieved only inside the casinos.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 38000,
+  "veilRule": "enclave",
+  "designation": "Nx-36",
+  "nexusClass": "Briar",
+  "supervisingSite": "site-333",
+  "field": {
+   "akiva": 0.05
+  },
+  "shops": [
+   "restaurant"
+  ]
+ },
+ {
+  "id": "daleport",
+  "name": "Daleport",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "north-america",
+  "coords": [
+   -70.3,
+   43.9
+  ],
+  "description": "Depopulated ghost Nexus after the 1997 cult disaster.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 40,
+  "veilRule": "enclave",
+  "designation": "Nx-37",
+  "nexusClass": "Dunwich",
+  "supervisingSite": "area-37",
+  "field": {
+   "akiva": 0.5,
+   "hume": 0.8
+  },
+  "canonGap": true
+ },
+ {
+  "id": "verstecktedorf",
+  "name": "Verstecktedorf",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "europe",
+  "coords": [
+   8.2,
+   48.1
+  ],
+  "description": "Black Forest town out of Grimm folklore.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 1200,
+  "veilRule": "enclave",
+  "designation": "Nx-43",
+  "nexusClass": "Camelot",
+  "supervisingSite": "site-99",
+  "field": {
+   "arad": 2
+  }
+ },
+ {
+  "id": "eventide",
+  "name": "Eventide, Oregon",
+  "kind": "nexus",
+  "layer": "nexus",
+  "region": "north-america",
+  "coords": [
+   -121,
+   44
+  ],
+  "description": "Sun-blocked fungal city with a black market.",
+  "template": "town",
+  "control": "none",
+  "access": "mundane",
+  "population": 2500,
+  "veilRule": "enclave",
+  "designation": "Nx-51",
+  "nexusClass": "Dunwich",
+  "supervisingSite": "site-51",
+  "shops": [
+   "auction"
+  ],
+  "field": {
+   "akiva": 0.7
+  }
+ },
+ {
+  "id": "three-portlands",
+  "name": "Three Portlands",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "north-america",
+  "coords": [
+   -122.6,
+   45.5
+  ],
+  "description": "Science-magic enclave city behind the Veil.",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 60000,
+  "veilRule": "enclave",
+  "designation": "FP-01",
+  "gois": [
+   "deer-college",
+   "mcd",
+   "awcy",
+   "serpents-hand",
+   "ambrose-restaurants",
+   "wondertainment",
+   "goldbaker-reinz",
+   "parawatch"
+  ],
+  "shops": [
+   "auction",
+   "restaurant",
+   "insurer",
+   "vendor:wondertainment-store",
+   "vendor:anderson-outlet",
+   "workshop",
+   "clinic"
+  ],
+  "field": {
+   "arad": 3,
+   "network": true
+  }
+ },
+ {
+  "id": "backdoor-soho",
+  "name": "Backdoor SoHo",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   -0.13,
+   51.51
+  ],
+  "description": "Hidden London Free Port.",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 12000,
+  "veilRule": "enclave",
+  "designation": "FP-02",
+  "gois": [
+   "mcd",
+   "awcy",
+   "goldbaker-reinz"
+  ],
+  "shops": [
+   "auction",
+   "insurer",
+   "clinic"
+  ]
+ },
+ {
+  "id": "eurtec",
+  "name": "Eurtec",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   6.5,
+   46.5
+  ],
+  "description": "Cyberpunk paratech city.",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 40000,
+  "veilRule": "enclave",
+  "designation": "FP-03",
+  "gois": [
+   "anderson-robotics",
+   "prometheus-labs",
+   "valravn",
+   "church-broken-god",
+   "mcd"
+  ],
+  "shops": [
+   "vendor:anderson-outlet",
+   "vendor:prometheus-surplus",
+   "workshop",
+   "auction",
+   "clinic"
+  ],
+  "canonGap": true,
+  "field": {
+   "network": true,
+   "arad": 2
+  }
+ },
+ {
+  "id": "la-rue-macabre",
+  "name": "La Rue Macabre",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "north-america",
+  "coords": [
+   -90.1,
+   29.9
+  ],
+  "description": "Swamp-bound occult enclave.",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 9000,
+  "veilRule": "enclave",
+  "designation": "FP-04",
+  "gois": [
+   "children-scarlet-king",
+   "black-lodge",
+   "mcd"
+  ],
+  "shops": [
+   "auction",
+   "vendor:occult-bazaar",
+   "restaurant"
+  ],
+  "field": {
+   "arad": 4,
+   "akiva": 0.7
+  }
+ },
+ {
+  "id": "the-pillars",
+  "name": "The Pillars",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "north-america",
+  "coords": [
+   -74.1,
+   40.7
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 5000,
+  "veilRule": "enclave",
+  "designation": "FP-05",
+  "gois": [
+   "mcd"
+  ],
+  "shops": [
+   "auction"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "chugoku-cellar",
+  "name": "Chūgoku Cellar",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "asia",
+  "coords": [
+   121.5,
+   31.2
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 8000,
+  "veilRule": "enclave",
+  "designation": "FP-06",
+  "gois": [
+   "mcd"
+  ],
+  "shops": [
+   "auction",
+   "restaurant"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "zagrobnika",
+  "name": "Zagrobnika",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   37.6,
+   55.7
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 6000,
+  "veilRule": "enclave",
+  "designation": "FP-07",
+  "gois": [
+   "gru-p"
+  ],
+  "shops": [
+   "auction"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "sjhlfels-am-rhein",
+  "name": "Sjhlfels am Rhein",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   7.6,
+   50.3
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 4000,
+  "veilRule": "enclave",
+  "designation": "FP-08",
+  "gois": [
+   "goldbaker-reinz"
+  ],
+  "shops": [
+   "insurer"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "city-of-aph",
+  "name": "The City of Aph",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "middle-east",
+  "coords": [
+   31.2,
+   30.0
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 7000,
+  "veilRule": "enclave",
+  "designation": "FP-09",
+  "gois": [
+   "oria"
+  ],
+  "shops": [
+   "auction"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "outer-lichtenberg",
+  "name": "Outer Lichtenberg",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   13.5,
+   52.5
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 10000,
+  "veilRule": "enclave",
+  "designation": "FP-10",
+  "gois": [
+   "awcy",
+   "mcd"
+  ],
+  "shops": [
+   "auction",
+   "workshop"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "two-blackbutts",
+  "name": "Two Blackbutts",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "oceania",
+  "coords": [
+   152.1,
+   -26.9
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 3000,
+  "veilRule": "enclave",
+  "designation": "FP-88",
+  "gois": [
+   "wilsons-wildlife"
+  ],
+  "shops": [
+   "restaurant"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "the-net",
+  "name": "The Net",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "cosmic",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Free Port partly made of networks (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 20000,
+  "veilRule": "enclave",
+  "designation": "FP-99",
+  "gois": [
+   "awcy",
+   "pseudogenesis",
+   "gamers-against-weed"
+  ],
+  "shops": [
+   "vendor:the-net-exchange"
+  ],
+  "canonGap": true,
+  "field": {
+   "network": true
+  }
+ },
+ {
+  "id": "goricna",
+  "name": "Gorična",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   14.5,
+   46.0
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 5000,
+  "veilRule": "enclave",
+  "designation": "FP-108",
+  "gois": [
+   "mcd"
+  ],
+  "shops": [
+   "auction"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "esterberg",
+  "name": "Esterberg",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   19.5,
+   50.0
+  ],
+  "description": "Central European multi-faith enclave, interfaced through Site-120.",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 15000,
+  "veilRule": "enclave",
+  "designation": "FP-120",
+  "gois": [
+   "goldbaker-reinz",
+   "tono-yokai-sanctuary"
+  ],
+  "shops": [
+   "restaurant",
+   "insurer",
+   "clinic"
+  ],
+  "field": {
+   "akiva": 1.6,
+   "arad": 2
+  }
+ },
+ {
+  "id": "arcadia-fp",
+  "name": "Arcadia",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "europe",
+  "coords": [
+   6.2,
+   46.3
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 5000,
+  "veilRule": "enclave",
+  "designation": "FP-129",
+  "gois": [
+   "arcadia"
+  ],
+  "shops": [
+   "vendor:arcadia-commissary"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "tlaneyanco",
+  "name": "Tlaneyanco",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "north-america",
+  "coords": [
+   -99.1,
+   19.4
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 8000,
+  "veilRule": "enclave",
+  "designation": "FP-150",
+  "gois": [
+   "mcd"
+  ],
+  "shops": [
+   "auction",
+   "restaurant"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "butai",
+  "name": "Butai",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "asia",
+  "coords": [
+   139.7,
+   35.7
+  ],
+  "description": "Free Port (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 9000,
+  "veilRule": "enclave",
+  "designation": "FP-178",
+  "gois": [
+   "tono-yokai-sanctuary"
+  ],
+  "shops": [
+   "restaurant"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "the-parashops",
+  "name": "The Parashops",
+  "kind": "freeport",
+  "layer": "freeport",
+  "region": "north-america",
+  "coords": [
+   -87.6,
+   41.9
+  ],
+  "description": "Free Port mall of paranormal retail (details configurable).",
+  "template": "town",
+  "control": "none",
+  "access": "way-only",
+  "population": 4000,
+  "veilRule": "enclave",
+  "designation": "FP-250",
+  "gois": [
+   "wondertainment",
+   "mcd",
+   "greazeburger"
+  ],
+  "shops": [
+   "vendor:wondertainment-store",
+   "auction",
+   "restaurant"
+  ],
+  "canonGap": true
+ },
+ {
+  "id": "wanderers-library",
+  "name": "The Wanderers' Library",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "A library of every book, with Ways to everywhere. Direct Foundation assault cannot take it.",
+  "template": "realm",
+  "control": "serpents-hand",
+  "access": "way-only",
+  "population": 500,
+  "veilRule": "open",
+  "protected": true,
+  "gois": [
+   "serpents-hand"
+  ],
+  "tags": [
+   "library"
+  ],
+  "field": {
+   "arad": 3,
+   "narrative": 1.5
+  }
+ },
+ {
+  "id": "alagadda",
+  "name": "Alagadda",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Court of the Hanged King, masked and endless.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 300,
+  "veilRule": "open",
+  "field": {
+   "akiva": 0.4,
+   "arad": 5
+  },
+  "tags": [
+   "court"
+  ]
+ },
+ {
+  "id": "corbenic",
+  "name": "Corbenic (SCP-2922-C)",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "The castle beyond the bridge, where some of the dead wake.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 100,
+  "veilRule": "open",
+  "field": {
+   "akiva": 1.8
+  },
+  "tags": [
+   "afterlife",
+   "water"
+  ]
+ },
+ {
+  "id": "adytum",
+  "name": "Adytum",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Sarkic realm of flesh and the Grand Karcist.",
+  "template": "realm",
+  "control": "sarkic-cults",
+  "access": "way-only",
+  "population": 400,
+  "veilRule": "open",
+  "canonGap": true,
+  "field": {
+   "arad": 4,
+   "akiva": 0.3
+  },
+  "tags": [
+   "flesh"
+  ]
+ },
+ {
+  "id": "amoni-ram",
+  "name": "Amoni-Ram",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Realm named in the ROUNDERHOUSE SCP-001 proposal (details configurable).",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 50,
+  "veilRule": "open",
+  "canonGap": true
+ },
+ {
+  "id": "infinite-ikea",
+  "name": "\"Infinite\" IKEA",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "An endless furniture store with a staff that is not human after dark.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 150,
+  "veilRule": "open",
+  "canonGap": true,
+  "tags": [
+   "maze"
+  ]
+ },
+ {
+  "id": "paramax",
+  "name": "Paramax",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Extradimensional Location of Interest (details configurable).",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 100,
+  "veilRule": "open",
+  "canonGap": true
+ },
+ {
+  "id": "unlondon",
+  "name": "UnLondon",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "The city beneath London that should not be.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 5000,
+  "veilRule": "open",
+  "tags": [
+   "city"
+  ]
+ },
+ {
+  "id": "other-london",
+  "name": "Other London",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "A parallel London with different rules.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 5000,
+  "veilRule": "open",
+  "canonGap": true,
+  "tags": [
+   "city"
+  ]
+ },
+ {
+  "id": "undervegas",
+  "name": "Undervegas",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "The Strip beneath the Strip, anchored by Site-666.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 3000,
+  "veilRule": "open",
+  "tags": [
+   "city"
+  ],
+  "shops": [
+   "auction",
+   "restaurant"
+  ]
+ },
+ {
+  "id": "tono-sanctuary",
+  "name": "Tōno Yōkai Sanctuary",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Sanctuary for yōkai and kindred wanderers.",
+  "template": "realm",
+  "control": "tono-yokai-sanctuary",
+  "access": "way-only",
+  "population": 800,
+  "veilRule": "open",
+  "gois": [
+   "tono-yokai-sanctuary"
+  ],
+  "field": {
+   "akiva": 1.4
+  },
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "id": "noosphere",
+  "name": "The Noösphere",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "The shared space of ideas. Memetic weather is literal here.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 0,
+  "veilRule": "open",
+  "field": {
+   "narrative": 2
+  },
+  "tags": [
+   "abstract"
+  ]
+ },
+ {
+  "id": "pocket-dimension",
+  "name": "Pocket dimension (SCP-106)",
+  "kind": "realm",
+  "layer": "extradimensional",
+  "region": "extradimensional",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "A decaying corridor-space where the old man keeps his prey.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 0,
+  "veilRule": "open",
+  "field": {
+   "hume": 0.7,
+   "akiva": 0.2
+  },
+  "tags": [
+   "maze"
+  ]
+ },
+ {
+  "id": "eitoth",
+  "name": "Eitoth",
+  "kind": "realm",
+  "layer": "cosmic",
+  "region": "cosmic",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Ortothan afterlife.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 100,
+  "veilRule": "open",
+  "canonGap": true,
+  "field": {
+   "akiva": 3
+  },
+  "tags": [
+   "afterlife"
+  ]
+ },
+ {
+  "id": "voru",
+  "name": "Voru",
+  "kind": "realm",
+  "layer": "cosmic",
+  "region": "cosmic",
+  "coords": [
+   0,
+   0
+  ],
+  "description": "Cosmic expanse of the Voruteut. Survival is unlikely.",
+  "template": "realm",
+  "control": "none",
+  "access": "way-only",
+  "population": 0,
+  "veilRule": "open",
+  "canonGap": true,
+  "field": {
+   "hume": 0.3,
+   "akiva": 0
+  },
+  "tags": [
+   "abyss"
+  ]
+ }
+]

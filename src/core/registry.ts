@@ -209,7 +209,7 @@ export class ContentRegistry {
       for (const era of Object.keys(g.eraStatus)) if (this.stores.get('eras')!.size) need(this.has('eras', era), `goi ${g.id}: unknown era '${era}'`);
     }
     for (const l of this.list('locations')) {
-      fac(l.control, `location ${l.id} control`);
+      fac(l.control === 'none' ? undefined : l.control, `location ${l.id} control`);
       if (l.supervisingSite) loc(l.supervisingSite, `location ${l.id} supervisor`);
       for (const s of l.contains ?? []) if (hasScps) need(this.has('scps', s), `location ${l.id}: unknown SCP '${s}'`);
       for (const g of l.gois ?? []) fac(g, `location ${l.id} goi`);
