@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "career.schema.json", "title": "CareerTrack",
+  "type": "object", "additionalProperties": false, "required": ["id", "faction", "ranks"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "faction": { "type": "string" },
+    "ranks": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "name", "clearance", "merit"],
+        "properties": {
+          "id": { "type": "string" }, "name": { "type": "string" }, "clearance": { "type": "integer", "minimum": 0, "maximum": 6 },
+          "merit": { "type": "number", "minimum": 0 }, "perks": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

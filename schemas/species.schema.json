@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "species.schema.json", "title": "Species",
+  "description": "A biological or ontological lineage. Decoupled from GOC threat overlays and from occupation.",
+  "type": "object", "additionalProperties": false,
+  "required": ["id", "name", "description", "baseStats", "traits", "veilSignature", "amnesticCompatibility", "lifespanYears", "physical"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "name": { "type": "string" }, "latin": { "type": "string" }, "description": { "type": "string" },
+    "baseStats": { "allOf": [ { "$ref": "common.schema.json#/$defs/stats" }, { "required": ["str", "agi", "int", "wil", "cha"] } ] },
+    "modifiers": { "$ref": "common.schema.json#/$defs/modifiers" },
+    "traits": { "type": "array", "items": { "type": "string" } },
+    "veilSignature": { "type": "number", "minimum": 0, "maximum": 100 },
+    "amnesticCompatibility": { "type": "number", "minimum": 0, "maximum": 2 },
+    "lifespanYears": { "type": "number", "minimum": 1 },
+    "physical": { "type": "boolean" },
+    "hostileFactions": { "type": "array", "items": { "type": "string" } },
+    "friendlyFactions": { "type": "array", "items": { "type": "string" } },
+    "glyph": { "$ref": "common.schema.json#/$defs/glyph" },
+    "canonNotes": { "type": "string" }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "goi-faction.schema.json",
+  "title": "GoIFaction",
+  "description": "A Group of Interest: an autonomous faction with per-era status, ideology, operation weights, diplomacy and a playable rank ladder.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "category", "description", "eraStatus", "ideology", "strength", "ops", "playable", "ranks"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string" },
+    "short": { "type": "string" },
+    "category": { "enum": ["foundation", "insurgent", "government", "precursor", "corporate", "religious", "educational", "artistic", "online", "nonprofit", "criminal", "alternate", "international", "anomalous"] },
+    "description": { "type": "string" },
+    "hq": { "type": "string" },
+    "eraStatus": { "type": "object", "additionalProperties": { "$ref": "common.schema.json#/$defs/goiStatus" } },
+    "transforms": {
+      "type": "array",
+      "items": { "type": "object", "additionalProperties": false, "required": ["era", "into"], "properties": { "era": { "type": "string" }, "into": { "type": "string" } } }
+    },
+    "parent": { "type": "string" },
+    "ideology": {
+      "type": "object", "additionalProperties": false, "required": ["veil", "anomalies"],
+      "properties": {
+        "veil": { "enum": ["maintain", "neutral", "break"] },
+        "anomalies": { "enum": ["contain", "destroy", "exploit", "liberate", "worship", "study", "protect"] }
+      }
+    },
+    "strength": { "type": "number", "minimum": 0, "maximum": 100 },
+    "ops": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "raid": { "type": "number" }, "recruit": { "type": "number" }, "leak": { "type": "number" }, "coverup": { "type": "number" },
+        "research": { "type": "number" }, "ritual": { "type": "number" }, "trade": { "type": "number" }, "hunt": { "type": "number" }
+      }
+    },
+    "relations": { "type": "object", "additionalProperties": { "type": "number", "minimum": -100, "maximum": 100 } },
+    "playable": { "type": "boolean" },
+    "ranks": { "type": "array", "items": { "type": "string" } },
+    "glyph": { "$ref": "common.schema.json#/$defs/glyph" },
+    "canonGap": { "type": "boolean" }
+  }
+}

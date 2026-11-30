@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "department.schema.json", "title": "Department",
+  "type": "object", "additionalProperties": false, "required": ["id", "name", "description", "minClearance"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "name": { "type": "string" }, "hq": { "type": "string" }, "description": { "type": "string" },
+    "tools": { "type": "array", "items": { "type": "string" } }, "abilities": { "type": "array", "items": { "type": "string" } },
+    "minClearance": { "type": "integer", "minimum": 0, "maximum": 6 }, "administrative": { "type": "boolean" }, "canonGap": { "type": "boolean" }
+  }
+}

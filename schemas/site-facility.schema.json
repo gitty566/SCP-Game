@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "site-facility.schema.json",
+  "title": "SiteFacility",
+  "description": "Any atlas location: Foundation Site/Area, Nexus, Free Port, extradimensional Realm or mundane Region. Facilities subdivide into Sectors and self-sealing Units; Areas may carry nuclear fail-safes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "kind", "layer", "region", "coords", "description", "template", "control", "access", "population", "veilRule"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string" },
+    "designation": { "type": "string" },
+    "kind": { "enum": ["site", "area", "nexus", "freeport", "realm", "region", "joint-site"] },
+    "layer": { "$ref": "common.schema.json#/$defs/layer" },
+    "region": { "type": "string" },
+    "coords": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+    "cover": { "type": "string" },
+    "description": { "type": "string" },
+    "template": { "enum": ["facility", "town", "realm", "region"] },
+    "sectors": {
+      "type": "array",
+      "items": { "enum": ["entrance", "admin", "research", "containment", "storage", "medical", "security", "unit-bio", "unit-dimensional", "warhead", "overwatch", "archive", "barracks", "reliquary", "server", "workshop", "hangar"] }
+    },
+    "contains": { "type": "array", "items": { "type": "string" } },
+    "supervisingSite": { "type": "string" },
+    "control": { "type": "string" },
+    "clearanceToEnter": { "type": "integer", "minimum": 0, "maximum": 6 },
+    "access": { "enum": ["mundane", "way-only", "restricted", "dream", "periodic"] },
+    "field": {
+      "type": "object", "additionalProperties": false,
+      "properties": { "hume": { "type": "number" }, "akiva": { "type": "number", "minimum": 0 }, "narrative": { "type": "number" }, "arad": { "type": "number" }, "network": { "type": "boolean" } }
+    },
+    "nuke": { "type": "boolean" },
+    "population": { "type": "integer", "minimum": 0 },
+    "eras": { "type": "array", "items": { "type": "string" } },
+    "nexusClass": { "type": "string" },
+    "veilRule": { "enum": ["covert", "enclave", "open"] },
+    "gois": { "type": "array", "items": { "type": "string" } },
+    "shops": { "type": "array", "items": { "type": "string" } },
+    "protected": { "type": "boolean" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "canonGap": { "type": "boolean" }
+  }
+}

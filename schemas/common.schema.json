@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.\\-_]*$" },
+    "glyph": {
+      "type": "object", "additionalProperties": false, "required": ["char", "color"],
+      "properties": { "char": { "type": "string", "minLength": 1, "maxLength": 2 }, "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{3,6}$" } }
+    },
+    "statId": { "enum": ["str", "agi", "int", "wil", "cha"] },
+    "skillId": { "enum": ["firearms", "melee", "science", "medicine", "thaumaturgy", "theology", "occult", "stealth", "diplomacy", "hacking", "engineering", "memetics"] },
+    "stats": {
+      "type": "object", "additionalProperties": false,
+      "properties": { "str": { "type": "number" }, "agi": { "type": "number" }, "int": { "type": "number" }, "wil": { "type": "number" }, "cha": { "type": "number" } }
+    },
+    "skills": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "firearms": { "type": "number" }, "melee": { "type": "number" }, "science": { "type": "number" }, "medicine": { "type": "number" },
+        "thaumaturgy": { "type": "number" }, "theology": { "type": "number" }, "occult": { "type": "number" }, "stealth": { "type": "number" },
+        "diplomacy": { "type": "number" }, "hacking": { "type": "number" }, "engineering": { "type": "number" }, "memetics": { "type": "number" }
+      }
+    },
+    "modifiers": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "stats": { "$ref": "#/$defs/stats" }, "skills": { "$ref": "#/$defs/skills" },
+        "hp": { "type": "number" }, "crv": { "type": "number" }, "eve": { "type": "number" }, "eveRegen": { "type": "number" },
+        "bretons": { "type": "number" }, "humeInteriorMult": { "type": "number", "minimum": 0 }, "akiva": { "type": "number" },
+        "veilSignature": { "type": "number" }, "narrative": { "type": "number" }, "regen": { "type": "number" }, "armor": { "type": "number" }
+      }
+    },
+    "signatureKind": { "enum": ["hume", "thaumic", "theological", "memetic", "antimemetic", "biological", "temporal", "narrative", "extraterrestrial", "narcotic", "ethics-violation", "o5-threat", "spatial", "general"] },
+    "goiStatus": { "enum": ["inactive", "nascent", "active", "splintered", "precursor", "transformed", "defunct"] },
+    "layer": { "enum": ["baseline", "nexus", "freeport", "extradimensional", "cosmic", "off-world"] },
+    "itemEffect": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "amount"],
+      "properties": {
+        "kind": { "enum": ["heal", "eve", "crv", "cure", "longevity", "buff", "akiva", "bretons", "merit"] },
+        "amount": { "type": "number" }, "duration": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "condition": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["metric", "op", "value"],
+          "properties": { "metric": { "type": "string" }, "op": { "enum": [">=", "<=", ">", "<", "=="] }, "value": { "type": "number" } } },
+        { "type": "object", "additionalProperties": false, "required": ["all"], "properties": { "all": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/condition" } } } },
+        { "type": "object", "additionalProperties": false, "required": ["any"], "properties": { "any": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/condition" } } } },
+        { "type": "object", "additionalProperties": false, "required": ["flag"], "properties": { "flag": { "type": "string" } } }
+      ]
+    }
+  }
+}

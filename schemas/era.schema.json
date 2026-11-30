@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "era.schema.json",
+  "title": "Era",
+  "description": "A chronological or multiversal epoch. Governs which SCPs, GoIs and technologies exist and the baseline Veil state.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "ordinal", "years", "defaultStartYear", "techTier", "veilState", "startingVeil", "description"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9\\-]+$" },
+    "name": { "type": "string" },
+    "ordinal": { "type": "integer" },
+    "years": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 },
+    "defaultStartYear": { "type": "integer" },
+    "techTier": { "type": "integer", "minimum": 0, "maximum": 6 },
+    "veilState": { "enum": ["pre-veil", "forming", "intact", "strained", "lifted"] },
+    "startingVeil": { "type": "number", "minimum": 0, "maximum": 100 },
+    "humePreset": { "enum": ["classic", "modern", "legacy"] },
+    "description": { "type": "string" },
+    "flags": { "type": "array", "items": { "type": "string" } }
+  }
+}

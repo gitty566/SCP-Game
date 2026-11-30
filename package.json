@@ -1,0 +1,29 @@
+{
+  "name": "omniversal-foundation",
+  "version": "0.1.0",
+  "description": "Project Omniversal Foundation - a data-driven, deterministic ECS sandbox RPG set in the SCP Foundation collaborative fiction universe.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=spec tests/*.test.ts",
+    "test:phase1": "node --test tests/phase1.*.test.ts",
+    "test:phase2": "node --test tests/phase2.*.test.ts",
+    "test:phase3": "node --test tests/phase3.*.test.ts",
+    "test:phase4": "node --test tests/phase4.*.test.ts",
+    "test:phase5": "node --test tests/phase5.*.test.ts",
+    "test:phase6": "node --test tests/phase6.*.test.ts",
+    "typecheck": "tsc -p .",
+    "validate": "node scripts/validate-content.ts",
+    "play": "node src/ui/cli/main.ts",
+    "build:web": "node scripts/build-web.ts",
+    "check": "npm run typecheck && npm run validate && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "esbuild": "^0.25.10",
+    "typescript": "^5.9.3"
+  }
+}

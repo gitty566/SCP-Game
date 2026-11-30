@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "occupation.schema.json", "title": "Occupation",
+  "description": "A starting institutional contract: faction, rank, clearance, kit and start location.",
+  "type": "object", "additionalProperties": false,
+  "required": ["id", "name", "category", "description", "rank", "clearance", "startLocation", "items", "cash"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "name": { "type": "string" },
+    "category": { "enum": ["foundation", "class-d", "civilian", "enclave", "corporate", "government", "goi", "anomalous"] },
+    "description": { "type": "string" }, "faction": { "type": "string" }, "department": { "type": "string" }, "mtf": { "type": "string" },
+    "rank": { "type": "string" }, "clearance": { "type": "integer", "minimum": 0, "maximum": 6 }, "startLocation": { "type": "string" },
+    "skills": { "$ref": "common.schema.json#/$defs/skills" }, "items": { "type": "array", "items": { "type": "string" } },
+    "cash": { "type": "number", "minimum": 0 }, "merit": { "type": "number" },
+    "covertMemberships": { "type": "array", "items": { "type": "string" } }, "tags": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "entity-blueprint.schema.json",
+  "title": "EntityBlueprint",
+  "description": "Template for spawning NPC actors (staff, guards, MTF operatives, cultists, merchants, creatures). Components are merged over generated defaults.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "role", "ai", "glyph", "hp", "skill"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string" },
+    "species": { "type": "string" },
+    "overlays": { "type": "array", "items": { "type": "string" } },
+    "faction": { "type": "string" },
+    "role": { "enum": ["guard", "researcher", "staff", "civilian", "class-d", "operative", "overseer", "merchant", "cultist", "creature", "recruiter"] },
+    "ai": { "enum": ["idle", "wander", "guard", "hunter", "squad", "civilian", "merchant"] },
+    "glyph": { "$ref": "common.schema.json#/$defs/glyph" },
+    "hp": { "type": "number", "minimum": 1 },
+    "skill": { "type": "number", "minimum": 0 },
+    "items": { "type": "array", "items": { "type": "string" } },
+    "components": { "type": "object" },
+    "tags": { "type": "array", "items": { "type": "string" } }
+  }
+}

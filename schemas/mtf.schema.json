@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "mtf.schema.json", "title": "MobileTaskForce",
+  "description": "A Mobile Task Force. Dispatch triggers are matched against breach/threat signature kinds.",
+  "type": "object", "additionalProperties": false,
+  "required": ["id", "designation", "nickname", "reportsTo", "description", "triggers", "loadout", "squadSize", "skill"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "designation": { "type": "string" }, "nickname": { "type": "string" },
+    "reportsTo": { "enum": ["o5", "ethics", "site", "department"] }, "description": { "type": "string" },
+    "triggers": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/signatureKind" } },
+    "loadout": { "type": "array", "items": { "type": "string" } },
+    "squadSize": { "type": "integer", "minimum": 1, "maximum": 12 }, "skill": { "type": "number", "minimum": 0 },
+    "editable": { "type": "boolean" }, "canonGap": { "type": "boolean" }
+  }
+}

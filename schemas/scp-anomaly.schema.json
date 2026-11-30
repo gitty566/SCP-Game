@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "scp-anomaly.schema.json",
+  "title": "SCPAnomaly",
+  "description": "An SCP object rated on all five ACS axes. Behaviour is bound by template name to an engine behaviour module.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "designation", "name", "series", "acs", "manifestation", "behavior", "signature", "summary"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "designation": { "type": "string" },
+    "name": { "type": "string" },
+    "series": { "type": "integer", "minimum": 0 },
+    "acs": {
+      "type": "object", "additionalProperties": false, "required": ["clearance", "containment", "disruption", "risk"],
+      "properties": {
+        "clearance": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "containment": { "enum": ["safe", "euclid", "keter", "neutralized", "pending", "explained", "esoteric"] },
+        "secondary": { "oneOf": [ { "type": "null" }, { "enum": ["thaumiel", "apollyon", "archon", "cernunnos", "hiemal", "tiamat", "ticonderoga", "decommissioned", "uncontained", "maksur", "aegis", "entos"] } ] },
+        "disruption": { "enum": ["dark", "vlam", "keneq", "ekhi", "amida"] },
+        "risk": { "enum": ["notice", "caution", "warning", "danger", "critical"] }
+      }
+    },
+    "manifestation": { "enum": ["actor", "item", "location", "global"] },
+    "behavior": {
+      "type": "object", "additionalProperties": false, "required": ["template"],
+      "properties": {
+        "template": { "type": "string" },
+        "params": { "type": "object", "additionalProperties": { "type": ["number", "string", "boolean"] } }
+      }
+    },
+    "home": { "type": "string" },
+    "activeEras": { "type": "array", "items": { "type": "string" } },
+    "glyph": { "$ref": "common.schema.json#/$defs/glyph" },
+    "signature": { "type": "object", "additionalProperties": { "type": "number" } },
+    "hazards": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["kind", "channel", "strength", "effect"],
+        "properties": {
+          "kind": { "enum": ["cognitohazard", "infohazard", "antimeme"] },
+          "channel": { "enum": ["visual", "auditory", "textual", "conceptual"] },
+          "strength": { "type": "number", "minimum": 0 },
+          "effect": { "enum": ["kill", "compel", "madness", "forget", "reveal"] },
+          "scrambleable": { "type": "boolean" }
+        }
+      }
+    },
+    "stats": {
+      "type": "object", "additionalProperties": false,
+      "properties": { "hp": { "type": "number" }, "damage": { "type": "number" }, "speed": { "type": "number" }, "armor": { "type": "number" } }
+    },
+    "summary": { "type": "string" },
+    "procedures": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "flagship": { "type": "boolean" },
+    "source": { "type": "string" },
+    "canonNotes": { "type": "string" },
+    "canonGap": { "type": "boolean" }
+  }
+}

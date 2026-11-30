@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "ritual.schema.json", "title": "Ritual",
+  "type": "object", "additionalProperties": false, "required": ["id", "name", "school", "description", "eveCost", "difficulty", "range", "effect"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "name": { "type": "string" },
+    "school": { "enum": ["thaumaturgy", "theurgy", "sarkic", "mekhanite", "oneiric", "necromancy"] },
+    "description": { "type": "string" }, "eveCost": { "type": "number", "minimum": 0 }, "akivaCost": { "type": "number", "minimum": 0 },
+    "hpCost": { "type": "number", "minimum": 0 }, "difficulty": { "type": "number" }, "range": { "type": "integer", "minimum": 0 },
+    "effect": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "power"],
+      "properties": { "kind": { "enum": ["heal", "harm", "ward", "scry", "bind", "detect", "empower", "transfer"] }, "power": { "type": "number" } }
+    }
+  }
+}

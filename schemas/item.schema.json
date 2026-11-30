@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "item.schema.json", "title": "Item",
+  "type": "object", "additionalProperties": false, "required": ["id", "name", "kind", "description", "value"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "name": { "type": "string" },
+    "kind": { "enum": ["weapon", "armor", "tool", "sensor", "drug", "consumable", "cyberware", "evidence", "anomalous", "material", "key", "digital", "device"] },
+    "description": { "type": "string" }, "value": { "type": "number", "minimum": 0 },
+    "slot": { "enum": ["hand", "body", "head", "eyes", "implant"] },
+    "damage": { "type": "number", "minimum": 0 }, "damageType": { "enum": ["ballistic", "melee", "thaumic", "eigen", "fire", "memetic"] },
+    "armor": { "type": "number", "minimum": 0 }, "charges": { "type": "integer", "minimum": 0 },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "effects": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/itemEffect" } },
+    "drug": { "type": "string" }, "anomaly": { "type": "string" }, "digital": { "type": "boolean" },
+    "glyph": { "$ref": "common.schema.json#/$defs/glyph" }
+  }
+}

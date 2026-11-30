@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kclass-scenario.schema.json",
+  "title": "KClassScenario",
+  "description": "An end-of-the-world scenario. Triggers on a condition over world metrics/flags and transforms the live sandbox instead of ending the game.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "code", "name", "description", "trigger", "effects", "continuation", "recoverable", "canonBasis", "precedence"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "code": { "type": "string" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "trigger": { "$ref": "common.schema.json#/$defs/condition" },
+    "effects": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["kind"],
+        "properties": {
+          "kind": { "enum": ["set-metric", "add-metric", "set-flag", "veil", "destroy-layer", "kill-unprotected", "unlock-location", "schedule", "faction-strength"] },
+          "metric": { "type": "string" }, "value": { "type": "number" }, "flag": { "type": "string" },
+          "layer": { "$ref": "common.schema.json#/$defs/layer" }, "fraction": { "type": "number", "minimum": 0, "maximum": 1 },
+          "protectedBy": { "type": "array", "items": { "type": "string" } }, "location": { "type": "string" },
+          "scenario": { "type": "string" }, "afterTicks": { "type": "integer", "minimum": 0 }, "faction": { "type": "string" }
+        }
+      }
+    },
+    "continuation": {
+      "type": "object", "additionalProperties": false, "required": ["modes", "description"],
+      "properties": { "modes": { "type": "array", "items": { "type": "string" } }, "description": { "type": "string" } }
+    },
+    "recoverable": { "type": "boolean" },
+    "recoveryVia": { "type": "array", "items": { "type": "string" } },
+    "canonBasis": { "enum": ["primary", "secondary"] },
+    "precedence": { "type": "integer" }
+  }
+}

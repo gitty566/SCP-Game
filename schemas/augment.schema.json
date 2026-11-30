@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "augment.schema.json", "title": "Augment",
+  "type": "object", "additionalProperties": false, "required": ["id", "name", "tree", "description", "cost"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "name": { "type": "string" }, "tree": { "type": "string" }, "description": { "type": "string" },
+    "cost": { "type": "object", "additionalProperties": false, "properties": { "cash": { "type": "number" }, "merit": { "type": "number" }, "eve": { "type": "number" } } },
+    "prereqs": { "type": "array", "items": { "type": "string" } },
+    "requires": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "species": { "type": "array", "items": { "type": "string" } }, "overlays": { "type": "array", "items": { "type": "string" } },
+        "faction": { "type": "array", "items": { "type": "string" } }, "location": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "modifiers": { "$ref": "common.schema.json#/$defs/modifiers" },
+    "grantsAbilities": { "type": "array", "items": { "type": "string" } },
+    "grantsOverlayAt": { "type": "object", "additionalProperties": false, "required": ["overlay", "count"], "properties": { "overlay": { "type": "string" }, "count": { "type": "integer", "minimum": 1 } } },
+    "incompatibleWith": { "type": "array", "items": { "type": "string" } }
+  }
+}

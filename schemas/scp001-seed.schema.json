@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "scp001-seed.schema.json", "title": "SCP001WorldSeed",
+  "description": "A selectable SCP-001 proposal acting as a world-seed: metric growth multipliers and flags.",
+  "type": "object", "additionalProperties": false, "required": ["id", "title", "proposer", "summary", "modifiers", "source"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "title": { "type": "string" }, "proposer": { "type": "string" }, "summary": { "type": "string" },
+    "modifiers": { "type": "object", "additionalProperties": { "type": "number" } }, "flags": { "type": "array", "items": { "type": "string" } },
+    "source": { "type": "string" }
+  }
+}

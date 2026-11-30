@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "way.schema.json", "title": "Way",
+  "description": "A Way between two locations, opened by a Knock (Newman-Hyatt Key / Rosen-Fortune Bridge).",
+  "type": "object", "additionalProperties": false, "required": ["id", "from", "to", "knock", "bidirectional", "travelTicks"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "from": { "type": "string" }, "to": { "type": "string" },
+    "knock": {
+      "type": "object", "additionalProperties": false, "required": ["description"],
+      "properties": {
+        "description": { "type": "string" },
+        "requires": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "eve": { "type": "number", "minimum": 0 }, "item": { "type": "string" },
+            "skill": { "type": "array", "prefixItems": [ { "$ref": "common.schema.json#/$defs/skillId" }, { "type": "number" } ], "minItems": 2, "maxItems": 2 },
+            "timeOfDay": { "enum": ["day", "night"] }, "species": { "type": "array", "items": { "type": "string" } },
+            "overlays": { "type": "array", "items": { "type": "string" } }, "faction": { "type": "array", "items": { "type": "string" } },
+            "dayInterval": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "bidirectional": { "type": "boolean" }, "travelTicks": { "type": "integer", "minimum": 0 },
+    "eras": { "type": "array", "items": { "type": "string" } }, "canonGap": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "content-pack.schema.json", "title": "ContentPack",
+  "description": "Top-level envelope for core content and zero-code mods. Every array entry is validated against its kind's schema; entries with an existing id override the earlier definition.",
+  "type": "object", "required": ["id"],
+  "properties": {
+    "id": { "type": "string" }, "name": { "type": "string" }, "version": { "type": "string" },
+    "eras": { "type": "array" }, "species": { "type": "array" }, "threatTypes": { "type": "array" }, "occupations": { "type": "array" },
+    "departments": { "type": "array" }, "mtfs": { "type": "array" }, "careers": { "type": "array" }, "gois": { "type": "array" },
+    "locations": { "type": "array" }, "ways": { "type": "array" }, "drugs": { "type": "array" }, "items": { "type": "array" },
+    "rituals": { "type": "array" }, "augments": { "type": "array" }, "blueprints": { "type": "array" }, "scps": { "type": "array" },
+    "scp001Seeds": { "type": "array" }, "kclass": { "type": "array" }, "acs": { "type": "object" }, "procgen": { "type": "object" },
+    "isorropia": { "type": "array" }, "economy": { "type": "object" }, "names": { "type": "object" }
+  }
+}

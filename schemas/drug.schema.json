@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "drug.schema.json", "title": "Drug",
+  "description": "A synthetic amnestic or mnestic compound acting on an actor's Episodic Memory Graph.",
+  "type": "object", "additionalProperties": false,
+  "required": ["id", "class", "kind", "name", "effect", "description", "standardDose", "risk"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" }, "class": { "type": "string" }, "kind": { "enum": ["amnestic", "mnestic"] },
+    "name": { "type": "string" },
+    "effect": { "enum": ["general-retrograde", "regressive-retrograde", "targeted-retrograde", "progressive-retrograde", "ennui", "fugue", "gaslighting", "anterograde", "transient", "mnestic", "mnestic-terminal"] },
+    "description": { "type": "string" }, "standardDose": { "type": "number", "exclusiveMinimum": 0 }, "mgPerDay": { "type": "number", "exclusiveMinimum": 0 },
+    "risk": { "type": "string" }, "sideEffectChance": { "type": "number", "minimum": 0, "maximum": 1 },
+    "requiresSiteHardware": { "type": "boolean" }, "ethicsRestricted": { "type": "boolean" },
+    "mnesticLevel": { "type": "integer", "minimum": 0, "maximum": 4 }, "strain": { "type": "number", "minimum": 0 },
+    "fatal": {
+      "type": "object", "additionalProperties": false, "required": ["minTicks", "maxTicks"],
+      "properties": { "minTicks": { "type": "integer", "minimum": 1 }, "maxTicks": { "type": "integer", "minimum": 1 } }
+    }
+  }
+}
