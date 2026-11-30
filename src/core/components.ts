@@ -225,6 +225,8 @@ export interface FieldState {
   fracture: number;
   memetic: number;
   network: boolean;
+  /** Values the field relaxes toward when undisturbed. */
+  base: { he: number; akiva: number; narrative: number };
 }
 export interface LocationState {
   generated: boolean;

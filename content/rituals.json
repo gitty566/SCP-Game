@@ -1,0 +1,16 @@
+[
+  { "id": "mending-sigil", "name": "Mending Sigil", "school": "thaumaturgy", "description": "A chalked sigil that persuades tissue to close.", "eveCost": 10, "difficulty": 2, "range": 1, "effect": { "kind": "heal", "power": 15 } },
+  { "id": "sympathetic-strike", "name": "Sympathetic Strike", "school": "thaumaturgy", "description": "Harm a target by wounding something that shares their essence (Law of Similarity/Contagion).", "eveCost": 15, "difficulty": 4, "range": 8, "effect": { "kind": "harm", "power": 18 } },
+  { "id": "ward-of-salt", "name": "Ward of Salt", "school": "thaumaturgy", "description": "A salt-line ward that blunts incoming harm and spectral passage.", "eveCost": 12, "difficulty": 3, "range": 1, "effect": { "kind": "ward", "power": 8 } },
+  { "id": "scrying-bowl", "name": "Scrying Bowl", "school": "thaumaturgy", "description": "Read the local Aspect Radiation, Akiva and fracture state.", "eveCost": 5, "difficulty": 1, "range": 0, "effect": { "kind": "scry", "power": 1 } },
+  { "id": "binding-circle", "name": "Binding Circle", "school": "thaumaturgy", "description": "Pin an entity in place for a time.", "eveCost": 20, "difficulty": 6, "range": 4, "effect": { "kind": "bind", "power": 40 } },
+  { "id": "benediction", "name": "Benediction", "school": "theurgy", "description": "Channel divine favour into healing; scales with local Akiva.", "eveCost": 0, "akivaCost": 5, "difficulty": 2, "range": 2, "effect": { "kind": "heal", "power": 20 } },
+  { "id": "smite", "name": "Smite", "school": "theurgy", "description": "Theurgic force against the faithless and the profane.", "eveCost": 0, "akivaCost": 10, "difficulty": 4, "range": 6, "effect": { "kind": "harm", "power": 22 } },
+  { "id": "sanctify", "name": "Sanctify", "school": "theurgy", "description": "Consecrate a person against harm.", "eveCost": 0, "akivaCost": 6, "difficulty": 3, "range": 1, "effect": { "kind": "ward", "power": 10 } },
+  { "id": "flesh-sculpt", "name": "Flesh Sculpting", "school": "sarkic", "description": "Reshape one's own body for strength, paid in blood.", "eveCost": 5, "hpCost": 6, "difficulty": 3, "range": 0, "effect": { "kind": "empower", "power": 4 } },
+  { "id": "carnal-mend", "name": "Carnal Mending", "school": "sarkic", "description": "Knit flesh with flesh.", "eveCost": 4, "hpCost": 2, "difficulty": 2, "range": 1, "effect": { "kind": "heal", "power": 22 } },
+  { "id": "cogwork-litany", "name": "Cogwork Litany", "school": "mekhanite", "description": "A recited schematic that hardens the body like a machine.", "eveCost": 8, "difficulty": 3, "range": 0, "effect": { "kind": "ward", "power": 12 } },
+  { "id": "dreamwalk", "name": "Dreamwalk", "school": "oneiric", "description": "Step half into the dream to read what is near.", "eveCost": 8, "difficulty": 3, "range": 0, "effect": { "kind": "detect", "power": 1 } },
+  { "id": "lucid-ward", "name": "Lucid Ward", "school": "oneiric", "description": "Remember that this is a dream, and refuse the harm in it.", "eveCost": 10, "difficulty": 4, "range": 1, "effect": { "kind": "ward", "power": 9 } },
+  { "id": "grave-draw", "name": "Grave Draw", "school": "necromancy", "description": "Draw vitality from the living into the dead-adjacent.", "eveCost": 12, "difficulty": 5, "range": 3, "effect": { "kind": "transfer", "power": 14 } }
+]
