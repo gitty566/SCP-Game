@@ -1,0 +1,59 @@
+<div id="app">
+  <section id="title-screen" class="screen">
+    <header class="masthead">
+      <div class="tagline">SECURE · CONTAIN · PROTECT — OVERWATCH TERMINAL v0.1</div>
+      <h1>Project <span>Omniversal</span> Foundation</h1>
+      <p>A deterministic sandbox RPG in the SCP Foundation universe. Start as a Class-D, a reality bender on the run, an MC&amp;D broker or an Overseer. Contain anomalies, walk the Ways, climb to Overwatch, or end the world and play on after it.</p>
+    </header>
+    <div class="title-actions" id="title-actions"></div>
+    <div>
+      <div class="label">Quick start</div>
+      <div class="presets" id="presets"></div>
+    </div>
+    <section class="custom" aria-labelledby="custom-h">
+      <h2 id="custom-h">Custom dossier</h2>
+      <div class="form-grid">
+        <label>Name <input id="c-name" placeholder="Random"></label>
+        <label>Era <select id="c-era"></select></label>
+        <label>Species <select id="c-species"></select></label>
+        <label>Occupation <select id="c-occupation"></select></label>
+        <label>SCP-001 world-seed <select id="c-seed"></select></label>
+        <label>Hume calibration <select id="c-hume"><option value="">Era default</option><option value="classic">Classic (20 Hm)</option><option value="modern">Modern (2 Hm)</option><option value="legacy">Legacy (100 Hm)</option></select></label>
+        <label>World seed <input id="c-world" placeholder="Random"></label>
+      </div>
+      <div>
+        <div class="label">GOC threat overlays (stackable)</div>
+        <div class="chips" id="c-overlays"></div>
+      </div>
+      <div><button class="primary" id="c-start" type="button">Begin</button></div>
+    </section>
+  </section>
+
+  <section id="game-screen" class="screen" hidden>
+    <header class="hud" id="hud"></header>
+    <main class="layout">
+      <div class="left">
+        <div class="map-wrap"><pre id="map" aria-label="District map"></pre></div>
+        <div class="controls">
+          <div class="dpad" aria-label="Movement">
+            <button type="button" data-cmd="nw">↖</button><button type="button" data-cmd="n">↑</button><button type="button" data-cmd="ne">↗</button>
+            <button type="button" data-cmd="w">←</button><button type="button" data-cmd="wait 1">·</button><button type="button" data-cmd="e">→</button>
+            <button type="button" data-cmd="sw">↙</button><button type="button" data-cmd="s">↓</button><button type="button" data-cmd="se">↘</button>
+          </div>
+          <div class="quick" id="quick"></div>
+        </div>
+        <div class="log" id="log" aria-live="polite"></div>
+        <form id="cmd-form" autocomplete="off">
+          <input id="cmd" placeholder="Command (help, look, travel portland, edit mend…)" aria-label="Command">
+          <button class="primary" type="submit">Run</button>
+        </form>
+      </div>
+      <aside class="right">
+        <nav class="tabs" id="tabs" role="tablist"></nav>
+        <div id="panel"></div>
+      </aside>
+    </main>
+  </section>
+
+  <div id="modal" hidden><div class="box" id="modal-box"></div></div>
+</div>
