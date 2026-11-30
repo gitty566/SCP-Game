@@ -146,7 +146,7 @@ export interface Npc {
 }
 export interface Digital { networkOnly: boolean }
 export interface Disguise { as: string; until: number }
-export interface Combatant { skill: number; damage: number; damageType: string; range: number }
+export interface Combatant { skill: number; damage: number; damageType: string; range: number; baseArmor: number }
 
 // ============================================================ Phase 4 — atlas & facilities
 export interface ItemPile { items: ItemStack[] }

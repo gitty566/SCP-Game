@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "names.schema.json", "title": "NameTables",
+  "type": "object", "additionalProperties": false, "required": ["given", "family", "callsigns", "overseerTitles"],
+  "properties": {
+    "given": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "family": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "callsigns": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "overseerTitles": { "type": "array", "minItems": 13, "items": { "type": "string" } }
+  }
+}

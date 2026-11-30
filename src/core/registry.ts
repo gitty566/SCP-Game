@@ -182,7 +182,9 @@ export class ContentRegistry {
     const problems: string[] = [];
     const factions = new Set(this.ids('gois'));
     const need = (ok: boolean, msg: string) => { if (!ok) problems.push(msg); };
-    const loc = (id: string | undefined, ctx: string) => { if (id !== undefined) need(this.has('locations', id), `${ctx}: unknown location '${id}'`); };
+    const hasLocations = this.stores.get('locations')!.size > 0;
+    const hasScps = this.stores.get('scps')!.size > 0;
+    const loc = (id: string | undefined, ctx: string) => { if (id !== undefined && hasLocations) need(this.has('locations', id), `${ctx}: unknown location '${id}'`); };
     const fac = (id: string | undefined, ctx: string) => { if (id !== undefined && factions.size) need(factions.has(id), `${ctx}: unknown faction '${id}'`); };
     const item = (id: string, ctx: string) => need(this.has('items', id), `${ctx}: unknown item '${id}'`);
 
@@ -209,7 +211,7 @@ export class ContentRegistry {
     for (const l of this.list('locations')) {
       fac(l.control, `location ${l.id} control`);
       if (l.supervisingSite) loc(l.supervisingSite, `location ${l.id} supervisor`);
-      for (const s of l.contains ?? []) need(this.has('scps', s), `location ${l.id}: unknown SCP '${s}'`);
+      for (const s of l.contains ?? []) if (hasScps) need(this.has('scps', s), `location ${l.id}: unknown SCP '${s}'`);
       for (const g of l.gois ?? []) fac(g, `location ${l.id} goi`);
     }
     for (const w of this.list('ways')) {
@@ -219,7 +221,7 @@ export class ContentRegistry {
     }
     for (const it of this.list('items')) {
       if (it.drug) need(this.has('drugs', it.drug), `item ${it.id}: unknown drug '${it.drug}'`);
-      if (it.anomaly) need(this.has('scps', it.anomaly), `item ${it.id}: unknown SCP '${it.anomaly}'`);
+      if (it.anomaly && hasScps) need(this.has('scps', it.anomaly), `item ${it.id}: unknown SCP '${it.anomaly}'`);
     }
     for (const a of this.list('augments')) for (const p of a.prereqs ?? []) need(this.has('augments', p), `augment ${a.id}: unknown prereq '${p}'`);
     for (const b of this.list('blueprints')) {
@@ -228,7 +230,7 @@ export class ContentRegistry {
       for (const it of b.items ?? []) item(it, `blueprint ${b.id}`);
     }
     for (const s of this.list('scps')) loc(s.home, `scp ${s.id} home`);
-    for (const t of this.list('threatTypes')) for (const h of t.hunters) need(this.has('mtfs', h) || factions.has(h), `threat ${t.id}: unknown hunter '${h}'`);
+    for (const t of this.list('threatTypes')) for (const h of t.hunters) need(this.has('mtfs', h) || factions.has(h) || factions.size === 0, `threat ${t.id}: unknown hunter '${h}'`);
     const ids = new Set(this.ids('kclass'));
     for (const k of this.list('kclass')) for (const e of k.effects) if (e.kind === 'schedule') need(ids.has(e.scenario), `kclass ${k.id}: schedules unknown '${e.scenario}'`);
     if (this.economy) {

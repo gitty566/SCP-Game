@@ -57,6 +57,12 @@ export function damage(ctx: Ctx, target: EntityId, amount: number, opts: DamageO
   dealt = Math.round(dealt * 10) / 10;
   h.hp = Math.round((h.hp - dealt) * 10) / 10;
   ctx.emit({ type: 'damaged', entity: target, amount: dealt, damageType: opts.type, source: opts.source ?? 0 });
+  if (h.hp <= 0 && statusMagnitude(w, target, 'plot-armor') > 0) {
+    h.hp = 1;
+    clearStatus(w, target, 'plot-armor');
+    ctx.emit({ type: 'narrative-save', entity: target, label: 'plot-armor' });
+    return dealt;
+  }
   if (h.hp <= 0) kill(ctx, target, opts.cause ?? `${opts.type} trauma`, opts.source);
   return dealt;
 }

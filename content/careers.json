@@ -1,0 +1,24 @@
+[
+  { "id": "foundation", "faction": "foundation", "ranks": [
+    { "id": "class-d", "name": "Class-D", "clearance": 0, "merit": 0 },
+    { "id": "level-1", "name": "Level 1 Staff", "clearance": 1, "merit": 40 },
+    { "id": "level-2", "name": "Level 2 Researcher/Agent", "clearance": 2, "merit": 200 },
+    { "id": "level-3", "name": "Level 3 Senior Staff", "clearance": 3, "merit": 600 },
+    { "id": "level-4", "name": "Level 4 Site Director", "clearance": 4, "merit": 1500, "perks": ["site-command", "warhead-authorisation"] },
+    { "id": "level-5", "name": "Level 5 (Committee/Overseer-eligible)", "clearance": 5, "merit": 4000, "perks": ["ascension-eligible"] }
+  ] },
+  { "id": "goc", "faction": "goc", "ranks": [
+    { "id": "trainee", "name": "Trainee", "clearance": 0, "merit": 0 },
+    { "id": "physics", "name": "PHYSICS Operative", "clearance": 0, "merit": 60 },
+    { "id": "strike-leader", "name": "Strike Team Leader", "clearance": 0, "merit": 400 },
+    { "id": "liaison", "name": "Council Liaison", "clearance": 0, "merit": 1200 },
+    { "id": "delegate", "name": "Council of 108 Delegate", "clearance": 0, "merit": 3000 }
+  ] },
+  { "id": "generic", "faction": "foundation", "ranks": [
+    { "id": "recruit", "name": "Recruit", "clearance": 0, "merit": 0 },
+    { "id": "operative", "name": "Operative", "clearance": 0, "merit": 100 },
+    { "id": "veteran", "name": "Veteran", "clearance": 0, "merit": 400 },
+    { "id": "cell-leader", "name": "Cell Leader", "clearance": 0, "merit": 1000 },
+    { "id": "inner-circle", "name": "Inner Circle", "clearance": 0, "merit": 2500 }
+  ] }
+]

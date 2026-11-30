@@ -40,3 +40,11 @@ export function spawnActor(k: Kernel, x: number, y: number, o: ActorOpts = {}, d
   w.add(id, 'Traits', { list: o.traits ?? [] });
   return id;
 }
+
+import { installActors } from '../src/actors/index.ts';
+
+export function actorsKernel(seed = 'actors', mods: ContentPack[] = []): Kernel {
+  const k = parascienceKernel(seed, mods);
+  installActors(k);
+  return k;
+}

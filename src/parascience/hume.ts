@@ -187,7 +187,7 @@ function sraSystem(ctx: Ctx): void {
     const h = w.get(id, 'Hume')!;
     const p = w.get(id, 'Position')!;
     if (!w.isActiveDistrict(p.district)) {
-      if (h.bretons < h.maxBretons) h.bretons = round2(Math.min(h.maxBretons, h.bretons + h.maxBretons / 600));
+      if (h.bretons < h.maxBretons) h.bretons = round2(Math.min(h.maxBretons, h.bretons + h.maxBretons / 120));
       continue;
     }
     const s = anchorStrengthAt(w, p.district, p.x, p.y);
@@ -202,7 +202,7 @@ function sraSystem(ctx: Ctx): void {
       }
     } else {
       h.anchorExposure = Math.max(0, round2(h.anchorExposure - 2));
-      if (h.bretons < h.maxBretons) h.bretons = round2(Math.min(h.maxBretons, h.bretons + h.maxBretons / 600));
+      if (h.bretons < h.maxBretons) h.bretons = round2(Math.min(h.maxBretons, h.bretons + h.maxBretons / 120));
     }
   }
 }

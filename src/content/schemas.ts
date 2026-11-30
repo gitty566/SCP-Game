@@ -20,6 +20,7 @@ import ritual from '../../schemas/ritual.schema.json' with { type: 'json' };
 import augment from '../../schemas/augment.schema.json' with { type: 'json' };
 import scp001 from '../../schemas/scp001-seed.schema.json' with { type: 'json' };
 import pack from '../../schemas/content-pack.schema.json' with { type: 'json' };
+import names from '../../schemas/names.schema.json' with { type: 'json' };
 
 export const CORE_SCHEMAS: Record<string, JsonSchema> = {
   'common.schema.json': common,
@@ -42,4 +43,5 @@ export const CORE_SCHEMAS: Record<string, JsonSchema> = {
   'augment.schema.json': augment,
   'scp001-seed.schema.json': scp001,
   'content-pack.schema.json': pack,
+  'names.schema.json': names,
 };
